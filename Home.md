@@ -1,0 +1,15 @@
+# Links to learn more about First Tech Challenge and this season
+
+- [First Tech Challenge Intro Video](https://www.youtube.com/watch?v=y5NPp_5KHuk)
+- [Sample Decode Match](https://www.youtube.com/watch?v=oPVnVJPBVG0)
+- [FTC Decode Game animation](https://www.youtube.com/watch?v=LCqWA6gSCXA&t=33s)
+- [FTC Decode Field Tour](https://www.youtube.com/watch?v=lW0NzkG2zAo)
+- [Adventist Robotics First Tech Challenge Overview](https://www.adventistrobotics.net/ftc/)
+- [Getting started with FTC course](https://adventistrobotics.academy/courses/FTC-GettingStarted) (mainly for coaches, but has general information as well as what you need and budget)
+- [FTC Decode Starter Bots Overview](https://www.youtube.com/watch?v=XH7Lr4aCvSA)
+- [FTC Decode GoBilda Starter Bot Overview](https://www.youtube.com/watch?v=3n0xPFWnOes)
+- [How to play FTC Decode](https://www.youtube.com/watch?v=FKJBwj4Aga8)
+- [Robot in 30 hours shooting and intake prototypes](https://www.youtube.com/watch?v=E784vkpJK-g)
+- [Analyzing and Breaking Down the 2026 FTC Game, Decode! | FTC Strategy Analysis](https://www.youtube.com/watch?v=p0O9iQno-AM)
+- [Game Manual 0](https://gm0.org/en/latest/)
+- [The Unofficial FRC Mechanism Encyclopedia – Project Bucephalus](https://www.projectb.net.au/resources/robot-mechanisms/)
