@@ -13,3 +13,4 @@
 - [Analyzing and Breaking Down the 2026 FTC Game, Decode! | FTC Strategy Analysis](https://www.youtube.com/watch?v=p0O9iQno-AM)
 - [Game Manual 0](https://gm0.org/en/latest/)
 - [The Unofficial FRC Mechanism Encyclopedia – Project Bucephalus](https://www.projectb.net.au/resources/robot-mechanisms/)
+- [10 DECODE Robot Reveals | Robot in 30 Hours](https://www.youtube.com/watch?v=wYagNG6AuDc)
