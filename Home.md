@@ -15,6 +15,7 @@
 - [Game Manual 0](https://gm0.org/en/latest/)
 - [The Unofficial FRC Mechanism Encyclopedia – Project Bucephalus](https://www.projectb.net.au/resources/robot-mechanisms/)
 - [10 DECODE Robot Reveals | Robot in 30 Hours](https://www.youtube.com/watch?v=wYagNG6AuDc)
+- [ChiefDelphi forums - FTC](https://www.chiefdelphi.com/tag/ftc)
 - [Breaking Down DECODE Strategies](https://www.youtube.com/watch?v=-OVtWJ7MvBo)
 - [DECODE Rules Q&A with Head Referee Erik O](https://www.youtube.com/watch?v=ls1d2uieB3A)
 - [How To Base 2 Robots in FTC DECODE (Working Prototype)](https://www.youtube.com/watch?v=WCBxPpKqzqk)
