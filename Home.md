@@ -4,6 +4,7 @@
 - [Sample Decode Match](https://www.youtube.com/watch?v=oPVnVJPBVG0)
 - [FTC Decode Game animation](https://www.youtube.com/watch?v=LCqWA6gSCXA&t=33s)
 - [FTC Decode Field Tour](https://www.youtube.com/watch?v=lW0NzkG2zAo)
+- [Game and season materials](https://ftc-resources.firstinspires.org/ftc/game)
 - [Adventist Robotics First Tech Challenge Overview](https://www.adventistrobotics.net/ftc/)
 - [Getting started with FTC course](https://adventistrobotics.academy/courses/FTC-GettingStarted) (mainly for coaches, but has general information as well as what you need and budget)
 - [FTC Decode Starter Bots Overview](https://www.youtube.com/watch?v=XH7Lr4aCvSA)
