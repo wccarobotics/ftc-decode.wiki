@@ -20,3 +20,5 @@
 - [DECODE Rules Q&A with Head Referee Erik O](https://www.youtube.com/watch?v=ls1d2uieB3A)
 - [How To Base 2 Robots in FTC DECODE (Working Prototype)](https://www.youtube.com/watch?v=WCBxPpKqzqk)
 - [FTC Open Alliance](https://ftcopenalliance.org/)
+- [Learn Java for FTC](https://github.com/alan412/LearnJavaForFTC) - Free book on how to do robot programming
+- [Brogan M Pratt YouTube Channel](https://www.youtube.com/@BroganMPratt/videos) - Lots of great guides and content
