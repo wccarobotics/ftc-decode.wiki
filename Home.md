@@ -24,3 +24,4 @@
 - [Brogan M Pratt YouTube Channel](https://www.youtube.com/@BroganMPratt/videos) - Lots of great guides and content
 - [SparkFun Optical Tracking Odometry Sensor](https://www.sparkfun.com/sparkfun-optical-tracking-odometry-sensor-paa5160e1-qwiic.html) - [Review](https://www.youtube.com/watch?v=CwA8z17NoIQ)
 - [Karthik: Effective FIRST Strategies](https://www.youtube.com/watch?v=5fifL47TvzE) - Great presentation, focuses more on FRC than FTC, but generally applicable.
+- [Intake and Shooter prototypes](https://www.youtube.com/watch?v=vHmmHiVJCOg)
