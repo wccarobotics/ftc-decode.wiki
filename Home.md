@@ -26,3 +26,4 @@
 - [Karthik: Effective FIRST Strategies](https://www.youtube.com/watch?v=5fifL47TvzE) - Great presentation, focuses more on FRC than FTC, but generally applicable.
 - [Intake and Shooter prototypes](https://www.youtube.com/watch?v=vHmmHiVJCOg)
 - [DECODE Top 15 Ri30H/Ri3D Robots](https://www.youtube.com/watch?v=bPrqckPORgY)
+- [How Do I Intake Artifacts in DECODE?](https://www.youtube.com/watch?v=WvfgvSaHOWg)
