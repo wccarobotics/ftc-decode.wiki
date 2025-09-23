@@ -27,3 +27,4 @@
 - [Intake and Shooter prototypes](https://www.youtube.com/watch?v=vHmmHiVJCOg)
 - [DECODE Top 15 Ri30H/Ri3D Robots](https://www.youtube.com/watch?v=bPrqckPORgY)
 - [How Do I Intake Artifacts in DECODE?](https://www.youtube.com/watch?v=WvfgvSaHOWg)
+- [FTC DECODE Intake Testing](https://www.youtube.com/shorts/7yjyaEFznFE) - Cool mechanism for intake with stage 1 that can raise/lower
