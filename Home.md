@@ -28,3 +28,4 @@
 - [DECODE Top 15 Ri30H/Ri3D Robots](https://www.youtube.com/watch?v=bPrqckPORgY)
 - [How Do I Intake Artifacts in DECODE?](https://www.youtube.com/watch?v=WvfgvSaHOWg)
 - [FTC DECODE Intake Testing](https://www.youtube.com/shorts/7yjyaEFznFE) - Cool mechanism for intake with stage 1 that can raise/lower
+- [DECODE Super Early Bot](https://www.youtube.com/watch?v=wtyaIgu4lgY) - Description has nice details about parts used and good / bad aspects of robot
