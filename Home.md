@@ -30,3 +30,4 @@
 - [FTC DECODE Intake Testing](https://www.youtube.com/shorts/7yjyaEFznFE) - Cool mechanism for intake with stage 1 that can raise/lower
 - [DECODE Super Early Bot](https://www.youtube.com/watch?v=wtyaIgu4lgY) - Description has nice details about parts used and good / bad aspects of robot
 - [Rubber band intake prototyping](https://www.youtube.com/shorts/fL5bxxpAgNI)
+- [DECODE Early Season Game Play Analysis](https://www.youtube.com/shorts/fL5bxxpAgNI)
