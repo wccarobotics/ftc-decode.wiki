@@ -21,6 +21,7 @@
 - [How To Base 2 Robots in FTC DECODE (Working Prototype)](https://www.youtube.com/watch?v=WCBxPpKqzqk)
 - [FTC Open Alliance](https://ftcopenalliance.org/)
 - [Learn Java for FTC](https://github.com/alan412/LearnJavaForFTC) - Free book on how to do robot programming
+- [FTC SIM](https://ftcsim.org/)
 - [Brogan M Pratt YouTube Channel](https://www.youtube.com/@BroganMPratt/videos) - Lots of great guides and content
 - [SparkFun Optical Tracking Odometry Sensor](https://www.sparkfun.com/sparkfun-optical-tracking-odometry-sensor-paa5160e1-qwiic.html) - [Review](https://www.youtube.com/watch?v=CwA8z17NoIQ)
 - [Karthik: Effective FIRST Strategies](https://www.youtube.com/watch?v=5fifL47TvzE) - Great presentation, focuses more on FRC than FTC, but generally applicable.
