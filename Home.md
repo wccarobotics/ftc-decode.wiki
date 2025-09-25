@@ -33,3 +33,4 @@
 - [DECODE Super Early Bot](https://www.youtube.com/watch?v=wtyaIgu4lgY) - Description has nice details about parts used and good / bad aspects of robot
 - [Rubber band intake prototyping](https://www.youtube.com/shorts/fL5bxxpAgNI)
 - [DECODE Early Season Game Play Analysis](https://www.youtube.com/shorts/fL5bxxpAgNI)
+- [GoBilda pinpoint odometry computer](https://www.gobilda.com/pinpoint-odometry-computer-imu-sensor-fusion-for-2-wheel-odometry/)
