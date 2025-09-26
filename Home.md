@@ -1,36 +1,54 @@
 # Links to learn more about First Tech Challenge and this season
 
 - [First Tech Challenge Intro Video](https://www.youtube.com/watch?v=y5NPp_5KHuk)
-- [Sample Decode Match](https://www.youtube.com/watch?v=oPVnVJPBVG0)
 - [FTC Decode Game animation](https://www.youtube.com/watch?v=LCqWA6gSCXA&t=33s)
 - [FTC Decode Field Tour](https://www.youtube.com/watch?v=lW0NzkG2zAo)
 - [Game and season materials](https://ftc-resources.firstinspires.org/ftc/game)
-- [Adventist Robotics First Tech Challenge Overview](https://www.adventistrobotics.net/ftc/)
-- [Getting started with FTC course](https://adventistrobotics.academy/courses/FTC-GettingStarted) (mainly for coaches, but has general information as well as what you need and budget)
 - [FTC Decode Starter Bots Overview](https://www.youtube.com/watch?v=XH7Lr4aCvSA)
 - [FTC Decode GoBilda Starter Bot Overview](https://www.youtube.com/watch?v=3n0xPFWnOes)
-- [How to play FTC Decode](https://www.youtube.com/watch?v=FKJBwj4Aga8)
-- [Robot in 30 hours shooting and intake prototypes](https://www.youtube.com/watch?v=E784vkpJK-g)
-- [Analyzing and Breaking Down the 2026 FTC Game, Decode! | FTC Strategy Analysis](https://www.youtube.com/watch?v=p0O9iQno-AM)
+- [Sample Decode Match](https://www.youtube.com/watch?v=oPVnVJPBVG0)
+- [Adventist Robotics First Tech Challenge Overview](https://www.adventistrobotics.net/ftc/)
+- [Getting started with FTC course](https://adventistrobotics.academy/courses/FTC-GettingStarted) (mainly for coaches, but has general information as well as what you need and budget)
+
+# General
+
+- [Karthik: Effective FIRST Strategies](https://www.youtube.com/watch?v=5fifL47TvzE) - Great presentation, focuses more on FRC than FTC, but generally applicable.
 - [Game Manual 0](https://gm0.org/en/latest/)
-- [Tech Toolbox](https://ftc-tech-toolbox.vercel.app/docs/category/getting-started) - Lots of guidance on programming FTC robots.
+- [Brogan M Pratt YouTube Channel](https://www.youtube.com/@BroganMPratt/videos) - Lots of great guides and content
+- [ChiefDelphi forums - FTC](https://www.chiefdelphi.com/tag/ftc)
+- [FTC Open Alliance](https://ftcopenalliance.org/)
+- [DECODE Rules Q&A with Head Referee Erik O](https://www.youtube.com/watch?v=ls1d2uieB3A)
+
+# Bots and prototypes
+
+- [Robot in 30 hours shooting and intake prototypes](https://www.youtube.com/watch?v=E784vkpJK-g)
 - [The Unofficial FRC Mechanism Encyclopedia – Project Bucephalus](https://www.projectb.net.au/resources/robot-mechanisms/)
 - [10 DECODE Robot Reveals | Robot in 30 Hours](https://www.youtube.com/watch?v=wYagNG6AuDc)
-- [ChiefDelphi forums - FTC](https://www.chiefdelphi.com/tag/ftc)
-- [Breaking Down DECODE Strategies](https://www.youtube.com/watch?v=-OVtWJ7MvBo)
-- [DECODE Rules Q&A with Head Referee Erik O](https://www.youtube.com/watch?v=ls1d2uieB3A)
 - [How To Base 2 Robots in FTC DECODE (Working Prototype)](https://www.youtube.com/watch?v=WCBxPpKqzqk)
-- [FTC Open Alliance](https://ftcopenalliance.org/)
-- [Learn Java for FTC](https://github.com/alan412/LearnJavaForFTC) - Free book on how to do robot programming
-- [FTC SIM](https://ftcsim.org/)
-- [Brogan M Pratt YouTube Channel](https://www.youtube.com/@BroganMPratt/videos) - Lots of great guides and content
-- [SparkFun Optical Tracking Odometry Sensor](https://www.sparkfun.com/sparkfun-optical-tracking-odometry-sensor-paa5160e1-qwiic.html) - [Review](https://www.youtube.com/watch?v=CwA8z17NoIQ)
-- [Karthik: Effective FIRST Strategies](https://www.youtube.com/watch?v=5fifL47TvzE) - Great presentation, focuses more on FRC than FTC, but generally applicable.
+- [How Do I Intake Artifacts in DECODE?](https://www.youtube.com/watch?v=WvfgvSaHOWg)
 - [Intake and Shooter prototypes](https://www.youtube.com/watch?v=vHmmHiVJCOg)
 - [DECODE Top 15 Ri30H/Ri3D Robots](https://www.youtube.com/watch?v=bPrqckPORgY)
-- [How Do I Intake Artifacts in DECODE?](https://www.youtube.com/watch?v=WvfgvSaHOWg)
 - [FTC DECODE Intake Testing](https://www.youtube.com/shorts/7yjyaEFznFE) - Cool mechanism for intake with stage 1 that can raise/lower
 - [DECODE Super Early Bot](https://www.youtube.com/watch?v=wtyaIgu4lgY) - Description has nice details about parts used and good / bad aspects of robot
 - [Rubber band intake prototyping](https://www.youtube.com/shorts/fL5bxxpAgNI)
-- [DECODE Early Season Game Play Analysis](https://www.youtube.com/shorts/fL5bxxpAgNI)
+- [Cool Robots of FTC DECODE | Episode 1](https://www.youtube.com/watch?v=eAkxvWukRr0)
+
+# Components
+
 - [GoBilda pinpoint odometry computer](https://www.gobilda.com/pinpoint-odometry-computer-imu-sensor-fusion-for-2-wheel-odometry/)
+- [SparkFun Optical Tracking Odometry Sensor](https://www.sparkfun.com/sparkfun-optical-tracking-odometry-sensor-paa5160e1-qwiic.html) - [Review](https://www.youtube.com/watch?v=CwA8z17NoIQ)
+
+# Game strategy
+
+- [How to play FTC Decode](https://www.youtube.com/watch?v=FKJBwj4Aga8)
+- [Analyzing and Breaking Down the 2026 FTC Game, Decode! | FTC Strategy Analysis](https://www.youtube.com/watch?v=p0O9iQno-AM)
+- [Breaking Down DECODE Strategies](https://www.youtube.com/watch?v=-OVtWJ7MvBo)
+
+- [DECODE Early Season Game Play Analysis](https://www.youtube.com/shorts/fL5bxxpAgNI)
+
+
+# Programming
+
+- [Learn Java for FTC](https://github.com/alan412/LearnJavaForFTC) - Free book on how to do robot programming
+- [FTC SIM](https://ftcsim.org/)
+- [Tech Toolbox](https://ftc-tech-toolbox.vercel.app/docs/category/getting-started) - Lots of guidance on programming FTC robots.
