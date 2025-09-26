@@ -12,6 +12,8 @@
 
 # General
 
+- [First Tech Challenge Documentation](https://ftc-docs.firstinspires.org/en/latest/index.html)
+- [FTC Wiring Guide](https://ftc-resources.firstinspires.org/ftc/team/robot-wires)
 - [Karthik: Effective FIRST Strategies](https://www.youtube.com/watch?v=5fifL47TvzE) - Great presentation, focuses more on FRC than FTC, but generally applicable.
 - [Game Manual 0](https://gm0.org/en/latest/)
 - [Brogan M Pratt YouTube Channel](https://www.youtube.com/@BroganMPratt/videos) - Lots of great guides and content
@@ -32,6 +34,7 @@
 - [DECODE Super Early Bot](https://www.youtube.com/watch?v=wtyaIgu4lgY) - Description has nice details about parts used and good / bad aspects of robot
 - [Rubber band intake prototyping](https://www.youtube.com/shorts/fL5bxxpAgNI)
 - [Cool Robots of FTC DECODE | Episode 1](https://www.youtube.com/watch?v=eAkxvWukRr0)
+- [GoBilda Robot in 3 days](https://www.youtube.com/watch?v=wp4r___y_O4) - We may get some ideas on how to improve the starter bot from this video
 
 # Components
 
@@ -43,7 +46,6 @@
 - [How to play FTC Decode](https://www.youtube.com/watch?v=FKJBwj4Aga8)
 - [Analyzing and Breaking Down the 2026 FTC Game, Decode! | FTC Strategy Analysis](https://www.youtube.com/watch?v=p0O9iQno-AM)
 - [Breaking Down DECODE Strategies](https://www.youtube.com/watch?v=-OVtWJ7MvBo)
-
 - [DECODE Early Season Game Play Analysis](https://www.youtube.com/shorts/fL5bxxpAgNI)
 
 
