@@ -58,3 +58,4 @@
 # Wiring
 
 - [Common Wiring Failures](https://www.youtube.com/watch?v=7cNAS4TRyOs)
+- [Beginners Guide to Wiring Robots](https://www.youtube.com/watch?v=vTWrPpdZegQ)
