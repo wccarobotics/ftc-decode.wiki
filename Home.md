@@ -35,6 +35,7 @@
 - [Rubber band intake prototyping](https://www.youtube.com/shorts/fL5bxxpAgNI)
 - [Cool Robots of FTC DECODE | Episode 1](https://www.youtube.com/watch?v=eAkxvWukRr0)
 - [GoBilda Robot in 3 days](https://www.youtube.com/watch?v=wp4r___y_O4) - We may get some ideas on how to improve the starter bot from this video
+- [FTC Decode Launcher Automatic Speed Adjustment](https://www.youtube.com/watch?v=H8AQiKSFLRs)
 
 # Components
 
