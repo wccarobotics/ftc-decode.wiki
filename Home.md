@@ -36,6 +36,7 @@
 - [Cool Robots of FTC DECODE | Episode 1](https://www.youtube.com/watch?v=eAkxvWukRr0)
 - [GoBilda Robot in 3 days](https://www.youtube.com/watch?v=wp4r___y_O4) - We may get some ideas on how to improve the starter bot from this video
 - [FTC Decode Launcher Automatic Speed Adjustment](https://www.youtube.com/watch?v=H8AQiKSFLRs)
+- [EveryBot](https://github.com/dotnet/sdk/pull/51134) - A full bot with instructions for building.  Similar to a starter bot but is created by an FRC team, uses 3D printed parts, and has an intake.
 
 # Components
 
@@ -60,3 +61,8 @@
 
 - [Common Wiring Failures](https://www.youtube.com/watch?v=7cNAS4TRyOs)
 - [Beginners Guide to Wiring Robots](https://www.youtube.com/watch?v=vTWrPpdZegQ)
+
+# CAD
+
+- [FRC Design learning course](https://frcdesign.org/learning-course/)
+- [OnShape4FRC](https://onshape4frc.com/robochargers-curriculum#week1)
