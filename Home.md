@@ -38,6 +38,10 @@
 - [FTC Decode Launcher Automatic Speed Adjustment](https://www.youtube.com/watch?v=H8AQiKSFLRs)
 - [EveryBot](https://github.com/dotnet/sdk/pull/51134) - A full bot with instructions for building.  Similar to a starter bot but is created by an FRC team, uses 3D printed parts, and has an intake.
 
+# Robot Design
+
+- [Chassis & Drivetrain Basics](https://www.youtube.com/watch?v=KUwyqYKgw9I)
+
 # Components
 
 - [GoBilda pinpoint odometry computer](https://www.gobilda.com/pinpoint-odometry-computer-imu-sensor-fusion-for-2-wheel-odometry/)
