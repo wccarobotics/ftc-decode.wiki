@@ -40,6 +40,7 @@
 - [Dinonaut robot in 30 days](https://www.youtube.com/watch?v=nGT5ZpLx3rk)
 - [Robits Federer Robot](https://www.youtube.com/watch?v=nH-m_s7jECE)
 - [HOW Sprint 1](https://www.youtube.com/watch?v=p8vjmaFL3nY)
+- [Lorentz Engineering Shooter testing](https://www.youtube.com/watch?v=PK-z2zCJuCw)
 
 # Robot Design
 
