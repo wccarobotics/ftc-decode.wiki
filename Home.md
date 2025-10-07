@@ -36,7 +36,7 @@
 - [Cool Robots of FTC DECODE | Episode 1](https://www.youtube.com/watch?v=eAkxvWukRr0)
 - [GoBilda Robot in 3 days](https://www.youtube.com/watch?v=wp4r___y_O4) - We may get some ideas on how to improve the starter bot from this video
 - [FTC Decode Launcher Automatic Speed Adjustment](https://www.youtube.com/watch?v=H8AQiKSFLRs)
-- [EveryBot](https://github.com/dotnet/sdk/pull/51134) - A full bot with instructions for building.  Similar to a starter bot but is created by an FRC team, uses 3D printed parts, and has an intake.
+- [EveryBot](https://www.chiefdelphi.com/t/the-2025-2026-robonauts-ftc-everybot-low-resource-build/505709) - A full bot with instructions for building.  Similar to a starter bot but is created by an FRC team, uses 3D printed parts, and has an intake.
 - [Dinonaut robot in 30 days](https://www.youtube.com/watch?v=nGT5ZpLx3rk)
 - [Robits Federer Robot](https://www.youtube.com/watch?v=nH-m_s7jECE)
 - [HOW Sprint 1](https://www.youtube.com/watch?v=p8vjmaFL3nY)
