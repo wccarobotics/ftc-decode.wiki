@@ -38,6 +38,7 @@
 - [FTC Decode Launcher Automatic Speed Adjustment](https://www.youtube.com/watch?v=H8AQiKSFLRs)
 - [EveryBot](https://github.com/dotnet/sdk/pull/51134) - A full bot with instructions for building.  Similar to a starter bot but is created by an FRC team, uses 3D printed parts, and has an intake.
 - [Dinonaut robot in 30 days](https://www.youtube.com/watch?v=nGT5ZpLx3rk)
+- [Robits Federer Robot](https://www.youtube.com/watch?v=nH-m_s7jECE)
 
 # Robot Design
 
