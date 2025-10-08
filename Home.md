@@ -45,6 +45,7 @@
 # Robot Design
 
 - [Chassis & Drivetrain Basics](https://www.youtube.com/watch?v=KUwyqYKgw9I)
+- [How to build a reliable robot](https://www.youtube.com/watch?v=F-lum7kN43M)
 
 # Components
 
