@@ -60,11 +60,6 @@
 - [Breaking Down DECODE Strategies](https://www.youtube.com/watch?v=-OVtWJ7MvBo)
 - [DECODE Early Season Game Play Analysis](https://www.youtube.com/shorts/fL5bxxpAgNI)
 
-# Wiring
-
-- [Common Wiring Failures](https://www.youtube.com/watch?v=7cNAS4TRyOs)
-- [Beginners Guide to Wiring Robots](https://www.youtube.com/watch?v=vTWrPpdZegQ)
-
 # CAD
 
 - [FRC Design learning course](https://frcdesign.org/learning-course/)
