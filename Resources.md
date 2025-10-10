@@ -59,8 +59,3 @@
 - [Analyzing and Breaking Down the 2026 FTC Game, Decode! | FTC Strategy Analysis](https://www.youtube.com/watch?v=p0O9iQno-AM)
 - [Breaking Down DECODE Strategies](https://www.youtube.com/watch?v=-OVtWJ7MvBo)
 - [DECODE Early Season Game Play Analysis](https://www.youtube.com/shorts/fL5bxxpAgNI)
-
-# CAD
-
-- [FRC Design learning course](https://frcdesign.org/learning-course/)
-- [OnShape4FRC](https://onshape4frc.com/robochargers-curriculum#week1)
