@@ -41,6 +41,7 @@
 - [Robits Federer Robot](https://www.youtube.com/watch?v=nH-m_s7jECE)
 - [HOW Sprint 1](https://www.youtube.com/watch?v=p8vjmaFL3nY)
 - [Lorentz Engineering Shooter testing](https://www.youtube.com/watch?v=PK-z2zCJuCw)
+- [Cool Robots of DECODE | Episode 3](https://www.youtube.com/watch?v=PUZwxe15n6M)
 
 # Robot Design
 
