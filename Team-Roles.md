@@ -1,4 +1,4 @@
-There's a lot of different things for team members to do in FTC!  Take a look at the following roles and think about which ones you would be interested in doing.  We'll probably want several team members for each role, and each team member should have several roles.
+There's a lot of different things for team members to do in FTC!  We'll probably want several team members for each role, and each team member should have several roles.
 
 - **Design and Build** - Build the starter bot.  Then design and build improvements to it.  This should involve prototyping and iteration to test out mechanisms.
   - **CAD** - [Computer Aided Design](https://gm0.org/en/latest/docs/design-skills/cad.html).  Basically using computer programs to design a 3D model of the robot or a mechanism.
