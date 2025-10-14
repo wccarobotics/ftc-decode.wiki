@@ -8,3 +8,4 @@ If you're using a laptop for CAD, I recommend plugging in a mouse, as I've found
 
 - [Game Manual 0 CAD page](https://gm0.org/en/latest/docs/design-skills/cad.html)
 - [OnShape4FRC](https://onshape4frc.com/robochargers-curriculum#week1) - Another FRC OnShape tutorial
+- [Intro to Onshape for FTC - Parallel Plate Drivetrain Tutorial](https://www.youtube.com/watch?v=5_OwnedxD5M)
