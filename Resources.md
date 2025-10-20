@@ -60,3 +60,4 @@
 - [Analyzing and Breaking Down the 2026 FTC Game, Decode! | FTC Strategy Analysis](https://www.youtube.com/watch?v=p0O9iQno-AM)
 - [Breaking Down DECODE Strategies](https://www.youtube.com/watch?v=-OVtWJ7MvBo)
 - [DECODE Early Season Game Play Analysis](https://www.youtube.com/shorts/fL5bxxpAgNI)
+- [FTC Preview event final match](https://www.youtube.com/watch?v=I5Ygq3Gi4Nw) - High level gameplay
