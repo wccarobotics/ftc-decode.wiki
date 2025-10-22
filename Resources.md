@@ -43,7 +43,7 @@
 - [Lorentz Engineering Shooter testing](https://www.youtube.com/watch?v=PK-z2zCJuCw)
 - [Cool Robots of DECODE | Episode 3](https://www.youtube.com/watch?v=PUZwxe15n6M)
 - [Raider Robotics FIRST TECH CHALLENGE (Week 2) Check in](https://www.youtube.com/watch?v=EWSxut8x4As)
-- [BaseBot / BaseBot+](https://www.dbsrobotics.org/basebot/) - A simple, low cost robot with CAD available.
+- [BaseBot / BaseBot+](https://www.dbsrobotics.org/basebot/) - A simple, low cost robot with CAD available. [Interview](https://www.youtube.com/watch?v=fZeT4VeyaVY)
 
 # Robot Design
 
