@@ -65,4 +65,4 @@
 # Match recordings
 
 - [FTC Preview event final match](https://www.youtube.com/watch?v=I5Ygq3Gi4Nw) - High level gameplay
-- [Silicon Forest Scrimmage](https://www.youtube.com/watch?v=BAU0O1_mSYE)
+- [Silicon Forest Scrimmage](https://www.youtube.com/watch?v=BAU0O1_mSYE) - See match 19 for great defense (against 19439, blue)
