@@ -3,6 +3,7 @@
 - [Learn Java for FTC](https://github.com/alan412/LearnJavaForFTC) - Free book on how to do robot programming
 - [FTC SIM](https://ftcsim.org/)
 - [Tech Toolbox](https://ftc-tech-toolbox.vercel.app/docs/category/getting-started) - Lots of guidance on programming FTC robots.
+- [Seattle Solvers Interview](https://www.youtube.com/watch?v=LoU7EZCF1cM&t=1s) - Shows advanced robot with swerve and turret.  Also goes over some of their code.  Code is here: https://github.com/FTC-23511/Decode-2026
 
 # Exercises
 
