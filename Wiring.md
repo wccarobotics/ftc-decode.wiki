@@ -9,7 +9,7 @@
 
 [GoBilda FTC Starter Bot Wiring Diagram](https://cdn11.bigcommerce.com/s-x56mtydx1w/images/stencil/original/products/2408/15198/3200-2526-0001-Product-Insight-7__99063.1758124793.png?c=1)
 
-[Control Hub User Manual](https://revrobotics.ca/content/docs/[REV-31-1595-UM.pdf](https://revrobotics.ca/content/docs/REV-31-1595-UM.pdf)) - See pinout on page 4
+[Control Hub User Manual](https://revrobotics.ca/content/docs/REV-31-1595-UM.pdf) - See pinout on page 4
 
 | Port | Description | Device | Description |
 | ---- | ----------- | ------ | ----------- |
