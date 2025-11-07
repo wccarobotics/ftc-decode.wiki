@@ -8,3 +8,7 @@
 - Tested robot and scoring
 - Launcher could score but was not entirely consistent
 - Screws kept loosening - We need Locktite!
+
+# 11/7/2025
+
+- Chain link broke
