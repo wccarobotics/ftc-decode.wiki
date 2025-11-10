@@ -17,4 +17,4 @@
 - added variable launch speed
 - when shooting high doesn't really go forward
 - launch angle should be adjusted
-- at around 1000 rmp you can cycle balls
+- at around 1000 rpm you can cycle balls
