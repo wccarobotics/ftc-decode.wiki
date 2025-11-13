@@ -22,5 +22,6 @@
 | E2 | Motor 2 Encoder | FE | Flywheel Motor Encoder |
 | S0 | Servo 0 | LFS | Left Feeder Servo |
 | S2 | Servo 2 | RFS | Right Feeder Servo |
+| S4 | Servo 4 | DS | Deflector Servo |
 
 
