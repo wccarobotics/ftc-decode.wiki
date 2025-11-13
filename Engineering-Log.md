@@ -18,3 +18,6 @@
 - when shooting high doesn't really go forward
 - launch angle should be adjusted
 - at around 1000 rpm you can cycle balls
+
+# 11/11/2025 - 11/12/2025
+- Adding servo for adjustable launch angle
