@@ -21,3 +21,9 @@
 
 # 11/11/2025 - 11/12/2025
 - Adding servo for adjustable launch angle
+
+# 11/13/2025
+- Recorded "What is FTC?" video
+
+# 11/17/2025
+- Programmed controls for adjustable launch angle servo
