@@ -47,6 +47,12 @@
 - Money!
 - Give us money!
 - Robots are kind of expensive.
+- OK, but we're not actually expecting everyone to donate money to our team.
+- One easy way to help out is to follow us on all the social media platforms.
+- You can find links to them all on our website at wccarobotics.github.io
+- Liking our videos and commenting on them also helps
+- Tell us what you think or ask us questions!
+- 
 
 
 # Short: Improving the GoBilda starter bot
