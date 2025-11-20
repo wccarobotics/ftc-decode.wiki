@@ -61,13 +61,16 @@
 - You can also be a mentor for our team
 - A mentor is someone with expertise in a specific area that they can help us with
 - That area could be something engineering related like programming, computer aided design, or custom fabrication.
-- But there are also a lot of non-technical areas that we could have mentors for:
+- But there are also a lot of non-technical areas where mentors could help us:
   - project management
   - fundraising
   - marketing
   - social media
   - brainstorming and creative problem solving
-
+- We hope you're excited about our team.
+- Remember to follow us on social media
+- And consider volunteering as a mentor or assistant coach
+- And if you'd like to donate to our team, we certainly appreciate that as well!
 
 
 # Short: Improving the GoBilda starter bot
