@@ -12,7 +12,7 @@
 - First Tech Challenge is a robotics competition for 7th through 12th graders.
 - You have to build and program a robot to play in a robot game.
 - There's a different game every year.
-- This year, the main way to score points is by getting these balls, called artifacts, into your alliances goal.
+- This year, the main way to score points is by getting these balls, called artifacts, into your alliance's goal.
 - The game is played with 2 alliances of two robots each.
 - so there will be four robots playing on this 12 foot by 12 foot field during a game.
 - The match starts off with 30 seconds of autonomous period where the robot runs using pre-programmed logic.
