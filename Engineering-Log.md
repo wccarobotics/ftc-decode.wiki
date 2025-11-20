@@ -27,5 +27,7 @@
 
 # 11/17/2025
 - Programmed controls for adjustable launch angle servo
+
 # 11/19/2025
 - Right at the limit for the launch area 3800rpm with around 30 degrees is around what works.
+- Finished adding pinpoint odometry and started testing and adding code for it
