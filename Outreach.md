@@ -21,8 +21,9 @@
 
 # Short: How our bot works
 
-- Our robot this year is based on a starter bot from a company called GoBilda.
-- A starter bot is a robot that you can build from a kit using insructions,
+- This is our First Tech Challenge robot.
+- It's based on a starter bot from a company called GoBilda.
+- A starter bot is a robot that you can build from a kit using instructions,
 - and that can do the basic things necessary to play the game.
 - The most important thing for a robot to do is to drive around!
 - This robot uses what's called a tank drive.
