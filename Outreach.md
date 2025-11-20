@@ -47,12 +47,27 @@
 - Money!
 - Give us money!
 - Robots are kind of expensive.
+- So we need money!
 - OK, but we're not actually expecting everyone to donate money to our team.
 - One easy way to help out is to follow us on all the social media platforms.
 - You can find links to them all on our website at wccarobotics.github.io
 - Liking our videos and commenting on them also helps
 - Tell us what you think or ask us questions!
-- 
+- This will help our videos reach more people,
+- which could help us win the Reach award at the championship tournament
+- Another way to help support our team is to volunteer
+- You could be an assistant coach,
+- and you don't need to know anything about robotics or engineering.
+- You can also be a mentor for our team
+- A mentor is someone with expertise in a specific area that they can help us with
+- That area could be something engineering related like programming, computer aided design, or custom fabrication.
+- But there are also a lot of non-technical areas that we could have mentors for:
+  - project management
+  - fundraising
+  - marketing
+  - social media
+  - brainstorming and creative problem solving
+
 
 
 # Short: Improving the GoBilda starter bot
