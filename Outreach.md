@@ -38,11 +38,18 @@
 - The starter bot is meant to be a base that can help teams get up and running quickly,
 - and that teams can adapt and improve upon.
 - We've made a few changes already and have plenty of other ideas
-- We'll talk about those more in a future video
+- We'll talk about those more in future videos
 - Remember to like, subscribe, and follow to help support our team.  Thanks!
+
+# Short: How you can support our team
+
+- How can you help support our robotics team?
+- Money!
+- Give us money!
+- Robots are kind of expensive.
+
 
 # Short: Improving the GoBilda starter bot
 
 
 
-# Short: How you can support our team
