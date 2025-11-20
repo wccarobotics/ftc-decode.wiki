@@ -21,6 +21,27 @@
 
 # Short: How our bot works
 
-# Short: How we'd like to improve our bot
+- Our robot this year is based on a starter bot from a company called GoBilda.
+- A starter bot is a robot that you can build from a kit using insructions,
+- and that can do the basic things necessary to play the game.
+- The most important thing for a robot to do is to drive around!
+- This robot uses what's called a tank drive.
+- It has a different motor powering these two wheels,
+- So if they both turn the same direction the robot will drive straight
+- If they turn in opposite directions the robot will spin around
+- The robot can be pretty fast!
+- A human player can load 3 artifacts into the robot when it's in the loading zone.
+- When the robot is ready to launch an artifact, the flywheel spins up to speed
+- and then these two servos spin these wheels to feed an artifact into the launcher
+- and the artifact shoots up and into the goal
+- The starter bot is meant to be a base that can help teams get up and running quickly,
+- and that teams can adapt and improve upon.
+- We've made a few changes already and have plenty of other ideas
+- We'll talk about those more in a future video
+- Remember to like, subscribe, and follow to help support our team.  Thanks!
+
+# Short: Improving the GoBilda starter bot
+
+
 
 # Short: How you can support our team
