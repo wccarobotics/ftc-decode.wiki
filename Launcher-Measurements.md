@@ -3,3 +3,5 @@
 
 - 4 feet
   - 47 degrees @ 3700 rpm
+- 3 feet
+  - 47 degrees @ 2800 rpm
