@@ -9,3 +9,5 @@
   - 45 degrees @ 2700 rpm
 - 1 foot
   - 40 degrees @ 2700 rpm
+- 0 feet
+  - 0 degrees @ 2400 rpm
