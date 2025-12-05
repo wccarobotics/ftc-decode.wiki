@@ -68,3 +68,4 @@
 - [FTC Preview event final match](https://www.youtube.com/watch?v=I5Ygq3Gi4Nw) - High level gameplay
 - [Silicon Forest Scrimmage](https://www.youtube.com/watch?v=BAU0O1_mSYE) - See match 19 for great defense (against 19439, blue)
 - [SoCal FTC League V Meet 0](https://www.youtube.com/watch?v=5sSlMSVcX9o) - First match video didn't work, starts working around 22:00
+- [Hawaii League Meet #2] - Match 10, see defense being played on a high scoring robot
