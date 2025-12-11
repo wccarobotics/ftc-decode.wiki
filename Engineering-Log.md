@@ -37,4 +37,4 @@
 
 # 11/4/25
 - filmed video
-- re-enforced angle ramp
+- re-enforced angle ramp so it's supported on both side
