@@ -31,3 +31,8 @@
 # 11/19/2025
 - Right at the limit for the launch area 3800rpm with around 30 degrees is around what works.
 - Finished adding pinpoint odometry and started testing and adding code for it
+
+# 11/23-30/25
+- added auto aim
+# 11/4/25
+- filmed video
