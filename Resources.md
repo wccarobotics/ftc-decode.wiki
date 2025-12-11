@@ -62,6 +62,7 @@
 - [Breaking Down DECODE Strategies](https://www.youtube.com/watch?v=-OVtWJ7MvBo)
 - [DECODE Early Season Game Play Analysis](https://www.youtube.com/shorts/fL5bxxpAgNI)
 - [Foul farming and 900 point match](https://youtu.be/62Y4dhCb65w?si=aH7kmU66LWtGHyYk&t=605)
+- [Why Far Launch Zones Win Matches | FTC FUNalysis – DECODE](https://www.youtube.com/watch?v=ClOEAFz3AkA)
 
 # Match recordings
 
