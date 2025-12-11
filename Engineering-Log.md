@@ -34,5 +34,7 @@
 
 # 11/23-30/25
 - added auto aim
+
 # 11/4/25
 - filmed video
+- re-enforced angle ramp
