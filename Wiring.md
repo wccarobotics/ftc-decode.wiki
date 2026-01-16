@@ -25,3 +25,24 @@
 | S4 | Servo 4 | DS | Deflector Servo |
 
 
+# RI3D Pinout
+
+| Port | Description | Device | Description |
+| ---- | ----------- | ------ | ----------- |
+| Batt | Battery | Batt | Battery / Power Switch |
+| M0 | Motor 0 | LB | Left Back Motor |
+| E0 | Motor 0 Encoder | LB | Left Back Motor Encoder |
+| M1 | Motor 1 | RB | Right Back Motor |
+| E1 | Motor 1 Encoder | RB | Right Back Motor Encoder |
+| M2 | Motor 2 | LF | Left Front Motor |
+| E2 | Motor 2 Encoder | LF | Left Front Motor Encoder |
+| M3 | Motor 3 | RF | Right Front Motor |
+| E3 | Motor 3 Encoder | RF | Right Front Motor Encoder |
+| XM0 | Expansion Hub Motor 0 | RFW | Right Flywheel Motor |
+| XE0 | Expansion Hub Motor 0 Encoder | RFWE | Right Flywheel Motor Encoder |
+| XM1 | Expansion Hub Motor 1 | LFW | Left Flywheel Motor |
+| XE1 | Expansion Hub Motor 1 Encoder | LFWE | Left Flywheel Motor Encoder |
+| XM2 | Expansion Hub Motor 2 | IM | Intake Motor |
+| XE2 | Expansion Hub Motor 2 Encoder | IME | Intake Motor Encoder |
+
+
