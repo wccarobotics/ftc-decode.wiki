@@ -44,5 +44,8 @@
 | XE1 | Expansion Hub Motor 1 Encoder | LFWE | Left Flywheel Motor Encoder |
 | XM2 | Expansion Hub Motor 2 | IM | Intake Motor |
 | XE2 | Expansion Hub Motor 2 Encoder | IME | Intake Motor Encoder |
+| XS0 | Expansion Hub Servo 0 | DS | Diverter Servo |
+| XS2 | Expansion Hub Servo 2 | RFS | Right Feeder Servo |
+| S0 | Servo 0 | LFS | Left Feeder Servo |
 
 
