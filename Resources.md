@@ -20,6 +20,7 @@
 - [ChiefDelphi forums - FTC](https://www.chiefdelphi.com/tag/ftc)
 - [FTC Open Alliance](https://ftcopenalliance.org/)
 - [DECODE Rules Q&A with Head Referee Erik O](https://www.youtube.com/watch?v=ls1d2uieB3A)
+- [Judge Question Bank](https://ftc-resources.firstinspires.org/ftc/event/question-bank)
 
 # Bots and prototypes
 
