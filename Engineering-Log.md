@@ -1,4 +1,8 @@
-
+# before 1/25/26
+- Finished robot in three days.
+- few issues
+  - diverter gets stuck
+  - left launcher doesn't launch right
 # 11/6/2025
 
 - Finished wiring starter bot
