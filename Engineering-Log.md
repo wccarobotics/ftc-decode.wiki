@@ -1,3 +1,7 @@
+# 1/29/2026
+
+Robot weight: 25.2 pounds
+
 # before 1/25/26
 - Why RI3D?
   - Mechanum and intake
