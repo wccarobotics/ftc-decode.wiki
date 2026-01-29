@@ -18,6 +18,7 @@ Robot weight: 25.2 pounds
   - Limelight
   - autopark/aim
   - ball detector
+  - bumpers / wheel protectors
 
 
 
