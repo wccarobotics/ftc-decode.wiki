@@ -14,6 +14,7 @@ Robot weight: 25.2 pounds
   - left launcher doesn't launch right
   - balls sometimes escape and get into wrong spot
   - robot is very hungry and eats too many balls sometimes
+  - Diverter can get pushed too far back on left side
 - future features
   - Limelight
   - autopark/aim
