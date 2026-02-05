@@ -1,6 +1,7 @@
 # 2/5/2026
 
 - Lesly added plate to stop diverter on left of robot.  It wasn't getting stuck but it could get pushed too far back by balls from the intake
+- Auto-aim was not working well, probably due to us not understanding or not having a well defined coordinate system
 - Working on getting Pedro Pathing working
 
 # 1/29/2026
