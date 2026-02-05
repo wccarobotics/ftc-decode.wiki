@@ -1,3 +1,12 @@
+# 2/6/2026
+
+- Got basic Pedro Pathing configuration working and successfully ran localization test
+- Pedro pathing coordinate system:
+  - Red home (opposite from red goal) is 0,0.
+  - Back of field: y =~ 131
+  - Heading pointing from left to right side of field is 0
+  - Counterclockwise rotation is positive
+
 # 2/5/2026
 
 - Lesly added plate to stop diverter on left of robot.  It wasn't getting stuck but it could get pushed too far back by balls from the intake
