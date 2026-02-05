@@ -1,6 +1,12 @@
+# 2/5/2026
+
+- Lesly added plate to stop diverter on left of robot.  It wasn't getting stuck but it could get pushed too far back by balls from the intake
+- Working on getting Pedro Pathing working
+
 # 1/29/2026
 
-Robot weight: 25.2 pounds
+- Robot weight: 25.2 pounds
+- Lesly added plate to stop diverter getting stuck on right of robot
 
 # before 1/25/26
 - Why RI3D?
