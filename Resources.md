@@ -72,5 +72,5 @@
 - [SoCal FTC League V Meet 0](https://www.youtube.com/watch?v=5sSlMSVcX9o) - First match video didn't work, starts working around 22:00
 - [Hawaii League Meet #2] - Match 10, see defense being played on a high scoring robot
 - [MI FTC Championship NW - Marie Curie Division](https://www.youtube.com/live/5AV-nzXyhQs?si=6Xl3zxjS-S-M5eUr&t=18902) - Looks like a GoBilda robot in 3 days being used
-- [23435 Gyrobotic Droids FTC 2026 Miami Qualifier](https://www.youtube.com/watch?v=INXUHdYV3Xk) - First person driver view of extremely good team.  Note callouts between team members.  Also see their interview here: [23435 Gyrobotic Droids | Behind the Bot](https://www.youtube.com/watch?v=INXUHdYV3Xk)
+- [23435 Gyrobotic Droids FTC 2026 Miami Qualifier](https://www.youtube.com/watch?v=yCsoaMx6sCY) - First person driver view of extremely good team.  Note callouts between team members.  Also see their interview here: [23435 Gyrobotic Droids | Behind the Bot](https://www.youtube.com/watch?v=INXUHdYV3Xk)
 - [FTC STL North League League Tournament](https://www.youtube.com/watch?v=x8pxBn5C4fg) - Lower level tournament with level of competition probably a lot closer to what we'll face.
