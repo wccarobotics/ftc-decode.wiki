@@ -22,6 +22,7 @@
 - [DECODE Rules Q&A with Head Referee Erik O](https://www.youtube.com/watch?v=ls1d2uieB3A)
 - [Judge Question Bank](https://ftc-resources.firstinspires.org/ftc/event/question-bank)
 - [Details with the Droids Miami Interview Compilation](https://www.youtube.com/watch?v=BR1Hlo_-5Kc) - Interviews with several different teams at a competition
+- [How to Write a Winning FTC Portfolio](https://www.youtube.com/watch?v=w4jvYll8vpg)
 
 # Bots and prototypes
 
