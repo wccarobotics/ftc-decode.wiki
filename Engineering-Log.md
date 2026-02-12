@@ -1,3 +1,8 @@
+# 2/12/2026
+- Added limelight
+- ramp sometimes gets stuck under rubber bar
+
+
 # 2/5/2026
 
 - Got basic Pedro Pathing configuration working and successfully ran localization test
