@@ -1,7 +1,8 @@
 # 2/12/2026
 - Added limelight
 - ramp sometimes gets stuck under rubber bar
-
+- Lucas suggested programming teleop so that the robot wouldn't let you drive into opponent's gate
+- Ran tests of launcher accuracy / consistency.  Launched artifacts at whiteboard from 5 feet away, made marks where they hit.  Did this for left and right launchers, for single ball in chute pushed by diverter, as well as for the first of two balls loaded.  Shot 15 balls for each of the four scenarios.  Measured offsets from 39 inches (goal height), wrote on board, and took pictures to record.
 
 # 2/5/2026
 
