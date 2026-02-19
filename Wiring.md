@@ -47,5 +47,7 @@
 | XS0 | Expansion Hub Servo 0 | DS | Diverter Servo |
 | XS2 | Expansion Hub Servo 2 | RFS | Right Feeder Servo |
 | S0 | Servo 0 | LFS | Left Feeder Servo |
+| ILC1 | ILC 1 | LLC | Left Launcher Color Sensor |
+| XILC1 | Expansion Hub ILC 1 | RLC | Right Launcher Color Sensor |
 
 
