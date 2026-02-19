@@ -3,6 +3,9 @@
   - Backs up off of goal and shoots 1 shot
   - Had trouble because we got the sign on the angle confused again (-135 instead of 135)
 - Added 2 color sensors to robot to detect presence of artifacts ready to be launched
+- End of launcher ramp kept getting pushed down below "grip bar" below intake, which stopped launch feeding from working
+  - Added 2 zip ties to each side to help hold it in place
+- Improved auto so it can shoot 3 balls
 
 # 2/12/2026
 - Added limelight
