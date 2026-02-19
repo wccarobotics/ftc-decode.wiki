@@ -1,3 +1,9 @@
+# 2/19/2026
+- Got very basic auto working for the first time
+  - Backs up off of goal and shoots 1 shot
+  - Had trouble because we got the sign on the angle confused again (-135 instead of 135)
+- Added 2 color sensors to robot to detect presence of artifacts ready to be launched
+
 # 2/12/2026
 - Added limelight
 - ramp sometimes gets stuck under rubber bar
