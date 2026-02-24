@@ -1,3 +1,8 @@
+# 2/24/2026
+
+- Fighting with getting localization from Limelight, coordinate systems, etc.
+- Looks like we shouldn't use I2C port 0 for pinpoint: https://github.com/ncssm-robotics/ftc-claude/blob/develop/plugins/pinpoint/skills/pinpoint/SKILL.md#dont-use-i2c-port-0
+
 # 2/22/2026
 
 - Added code to automatically switch diverter when a ball is intaken
