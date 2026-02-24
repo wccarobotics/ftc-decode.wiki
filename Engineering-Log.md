@@ -1,3 +1,11 @@
+# 2/22/2026
+
+- Added code to automatically switch diverter when a ball is intaken
+
+# 2/21/2026
+
+- Added mechanism for Limelight camera and getting current pose from it
+
 # 2/19/2026
 - Got very basic auto working for the first time
   - Backs up off of goal and shoots 1 shot
