@@ -14,6 +14,7 @@ TODO list (as much as possible before scrimmage):
 - Remember current position between auto and teleop
 - Far auto program
 - Save selection of alliance and auto program
+- 6 or 9 artifact auto
 - Auto pattern matching
 
 # 2/24/2026
