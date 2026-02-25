@@ -4,8 +4,9 @@
 
 TODO list (as much as possible before scrimmage):
 
-- [ ] Switch to shorter bar holding camera to make sure bot doesn't go outside 18"
-- [ ] Switch to super speed servos
+- [x] Switch to shorter bar holding camera to make sure bot doesn't go outside 18"
+- [x] Switch to super speed servos
+  - [ ] Program super speed servos
 - [ ] Add new color sensors
   - [ ] Auto-intake programming with new color sensors
 - [ ] Add status lights
