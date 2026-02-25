@@ -4,19 +4,19 @@
 
 TODO list (as much as possible before scrimmage):
 
-- Switch to shorter bar holding camera to make sure bot doesn't go outside 18"
-- Switch to super speed servos
-- Add new color sensors
-  - Auto-intake programming with new color sensors
-- Add status lights
-  - Programming for status lights
-- Add guide to keep artifacts in the right position in feeder so that feeder is more reliable
-- Remember current position between auto and teleop
-- Far auto program
-- Save selection of alliance and auto program
-- 6 or 9 artifact auto
-- Auto pattern matching
-- Auto-adjust flywheel speed based on distance (or zone)
+- [ ] Switch to shorter bar holding camera to make sure bot doesn't go outside 18"
+- [ ] Switch to super speed servos
+- [ ] Add new color sensors
+  - [ ] Auto-intake programming with new color sensors
+- [ ] Add status lights
+  - [ ] Programming for status lights
+- [ ] Add guide to keep artifacts in the right position in feeder so that feeder is more reliable
+- [ ] Remember current position between auto and teleop
+- [ ] Far auto program
+- [ ] Save selection of alliance and auto program
+- [ ] 6 or 9 artifact auto
+- [ ] Auto pattern matching
+- [ ] Auto-adjust flywheel speed based on distance (or zone)
 
 # 2/24/2026
 
