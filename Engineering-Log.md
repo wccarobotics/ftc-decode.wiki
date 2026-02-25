@@ -1,3 +1,20 @@
+# 2/25/2026
+
+- Still couldn't figure out MegaTag2 with Limelight
+
+TODO list (as much as possible before scrimmage):
+
+- Switch to shorter bar holding camera to make sure bot doesn't go outside 18"
+- Switch to super speed servos
+- Add new color sensors
+  - Auto-intake programming with new color sensors
+- Add status lights
+  - Programming for status lights
+- Add guide to keep artifacts in the right position in feeder so that feeder is more reliable
+- Remember current position between auto and teleop
+- Far auto program
+- Save selection of alliance and auto program
+
 # 2/24/2026
 
 - Fighting with getting localization from Limelight, coordinate systems, etc.
