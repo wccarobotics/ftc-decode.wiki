@@ -12,12 +12,14 @@ TODO list (as much as possible before scrimmage):
 - [ ] Add status lights
   - [ ] Programming for status lights
 - [ ] Add guide to keep artifacts in the right position in feeder so that feeder is more reliable
-- [ ] Remember current position between auto and teleop
+- [x] Remember current position between auto and teleop
 - [ ] Far auto program
-- [ ] Save selection of alliance and auto program
+- [x] Save selection of alliance
+  - [ ] Save selection of auto program
 - [ ] 6 or 9 artifact auto
 - [ ] Auto pattern matching
 - [ ] Auto-adjust flywheel speed based on distance (or zone)
+- [ ] Prevent robot from hitting gate
 
 # 2/24/2026
 
