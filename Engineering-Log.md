@@ -1,3 +1,28 @@
+# 3/1/2026
+- Competed in Adventist Robotics FTC Carolina Scrimmage.
+- Came in 2nd place (out of 8) in qualification matches, and placed first place in playoffs!
+- Tried to get auto aim working with limelight, didn't seem to work, seemingly because pedro pathing doesn't want to spin in place.
+
+Notes for things to do or remember from scrimmage:
+
+- Intake gear came loose once during match, preventing intake from running
+- Inspection - uninstall robot program from driver hub and fix control hub name
+- Make robot more tolerant for bad starting position - use limelight to fix localization
+- Fix aim and figure out how to rotate in place with Pedro pathing
+- Faster robot sign switching
+- Turn off flywheel automatically when no artifacts are loaded - avoid penalty for flywheel running at end of match. 
+- Auto - don’t intake if we already control 3 artifacts - avoid penalties for launching outside of launch area or controlling too many artifacts
+- Make intake command to avoid repeating complicated intake logic for intaking artifacts from spike marks
+- Another battery charger would be nice
+- Add far auto, and maybe move only autos
+- Patterns for auto
+- Auto park for teleop
+
+
+# 2/28/2026
+- Added LaunchAllCommand and updated auto to try to score 9 artifacts
+- Added guide to right launcher to more reliably feed and launch artifact
+
 # 2/25/2026
 
 - Still couldn't figure out MegaTag2 with Limelight
@@ -6,17 +31,17 @@ TODO list (as much as possible before scrimmage):
 
 - [x] Switch to shorter bar holding camera to make sure bot doesn't go outside 18"
 - [x] Switch to super speed servos
-  - [ ] Program super speed servos
-- [ ] Add new color sensors
+  - [x] Program super speed servos
+- [x] Add new color sensors
   - [ ] Auto-intake programming with new color sensors
 - [ ] Add status lights
   - [ ] Programming for status lights
-- [ ] Add guide to keep artifacts in the right position in feeder so that feeder is more reliable
+- [x] Add guide to keep artifacts in the right position in feeder so that feeder is more reliable
 - [x] Remember current position between auto and teleop
 - [x] Save selection of alliance
   - [ ] Save selection of auto program
 - [ ] Far auto program
-- [ ] 6 or 9 artifact auto
+- [x] 6 or 9 artifact auto
 - [ ] Auto pattern matching
 - [ ] Auto-adjust flywheel speed based on distance (or zone)
 - [ ] Prevent robot from hitting gate
