@@ -17,7 +17,7 @@ Notes for things to do or remember from scrimmage:
 - Add far auto, and maybe move only autos
 - Patterns for auto
 - Auto park for teleop
-
+- Adjust controls for fine adjustments (especially for parking)
 
 # 2/28/2026
 - Added LaunchAllCommand and updated auto to try to score 9 artifacts
