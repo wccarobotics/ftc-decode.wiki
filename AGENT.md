@@ -22,9 +22,8 @@ Place new entries under the appropriate section heading, or create a new heading
 
 ## FTC Competition Manual
 
-When referencing the FTC rules or competition manual, **always use the HTML version**, never PDF. The HTML manual is split by section at URLs like:
+When referencing the FTC rules or competition manual, **always use the HTML version**, never PDF. The HTML manual is available at:
 
-- `https://ftc-resources.firstinspires.org/ftc/game/manual-06` (Section 6 — Awards)
-- `https://ftc-resources.firstinspires.org/ftc/game/manual-01` (Section 1)
+- `https://ftc-resources.firstinspires.org/ftc/game/cm-html` (redirects to the current version)
 
 The PDF versions cannot be reliably parsed by AI tools.
