@@ -1,0 +1,130 @@
+# Portfolio Planning
+
+This page plans the team's engineering portfolio for FTC judging. The portfolio is required for the **Think Award**, **Control Award**, and **Inspire Award**.
+
+## Rules Summary (from Competition Manual A201)
+
+- **1 cover page** (team number, name, logo, optional TOC)
+- **Max 15 pages** of content
+- US Letter or A4 size, max 15MB digital
+- Must only include progress since **January 1, 2025**
+- Must **credit AI usage** (footnote or endnote)
+- Judges will NOT follow links to external content
+- Use readable fonts (≥10pt) and good contrast
+
+## Target Awards & Required Portfolio Content
+
+### Control Award (Section 6.3.7)
+
+The portfolio MUST include:
+- [ ] Hardware and/or software control components on the robot
+- [ ] Which challenges each component/system is intended to solve
+- [ ] How each component/system works
+
+Encouraged:
+- [ ] Solutions work consistently during matches
+- [ ] Discussion of reliability / how solution could be improved
+- [ ] Engineering process used to develop control solutions, including lessons learned
+
+**Our Control Systems to Document:**
+
+| System | Challenge It Solves | How It Works |
+|--------|-------------------|--------------|
+| **GoBilda Pinpoint Odometry** | Accurate position tracking for autonomous | 2 odometry pods measure wheel rotations, Pinpoint computer calculates X/Y/heading position |
+| **Limelight 3A Camera** | Detecting position on field via AprilTags | Camera detects AprilTags around the field, calculates robot pose using MegaTag2 |
+| **Pedro Pathing** | Smooth, accurate autonomous movement | Path-following library that uses odometry feedback to follow pre-planned paths with PID control |
+| **Color Sensors (×2)** | Detect artifact presence before launching | Sensors detect if artifacts are loaded and ready in each launcher chute |
+| **Auto-Aim** | Automatically orient robot toward goal | Uses odometry position to calculate angle to goal, rotates robot to face it |
+| **Variable Launch Angle Servo** | Adjust shot trajectory for distance | Servo tilts launcher ramp to change launch angle based on distance to goal |
+| **Variable Launch Speed (RPM)** | Fine-tune launch distance | Flywheel RPM adjustable to control how far artifacts travel |
+| **Automatic Diverter** | Route artifacts to correct launcher | Software automatically switches diverter when ball is detected by color sensor |
+| **Auto Programs (3-ball, 9-ball)** | Score during autonomous period | Pre-programmed sequences: back up, aim, launch; designed for different starting positions |
+| **Position Memory (Auto→Teleop)** | Seamless transition between periods | Robot remembers its position from autonomous and continues using it in teleop |
+
+### Think Award (Section 6.3.2)
+
+The portfolio MUST include engineering content with at least one of:
+- [ ] Evidence of use of the engineering process
+- [ ] Lessons learned and implemented related to robot design
+- [ ] Trade-off analysis / cost-benefit analysis
+- [ ] Mathematical analysis used to make design decisions
+
+Encouraged:
+- [ ] How team learns from mentors / development plan for learning new skills
+- [ ] How team recruited new people into FIRST
+- [ ] How team identified goals and tracked progress
+- [ ] Portfolio organized clearly and intuitively
+
+**Our Think Award Content:**
+
+| Topic | Source Material |
+|-------|---------------|
+| Engineering process: Starter Bot → RI3D Bot evolution | Engineering Log, website FTC page |
+| Trade-off: Tank drive vs Mecanum drive | Engineering Log, website descriptions |
+| Trade-off: Starter Bot vs RI3D design | Engineering Log (before 1/25/26 entry) |
+| Mathematical analysis: Launcher angle/RPM optimization | Launcher-Measurements.md, Eng Log 2/12 |
+| Lessons learned: Diverter getting stuck → plates added | Engineering Log entries 1/29, 2/4 |
+| Lessons learned: Launcher ramp → zip ties and guides | Engineering Log entries 2/19, 2/28 |
+| Lessons learned: Wiring issues on starter bot | Engineering Log 11/6 |
+| Goal tracking: TODO lists with checkboxes | Engineering Log 2/25 entry |
+| Skill development: Programming exercises progression | Programming.md |
+| Skill development: CAD learning resources | CAD.md |
+
+### Inspire Award (Section 6.3.1)
+
+Requires being a strong contender in ALL of:
+- [ ] **MCI** (Machine, Creativity, Innovation) — covered by Control Award content
+- [ ] **Team Attributes** — need Connect, Reach, or Sustain content
+- [ ] **Think Award** — covered by Think Award content
+- [ ] Positive and inclusive, all members contribute
+- [ ] Can describe/demonstrate/document experiences to judges
+
+## Proposed Portfolio Structure (15 pages)
+
+| Page | Content | Awards Supported |
+|------|---------|-----------------|
+| **Cover** | Team #32314, "Marcus Bartholomew the Third Senior", logo, robot photo | — |
+| **1** | Team introduction, members, roles | Inspire, Think |
+| **2** | Season timeline / goals overview | Think, Sustain |
+| **3** | Robot 1: Starter Bot design and lessons learned | Think |
+| **4** | Robot 2: RI3D Bot — why we switched, trade-off analysis | Think, Innovate |
+| **5** | Mechanical design: intake, dual launchers, diverter | Design, Innovate |
+| **6** | Launcher optimization: angle/RPM testing and math | Think, Control |
+| **7** | Control systems overview: odometry, Limelight, Pedro Pathing | Control |
+| **8** | Software architecture: auto programs, auto-aim, diverter logic | Control |
+| **9** | Sensor integration: color sensors, position memory | Control |
+| **10** | Control reliability & lessons learned | Control, Think |
+| **11** | Competition results: Carolina Scrimmage recap | Think |
+| **12** | Outreach: videos, social media, website, community | Reach, Connect |
+| **13** | Team development: skills learned, mentoring, programming exercises | Connect, Think |
+| **14** | Sustainability: fundraising, team roles, planning | Sustain |
+| **15** | Future plans and improvements (from scrimmage notes) | Think, Connect |
+
+## Content We Already Have
+
+These existing resources can be used as source material:
+
+- **Engineering Log** — Detailed chronological record (Nov 2025 – Mar 2026)
+- **Launcher Measurements** — RPM and angle data for different distances
+- **Team Roles** — Role definitions and member assignments
+- **Outreach** — Video scripts, social media strategy
+- **Fundraising Goals** — Equipment wishlist with costs
+- **Programming exercises** — Skill development progression
+- **CAD resources** — Learning plan documentation
+- **Website (wccarobotics.github.io)** — Public-facing team info, robot descriptions, competition videos
+- **Competition videos** — YouTube: [Qualifications](https://youtu.be/lL-e5rfkOyU), [Playoffs](https://youtu.be/Oi7FmYCPAqE)
+- **Wiring documentation** — Pinout tables for both robots
+
+## Content We Still Need
+
+- [ ] Photos of both robots (close-ups of key mechanisms)
+- [ ] Screenshots of code (auto programs, control logic)
+- [ ] Diagrams of control system architecture
+- [ ] Launcher test data charts/graphs
+- [ ] Team photos
+- [ ] Outreach event photos
+- [ ] Before/after comparisons (starter bot vs RI3D)
+
+## AI Credit (for portfolio)
+
+> Portfolio created by Team 32314 with assistance from GitHub Copilot (Claude). AI was used for research, drafting, and editing.

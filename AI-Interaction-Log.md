@@ -1,0 +1,183 @@
+# AI Interaction Log
+
+This page documents our team's use of AI (GitHub Copilot CLI, powered by Claude) as a tool to help with team operations. Per FTC rules (A201), AI usage must be credited. This log records all prompts given and a summary of what the AI did.
+
+---
+
+## Session: March 2026
+
+### Website Setup
+
+**"This is a github pages site. Can you install the necessary software so that I can preview it locally?"**
+
+> Installed Ruby 3.3.10 with DevKit, ran `bundle install`, verified Jekyll build. Site previews at localhost:4000 with `bundle exec jekyll serve`.
+
+**"The homeschool robotics team decided that their team name should be Robo Gators of the Lost Park. Update the site to reflect this. Use the logo I added to the images folder."**
+
+> Updated index.md, about.md, and fll.md with the new FLL homeschool team name, logo, and descriptions.
+
+### Video Editing
+
+**"Can you edit videos for me? For example combine several videos and put transitions between them? How would you do that?"**
+
+> Explained video editing capabilities using FFmpeg. Created `videos/` directory and added it to `.gitignore`.
+
+**"Can you create a videos folder that I can put the videos in and add it to .gitignore so they don't get checked in?"**
+
+> Created the `videos/` folder and added it to `.gitignore`.
+
+**"How well can you inspect the videos to see what's in them?"**
+
+> Explained capabilities for inspecting video files — metadata extraction, frame extraction with FFmpeg, and limitations on directly viewing video content.
+
+**"Could you extract images from the video at different points to help understand it?"**
+
+> Extracted thumbnail frames from videos using FFmpeg to help identify their content.
+
+**"Yes, go ahead and install it."**
+
+> Installed FFmpeg via winget.
+
+**"I've restarted the terminal so you should be able to run ffmpeg directly now."**
+
+> Confirmed FFmpeg was working and began using it for video analysis.
+
+**"OK, we're in plan mode now. Don't actually do any video editing until I tell you, instead we're going to inspect the videos and create a plan for what the result should be. I've dropped a bunch of videos and images in the folder. First, I'd like you to try to identify what is in each one. Most of them are match videos. You can get the match list from https://ftc-events.firstinspires.org/2025/USARLRAS/qualifications. You should probably be able to use the metadata on the videos to figure out what the order is. The score screen should show up in most of the videos in back of the field, so you should be able to find that to figure out which teams are playing. There is also one video (probably the first one) which is a demonstration of the judging interview."**
+
+> Fetched match schedule from FTC events website. Identified all 15 videos by extracting frames and correlating iOS UTC timestamps to match times (EST). Stored match data in SQL tables. Created a detailed video editing plan for three videos: qualifications (team 32314's matches), playoffs (Finals 1-3), and other qualifications (matches without team 32314).
+
+**"Update the plan: This scrimmage was on March 1, 2026. Pull match data from https://ftc-events.firstinspires.org/2025/USARLRAS (or the details pages)."**
+
+> Fixed the date to March 1, 2026. Pulled detailed match data including scores, team assignments, and score breakdowns from the FTC events pages.
+
+**"Remove the alliance selection from the video. After each match, add a 5 second section showing the detailed match results."**
+
+> Updated the video plan to exclude the alliance selection clip and add 5-second scorecard images after every match.
+
+**"Add a scorecard for match 4 even though we didn't get a video of it."**
+
+> Added Q4 as a scorecard-only segment in the qualifications video since we didn't record that match.
+
+### Scorecard Generation
+
+**"Is it possible to generate scorecards that look similar to what the FTC event system shows on screen during the event after the matches?"**
+
+> Researched and proposed 3 methods: (1) Pillow-based image generation, (2) HTML/CSS template rendered with a headless browser, and (3) direct screenshot of the FTC events website via Playwright.
+
+**"Can you generate an image using method 1 so I can see what it would look like? Keep the script too so if we go that way you already have it."**
+
+> Created `generate_scorecard.py` using Pillow to generate scorecard images with match details, scores, and layout mimicking the FTC event system.
+
+**"Can you show the ranking points? Can you get the trophy and ranking point icons by cropping them from a frame of the video?"**
+
+> Added ranking point icons using Font Awesome font glyphs. Extracted and cropped reference icons from video frames.
+
+**"Can you generate a sample image?"**
+
+> Generated an updated sample scorecard image with ranking points displayed.
+
+**"It's getting better. But did you say you could match the style exactly using a headless browser?"**
+
+> Pivoted to Playwright-based approach: screenshots the actual FTC events website, applies JavaScript cleanup (removes navigation, cookie banners, fixes scrolling team names), crops the content, and composites it onto a blue gradient background at 1920×1080. Iterated through 15 versions to match the look exactly.
+
+**"Yes. Can you also create a skill for creating the scorecard images so I can reuse it later?"**
+
+> Created a Copilot skill at `.github/skills/ftc-scorecard-generator/` with SKILL.md instructions and the standalone generate_scorecard.py script for reuse.
+
+**"Can you create the skill in this repo instead of in my home folder?"**
+
+> Moved the skill files from the home directory to the project repo at `.github/skills/ftc-scorecard-generator/`.
+
+### Video Rendering
+
+**"Let's create another video with the qualification matches that we weren't part of. That way other teams can see their matches if they want."**
+
+> Added a third video to the plan: "Other Qualifications" containing Q2, Q3, Q6, Q8, Q10 — the 5 matches team 32314 wasn't in, so other teams can see their matches too.
+
+**"Go ahead and update the script now"**
+
+> Created `render_videos.py` with the full FFmpeg pipeline for all 3 videos, including Pillow-generated title cards and text overlays, scorecard images, and crossfade transitions between segments.
+
+**"Do the results for each match need to be rendered in the plan? That seems to clutter it a bit."**
+
+> Simplified the plan to remove detailed per-match score breakdowns that were cluttering it.
+
+**"What's the next step?"**
+
+> Identified the next steps in the rendering pipeline and continued with video rendering.
+
+**"Don't trim the videos, they are already trimmed. Use the full team name in titles. Keep original audio."**
+
+> Updated render script: removed trimming logic, changed title cards to use full team name "Marcus Bartholomew the Third Senior", kept original audio with no background music added.
+
+_(Rendering completed)_
+
+> Rendered all 3 videos successfully: qualifications.mp4 (11m 10s, 795 MB), other_qualifications.mp4 (13m 9s, 946 MB), playoffs.mp4 (8m 24s, 603 MB). All H.264 CRF 18, 1920×1080, 30fps, ready for YouTube.
+
+### Cost Discussion
+
+**"How much did this cost?"**
+
+> Explained that billing/cost data isn't directly accessible — check GitHub account billing dashboard.
+
+**"How much would this cost: Breakdown by AI model: claude-opus-4.6 11.5m in, 49.3k out, 10.5m cached (Est. 24 Premium requests)"**
+
+> Calculated the equivalent API cost. Initially used wrong pricing (old Opus 4 rates).
+
+**"Can you look at the pricing at https://claude.com/pricing#api and make sure your numbers are correct?"**
+
+> Fetched current Claude Opus 4.6 pricing and corrected the calculation to ~$11.48 total ($5/MTok input, $0.50/MTok cached, $25/MTok output). Caching saved significantly.
+
+### Website Updates
+
+**"I think we're done with that plan. Let's start a new one."**
+
+> Started a new plan for updating the website with scrimmage content.
+
+_(After discussion about what to include)_
+
+> Added scrimmage champions highlight box to home page (after FLL highlight), replaced "Watch Us in Action" video with playoff video, added Competitions section to FTC page with embedded playoff video and links to both YouTube videos.
+
+**"We finished second in the qualification matches out of 8 teams (not first). Put the playoff video before the description, then after the description link to (instead of embedding) both videos."**
+
+> Fixed ranking to 2nd place, restructured the scrimmage section: embedded playoff video first, description second, then YouTube links to both videos instead of double-embedding.
+
+### Logo & Avatar
+
+**"Could you try to make a new, improved version of the Marcus Bartholomew the Third Senior logo? The elements we added to the logo from the Junior logo don't really stand out too much, maybe that could be improved. You can start with the Junior logo if necessary."**
+
+> Attempted to create an improved logo using Pillow: analyzed the circle geometry, replaced "JUNIOR" curved text with "SENIOR" on the bottom arc, added bolder accessories (top hat, monocle, mustache, bow tie, cane). Work paused for later — the hat positioning still needed adjustment.
+
+**"Can you create a version of the FTC team logo to use as the avatar in the FTC event system? It should be a 40 by 40 png. See here for more: https://community.firstinspires.org/team-avatars"**
+
+> Fetched avatar requirements from FIRST community page (40×40 PNG, max 20 kB, transparency allowed). Created avatar by cropping the inner circle of the team logo with navy border ring. Saved as 4.3 kB PNG.
+
+**"Is it possible to make the logo less blurry when it's resized?"**
+
+> Tried sharpening (UnsharpMask), contrast boost, and two-step resize approaches. User preferred original — sharpening added artifacts that looked worse at 40×40 size.
+
+### Judging Preparation
+
+**"Let's switch to the team's wiki which is checked out in C:\git\ftc-decode.wiki"**
+
+> Switched working directory to the team's wiki repository.
+
+**"Let's create new pages to start planning the team's judging presentation and portfolio. Refer to the wiki content as well as the team's web page we were working on before to help find content. Search the web to find advice for how to create the presentation script and the portfolio. Summarize what you find so we can see the results. Refer to the FTC rules for this season (decode) to help as well. The HTML version will probably be better for you than the PDF version. Section 6.3 of the rules is especially relevant as it describes the different awards and requirements for them. ALSO: Create a new page with a record of our interaction with you. Record all the prompts we give you, as well as a short summary of your response or what you did. We will be targeting the control and think awards, as well as hoping to cover some of the team attributes awards well enough to have some chance at the inspire award."**
+
+> Researched FTC Competition Manual Section 6.3 (award criteria for Control, Think, Inspire, and all other awards). Searched the web for judging presentation and portfolio best practices. Read all existing wiki pages and the team's website to inventory existing content. Created three new wiki pages: Judging Presentation (script outline, Q&A prep), Portfolio Planning (15-page structure mapped to award criteria), and this AI Interaction Log. Updated Home.md with links to new pages.
+
+**"What was the new insight you mentioned?"**
+
+> Clarified it was confirming the user's own observation — the team's documented control systems map very well to the Control Award criteria. Not a new suggestion, just validation.
+
+**"Can you update the AI interaction log so that it includes the full prompts? The responses can still be summarized. A table may not be the best way to organize it, perhaps the prompts should come first (perhaps bolded) and the response second (maybe quoted or something? I'm not sure.)"**
+
+> Rewrote this page with full prompts in bold and response summaries in blockquotes.
+
+---
+
+## AI Tools & Credits
+
+- **Tool**: GitHub Copilot CLI (powered by Claude Opus 4.6)
+- **Usage**: Website development, video editing automation (FFmpeg scripting), image generation (Pillow, Playwright), research, documentation
+- **Credit line for portfolio**: "Team wiki pages and website content created with assistance from GitHub Copilot (Claude). Video scorecards generated using Playwright browser screenshots. Video assembly automated with FFmpeg scripts written by Copilot."
