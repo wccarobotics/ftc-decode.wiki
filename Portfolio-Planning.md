@@ -97,7 +97,7 @@ Requires being a strong contender in ALL of:
 | **11** | Competition results: Carolina Scrimmage recap | Think |
 | **12** | Outreach: videos, social media, website, community | Reach, Connect |
 | **13** | Team development: skills learned, mentoring, programming exercises | Connect, Think |
-| **14** | Sustainability: fundraising, team roles, planning | Sustain |
+| **14** | Sustainability: fundraising, team roles, planning (see [[Financial Summary]]) | Sustain |
 | **15** | Future plans and improvements (from scrimmage notes) | Think, Connect |
 
 ## Content We Already Have
@@ -108,7 +108,7 @@ These existing resources can be used as source material:
 - **Launcher Measurements** — RPM and angle data for different distances
 - **Team Roles** — Role definitions and member assignments
 - **Outreach** — Video scripts, social media strategy
-- **Fundraising Goals** — Equipment wishlist with costs
+- **Financial Summary** — Expense categories, income tracking, fundraising stories (see [[Financial Summary]])
 - **Programming exercises** — Skill development progression
 - **CAD resources** — Learning plan documentation
 - **Website (wccarobotics.github.io)** — Public-facing team info, robot descriptions, competition videos

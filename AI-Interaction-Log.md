@@ -182,6 +182,10 @@ _(After discussion about what to include)_
 
 > Updated Team-Roles.md with current roster (Lucas, Lesly, Matthew, Josephine, Caleb) and removed former members. Updated Judging-Presentation.md with speaking assignments matching members to their strengths. Updated Portfolio-Planning.md page 1 description with current team member details.
 
+**"For the sustain award, we should categorize all of our expenses (are they recurring per year or one-time or what?). We should also have data for what the income was for the past 3 years from Microsoft hours matching as well as for donations. We may want to highlight how much money the FLL team was able to raise when they needed it to travel to an invitational tournament."**
+
+> Created Financial-Summary.md with templates for expense categories (recurring vs one-time), 3 years of income data (Microsoft matching + donations), and FLL fundraising highlight section. Linked it from Portfolio-Planning.md and Home.md. Data to be filled in later.
+
 ---
 
 ## AI Tools & Credits

@@ -11,4 +11,5 @@
 - **Judging Preparation**
   - [[Judging Presentation]] - Presentation script and Q&A preparation
   - [[Portfolio Planning]] - Portfolio structure, content inventory, and award criteria
+  - [[Financial Summary]] - Expense/income tracking for Sustain Award
 - [[AI Interaction Log]] - Record of our team's use of AI tools
