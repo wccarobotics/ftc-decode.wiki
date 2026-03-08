@@ -49,5 +49,8 @@
 | S0 | Servo 0 | LFS | Left Feeder Servo |
 | ILC1 | ILC 1 | LLC | Left Launcher Color Sensor |
 | XILC1 | Expansion Hub ILC 1 | RLC | Right Launcher Color Sensor |
+| XS4 | Expansion Hub Servo 4 | RSL | Right Status Light |
+| S2 | Servo 2 | CSL | Center Status Light |
+| S$ | Servo 4 | LSL | Left Status Light |
 
 
