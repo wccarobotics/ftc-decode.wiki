@@ -84,7 +84,7 @@ Requires being a strong contender in ALL of:
 | Page | Content | Awards Supported |
 |------|---------|-----------------|
 | **Cover** | Team #32314, "Marcus Bartholomew the Third Senior", logo, robot photo | — |
-| **1** | Team introduction, members, roles | Inspire, Think |
+| **1** | Team introduction: Lucas (programming/driver), Lesly (build), Matthew (outreach/video), Josephine (driving/outreach/portfolio), Caleb (learning FTC) | Inspire, Think |
 | **2** | Season timeline / goals overview | Think, Sustain |
 | **3** | Robot 1: Starter Bot design and lessons learned | Think |
 | **4** | Robot 2: RI3D Bot — why we switched, trade-off analysis | Think, Innovate |

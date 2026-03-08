@@ -174,6 +174,14 @@ _(After discussion about what to include)_
 
 > Rewrote this page with full prompts in bold and response summaries in blockquotes.
 
+**"Can you create an AGENT.md file (or whatever is the correct file) to direct agents to record AI interactions in the interaction log?"**
+
+> Created AGENT.md in the wiki repo with instructions for AI agents to append new entries to the AI Interaction Log page whenever they assist the team.
+
+**"Team members: Lucas is the main programmer and driver. Lesly focused mostly on building. Matthew did videos and video editing. Josephine joined recently and has been practicing driving and helping with outreach, and will probably help with the portfolio too. Caleb is also on an FLL team so he's been mostly focusing on that, but has been learning about FTC to fully join next year. We also had two other members who dropped out after realizing they needed to focus more on school (they were in 9th grade and got hit a bit hard by high school expectations)."**
+
+> Updated Team-Roles.md with current roster (Lucas, Lesly, Matthew, Josephine, Caleb) and removed former members. Updated Judging-Presentation.md with speaking assignments matching members to their strengths. Updated Portfolio-Planning.md page 1 description with current team member details.
+
 ---
 
 ## AI Tools & Credits

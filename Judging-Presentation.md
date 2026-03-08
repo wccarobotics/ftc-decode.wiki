@@ -29,12 +29,13 @@ This page plans the team's 5-minute judging presentation for FTC tournaments. We
 ## Presentation Script Outline
 
 ### Opening (30 seconds)
-- **Speaker**: Team captain
+- **Speaker**: Lucas
 - "We are Marcus Bartholomew the Third Senior, FTC Team 32314, from West Coast Christian Academy. This is our first season in FTC and we're excited to share our journey with you."
+- Introduce team: Lucas (programming/driving), Lesly (building), Matthew (outreach/video), Josephine (driving/outreach), Caleb (learning FTC)
 - Brief agenda: "We'll cover our robot design evolution, our control systems, and our team's growth this season."
 
 ### Robot Design Journey (1 minute)
-- **Speakers**: Design/build members
+- **Speaker**: Lesly
 - **Starter Bot** (Nov 2025): Built GoBilda starter bot to learn fundamentals
   - Tank drive, flywheel launcher, human-loaded artifacts
   - Added adjustable launch angle servo and variable speed
@@ -45,7 +46,7 @@ This page plans the team's 5-minute judging presentation for FTC tournaments. We
   - Key improvements: mecanum wheels, intake system, dual launchers with diverter
 
 ### Control Systems — Our Strongest Area (1.5 minutes)
-- **Speakers**: Programming members
+- **Speaker**: Lucas
 - **Odometry + Pedro Pathing**: Pinpoint computer tracks position, Pedro Pathing follows autonomous paths
   - Went from time-based driving → encoder-based → full odometry path following
   - Challenge: Coordinate system confusion caused bugs (sign errors on angles)
@@ -61,7 +62,7 @@ This page plans the team's 5-minute judging presentation for FTC tournaments. We
   - LaunchAllCommand for efficient multi-artifact scoring
 
 ### Team Growth & Attributes (1 minute)
-- **Speakers**: Outreach/documentation members
+- **Speakers**: Matthew, Josephine
 - **First-year team** — started from zero knowledge of FTC
 - **Skills development**: Programming exercises from basic tank drive through PID algorithms
 - **Team roles**: Everyone has multiple roles (list key assignments)
@@ -71,7 +72,7 @@ This page plans the team's 5-minute judging presentation for FTC tournaments. We
 - **Fundraising**: Identified and acquired key upgrades (odometry kit, Limelight, mecanum wheels)
 
 ### Competition Results & What's Next (30 seconds)
-- **Speaker**: Team captain
+- **Speaker**: Lucas
 - **Carolina Scrimmage** (March 1, 2026): 2nd in qualifications, **won the finals 2-1!**
 - Scrimmage lessons learned (from engineering log): intake reliability, auto improvements, aim fixes
 - **Looking ahead**: Far auto programs, pattern matching, auto-park, improved aim
@@ -110,15 +111,15 @@ _Fill in team member names for each section:_
 
 | Section | Speaker(s) | Time |
 |---------|-----------|------|
-| Opening | __________ | 30s |
-| Robot Design (Starter Bot) | __________ | 30s |
-| Robot Design (RI3D Bot) | __________ | 30s |
-| Control Systems (Odometry/Pedro) | __________ | 30s |
-| Control Systems (Limelight/Sensors) | __________ | 30s |
-| Control Systems (Auto Programs) | __________ | 30s |
-| Team Growth & Outreach | __________ | 30s |
-| Competition & Future | __________ | 30s |
-| Closing | __________ | 15s |
+| Opening | Lucas | 30s |
+| Robot Design (Starter Bot) | Lesly | 30s |
+| Robot Design (RI3D Bot) | Lesly | 30s |
+| Control Systems (Odometry/Pedro) | Lucas | 30s |
+| Control Systems (Limelight/Sensors) | Lucas | 30s |
+| Control Systems (Auto Programs) | Lucas | 30s |
+| Team Growth & Outreach | Matthew, Josephine | 30s |
+| Competition & Future | Lucas | 30s |
+| Closing | Josephine | 15s |
 
 ## Materials to Bring
 

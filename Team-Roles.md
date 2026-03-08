@@ -10,13 +10,14 @@ There's a lot of different things for team members to do in FTC!  We'll probably
 - **Documentation** - We can create a portfolio to share with the judges at the competition.  This is required for some awards and likely helpful for all of them.  Generally, this should document our engineering process throughout the year (see the awards section in the competition manual for more details about what should be included).  So we'll need to be documenting our progress and what we do throughout the year.
 - **Project Management / Team Captain** - With so many different things to do, it will be good to have someone who keeps track of what needs to be done, who's doing what, what the progress is, etc.
 
-## Team Role Assignments
+## Current Team Members
 
-These are not fixed, this is just what people said they were interested in when we discussed them.
+- **Lucas** - Programming (lead), driver, design and build
+- **Lesly** - Design and build (lead)
+- **Matthew** - Outreach, videos and video editing
+- **Josephine** - Driving (learning), outreach, portfolio
+- **Caleb** - Also on an FLL team; learning about FTC to fully join next year
 
-- Daniel - Wiring, programming
-- Lucas - Programming, design and build, drive team
-- William - CAD, design and build
-- Nathaneal - Project management, programming
-- Caleb - CAD, programming
-- Matthew - Outreach, Build, drive team
+### Former Members
+
+Three members left the team during the season due to other commitments.
