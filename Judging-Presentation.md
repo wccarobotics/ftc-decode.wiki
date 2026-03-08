@@ -29,7 +29,7 @@ This page plans the team's 5-minute judging presentation for FTC tournaments. We
 ## Presentation Script Outline
 
 ### Opening (30 seconds)
-- **Speaker**: Lucas
+- **Speaker**: Josephine
 - "We are Marcus Bartholomew the Third Senior, FTC Team 32314, from West Coast Christian Academy. This is our first season in FTC and we're excited to share our journey with you."
 - Introduce team: Lucas (programming/driving), Lesly (building), Matthew (outreach/video), Josephine (driving/outreach), Caleb (learning FTC)
 - Brief agenda: "We'll cover our robot design evolution, our control systems, and our team's growth this season."
@@ -111,7 +111,7 @@ _Fill in team member names for each section:_
 
 | Section | Speaker(s) | Time |
 |---------|-----------|------|
-| Opening | Lucas | 30s |
+| Opening | Josephine | 30s |
 | Robot Design (Starter Bot) | Lesly | 30s |
 | Robot Design (RI3D Bot) | Lesly | 30s |
 | Control Systems (Odometry/Pedro) | Lucas | 30s |
