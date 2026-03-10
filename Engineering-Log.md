@@ -1,3 +1,9 @@
+# 3/10/2026
+
+- Added 3 indicator lights to robot.  They indicate alliance color if no artifacts are detected, and if an artifact is detected they indicate what color it is.  So far we have the color detection working for the left and right lights, but not the center light which needs to be based on the forward color sensors.
+- We are trying to improve auto accuracy.  Robot seemed to be overshooting on movement.  We added holdEnd to the paths, so now it overshoots and then moves back.  We tuned the forward / reverse PID well, but it looks like we need to revisit the lateral movement PID.
+- Also changed position for initial spike mark loading so it's closer to the first artifact, so we don't spend as much time moving forward at 25% power.  We were running out of time in auto, now it looks like we may be under time.
+
 # 3/1/2026
 - Competed in Adventist Robotics FTC Carolina Scrimmage.
 - Came in 2nd place (out of 8) in qualification matches, and placed first place in playoffs!
