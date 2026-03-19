@@ -1,3 +1,11 @@
+# 3/12/2026
+- We realized that pedropathing was inacurate because we had long loops like 160ms
+- We optimized down to around 13ms for loop times
+  - we started doing bulk reads
+  - We made it so that we had a que for I2C calls as those don't get bulk read. only one call per loop
+- sturdified the intake frame to avoid a issue where the intake and moter would get disconnected
+  - Googly eyes! (MOST INMPORTANT!!!)
+
 # 3/10/2026
 
 - Added 3 indicator lights to robot.  They indicate alliance color if no artifacts are detected, and if an artifact is detected they indicate what color it is.  So far we have the color detection working for the left and right lights, but not the center light which needs to be based on the forward color sensors.
@@ -45,7 +53,7 @@ TODO list (as much as possible before scrimmage):
 - [x] Add guide to keep artifacts in the right position in feeder so that feeder is more reliable
 - [x] Remember current position between auto and teleop
 - [x] Save selection of alliance
-  - [ ] Save selection of auto program
+  - [x] Save selection of auto program
 - [ ] Far auto program
 - [x] 6 or 9 artifact auto
 - [ ] Auto pattern matching

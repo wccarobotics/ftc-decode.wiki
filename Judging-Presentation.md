@@ -42,8 +42,8 @@ This page plans the team's 5-minute judging presentation for FTC tournaments. We
   - Key lesson: Great for learning, but limited maneuverability
 - **RI3D Bot** (Jan 2026): Major upgrade based on GoBilda Robot in 3 Days design
   - Why we switched: needed mecanum drive for maneuverability, intake for autonomous play
-  - Trade-offs considered: build time vs capability, familiarity vs performance
-  - Key improvements: mecanum wheels, intake system, dual launchers with diverter
+  - Trade-offs considered: build time vs capability, familiarity vs performance, Diverter
+  - Key improvements: mecanum wheels, intake system, dual launchers
 
 ### Control Systems — Our Strongest Area (1.5 minutes)
 - **Speaker**: Lucas
@@ -58,7 +58,7 @@ This page plans the team's 5-minute judging presentation for FTC tournaments. We
   - Color sensors detect artifact presence → auto-switch diverter
   - Variable launch angle + RPM based on distance testing
   - Position memory carries over from autonomous to teleop
-- **Autonomous Programs**: 3-ball and 9-ball scoring sequences
+- **Autonomous Programs**: 9-ball scoring sequences
   - LaunchAllCommand for efficient multi-artifact scoring
 
 ### Team Growth & Attributes (1 minute)
@@ -66,7 +66,8 @@ This page plans the team's 5-minute judging presentation for FTC tournaments. We
 - **First-year team** — started from zero knowledge of FTC
 - **Skills development**: Programming exercises from basic tank drive through PID algorithms
 - **Team roles**: Everyone has multiple roles (list key assignments)
-- **Outreach**: Created educational videos (What is FTC, How our bot works, How to support us)
+- **Outreach**: Created videos documenting our progress (What is FTC, How our bot works, How to support us)
+- **Sustainability**: Coach works for microsoft, gets time re-imbersed, Recruit members from church and school, Can get money by fundraising if needed(talk about invatational tournament last year)
 - **Website**: wccarobotics.github.io — documenting our journey publicly
 - **Community**: Part of West Coast Christian Academy robotics program (also has FLL teams)
 - **Fundraising**: Identified and acquired key upgrades (odometry kit, Limelight, mecanum wheels)
@@ -75,7 +76,7 @@ This page plans the team's 5-minute judging presentation for FTC tournaments. We
 - **Speaker**: Lucas
 - **Carolina Scrimmage** (March 1, 2026): 2nd in qualifications, **won the finals 2-1!**
 - Scrimmage lessons learned (from engineering log): intake reliability, auto improvements, aim fixes
-- **Looking ahead**: Far auto programs, pattern matching, auto-park, improved aim
+- **If we had more time**: Motif, Autopark, Aetter Aim, far Auto, Limelight Localization and Aim
 
 ### Closing (15 seconds)
 - "Thank you for your time! We're proud of how far we've come in our first season, and we're excited to keep improving. We'd love to answer your questions."

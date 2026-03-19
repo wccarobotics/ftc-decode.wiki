@@ -33,7 +33,8 @@ Encouraged:
 | **GoBilda Pinpoint Odometry** | Accurate position tracking for autonomous | 2 odometry pods measure wheel rotations, Pinpoint computer calculates X/Y/heading position |
 | **Limelight 3A Camera** | Detecting position on field via AprilTags | Camera detects AprilTags around the field, calculates robot pose using MegaTag2 |
 | **Pedro Pathing** | Smooth, accurate autonomous movement | Path-following library that uses odometry feedback to follow pre-planned paths with PID control |
-| **Color Sensors (×2)** | Detect artifact presence before launching | Sensors detect if artifacts are loaded and ready in each launcher chute |
+| **Color Sensors (×4)** | Detect artifact presence before launching | Sensors detect if artifacts are loaded and ready in each launcher chute, Also Color coded lights |
+| **Lights** | hard to see artifact colors | On back it the lights change color to show artifact colors |
 | **Auto-Aim** | Automatically orient robot toward goal | Uses odometry position to calculate angle to goal, rotates robot to face it |
 | **Variable Launch Angle Servo** | Adjust shot trajectory for distance | Servo tilts launcher ramp to change launch angle based on distance to goal |
 | **Variable Launch Speed (RPM)** | Fine-tune launch distance | Flywheel RPM adjustable to control how far artifacts travel |
