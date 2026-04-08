@@ -22,4 +22,4 @@ Encouraged:
 # Indicator Lights
 
 # Driver assistance
-    Our philosophy with programming during TeleOp was to offload as much of the game as possible into code and automation instead of having the driver do a lot of stuff. This led to us automatically switching the diverter, Having the flywheels spin up in the launch zones to save time, having the intake off when full, automatically aiming, and having a single button to shoot all three balls.
+Our philosophy with programming during TeleOp was to offload as much of the game as possible into code and automation instead of having the driver do a lot of stuff. This led to us automatically switching the diverter, Having the flywheels spin up in the launch zones to save time, having the intake off when full, automatically aiming, and having a single button to shoot all three balls.
