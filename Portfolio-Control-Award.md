@@ -19,7 +19,14 @@ Encouraged:
 
 # Shooter
 
+# Color / Distance Sensors
+
 # Indicator Lights
 
 # Driver assistance
-Our philosophy with programming during TeleOp was to offload as much of the game as possible into code and automation instead of having the driver do a lot of stuff. This led to us automatically switching the diverter, Having the flywheels spin up in the launch zones to save time, having the intake off when full, automatically aiming, and having a single button to shoot all three balls.
+We automated many driver tasks during teleop. Automating these task lets the driver focus on shooting and driving instead of minor tasks and reduces cycle time. It also reduces stress on the driver and reduces human error and fouls.
+- We automatically switch the diverter; this is the most impactful automation to the driver and cycle times. This is done using the distance sensors
+- To conserve battery and save time we automatically spin up the flywheels when in the launch zones and turn it off when we leave.
+- We were having many fouls by intaking more balls than we should. We made it so that when we detected three balls the intake would automatically turn off. It then turns on when the robot can carry more balls.
+- Instead of having to pay attention to what launcher the driver shoots from we have a shoot all button that detects where the balls and diverter are and then shoots them and switches the diverter when needed.
+ 
