@@ -22,6 +22,7 @@ Encouraged:
 # Color / Distance Sensors
 
 # Indicator Lights
+The robot is not transparent. It is helpful for the driver to know where and how many balls there are on the robot. We have three lights on the back of the robot that show what balls are where increasing the driver's situational awareness using the outputs from the color sensors.
 
 # Driver assistance
 We automated many driver tasks during teleop. Automating these task lets the driver focus on shooting and driving instead of minor tasks and reduces cycle time. It also reduces stress on the driver and reduces human error and fouls.
