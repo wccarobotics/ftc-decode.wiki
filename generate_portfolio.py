@@ -18,7 +18,7 @@ Usage:
 """
 
 import re
-import markdown
+from markdown_it import MarkdownIt
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -79,7 +79,7 @@ CSS_FILE = WIKI_DIR / "portfolio.css"
 # ── Build HTML ────────────────────────────────────────────────────────────────
 
 def build_html(pages: list[tuple[str, bool]]) -> str:
-    md = markdown.Markdown(extensions=["tables", "toc", "pymdownx.tilde"])
+    md = MarkdownIt("gfm-like")
     sections = []
 
     for filename, page_break in pages:
@@ -95,8 +95,7 @@ def build_html(pages: list[tuple[str, bool]]) -> str:
             print(f"  WARNING: {filename} has no portfolio content, skipping")
             continue
 
-        md.reset()
-        html = md.convert(content)
+        html = md.render(content)
 
         div_class = ' class="page-break"' if page_break else ""
         sections.append(f"<section{div_class}>\n{html}\n</section>")
