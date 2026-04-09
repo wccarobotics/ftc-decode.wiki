@@ -16,16 +16,28 @@ Encouraged:
 <!-- portfolio-start -->
 # Control Award
 
+![Top-down view showing launcher and Limelight 3A camera](images/launcher-topdown-annotated.jpg)
+
 ## Mechanum drive / PedroPathing / Odometry
 
 ## Intake
 
+![Intake mechanism showing rollers, chain drive, and diverter](images/intake-annotated.jpg)
+
 ## Shooter
 
+![Inside view of dual flywheel launcher system](images/dual-flywheels-annotated.jpg)
+
 ## Color / Distance Sensors
+
+![Close-up of Rev Color Sensor V3 LED illuminating the intake area](images/color-sensor-annotated.jpg)
+
 We had a problem with sometimes the feeders wouldn't get a ball shot or would shoot two balls. We added 4 Rev Color Sensor V3's to our robot. two on the back and two on the front. Then in the code we had it so that when it detected the ball was shot it would stop the feeders. They also tell us the color of the balls for the indicator lights, however we had an issue where if the sensor was too close to a ball it couldn't detect color. to fix this we 3D printed a mount to hold the ball further away.
 
 ## Indicator Lights
+
+![Back of robot showing indicator lights, Pinpoint odometry, and mecanum wheels](images/lights-odometry-annotated.jpg)
+
 The robot is not transparent. It is helpful for the driver to know where and how many balls there are on the robot. We have three lights on the back of the robot that show what balls are where increasing the driver's situational awareness using the outputs from the color sensors.
 
 ## Driver assistance

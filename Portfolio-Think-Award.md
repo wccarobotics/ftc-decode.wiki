@@ -77,3 +77,5 @@ We also began working on an auto program. We used a command system to program ou
 
 # Scrimmage
 While we are based in Florida, we wanted to have practice in actual matches. Our driver and our coach went to the North Carolina scrimmage. The scrimmage was great for us! Ou driver go a ton of experience and we were able to know what we had to do to improve our robot. During the scrimmage we ended up in second during the Qualification matches. Team 26520, the NC advengers chose us for the playoffs and we won!
+
+![Our RI3D-based robot with key components labeled](images/robot-front-annotated.jpg)
