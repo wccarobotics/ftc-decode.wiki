@@ -37,3 +37,14 @@ The sibling repository `D:\git\robotics\wccarobotics.github.io` contains a `deco
 - Engineering log entries are in reverse chronological order with `# M/D/YYYY` headings
 - The team uses Java, Pedro Pathing, Limelight 3A, GoBilda Pinpoint odometry, and REV Control/Expansion Hubs
 - The robot is a GoBilda RI3D (Robot in 3 Days) with mecanum drive, dual flywheels, intake, diverter, and color sensors
+
+## Portfolio PDF Generation
+
+`Portfolio-*.md` pages contain both portfolio content and reference notes (award criteria, checklists). Use markers to separate them:
+
+- `<!-- portfolio-start -->` — content below here is included in the PDF
+- `<!-- portfolio-end -->` — content below here is excluded from the PDF
+- If no markers are present, the entire page is included
+- Multiple start/end pairs per page are supported
+
+Run `python generate_portfolio.py` to build `portfolio.pdf`. The page list and order are configured in `PORTFOLIO_PAGES` at the top of the script.

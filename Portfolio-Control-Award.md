@@ -13,6 +13,7 @@ Encouraged:
 - [ ] Team could discuss, describe, display, or document how the solution may consider reliability either through demonstrated effectiveness or identification of how the solution could be improved
 - [ ] Use of the engineering process to develop the control solutions (sensors, hardware and/or algorithms) used on the ROBOT includes lessons learned.
 
+<!-- portfolio-start -->
 # Mechanum drive / PedroPathing / Odometry
 
 # Intake

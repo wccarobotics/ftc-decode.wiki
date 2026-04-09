@@ -14,6 +14,7 @@ Encouraged:
 - [ ] how the team identified goals and tracked progress towards their goals throughout the season.
 - [ ] Portfolio organized clearly and intuitively
 
+<!-- portfolio-start -->
 # Intro
 We are a first-year team and as such we didn't know what we were doing. Because of this our first robot was a GoBilda starter bot.
 
