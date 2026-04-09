@@ -42,6 +42,8 @@ The Robot in 3 Days is what our current robot is based on. We wanted a few thing
 
 We decided that the RI3D met these conditions well and would be good for us. Based on the CAD model we built the RI3D. It was NOT build in three days for us.
 
+The GoBilda RI3D features a dual flywheel setup with a diverter to chose which launcher the balls go to. This was designed so that it could do the pattern well. To intake three balls we have to intake one and then switch the diverter. We think that the diverter was not beneficial to us but overall, we believe the RI3D is perfect for us this year.
+
 When we finished, we noticed a few issues with the design.
 - We had built a few things wrong and needed to fix them
 - Sometimes artifacts ended up in a position where the feeders couldn't get them
@@ -49,4 +51,29 @@ When we finished, we noticed a few issues with the design.
 - The intake assembly was wobbly 
 
 To fix both the wobbly intake and Diverter getting stuck we added supports to the intake structure
-Another improvement was that we added a bumper so that the feeder could always reach the balls
+
+Another improvement was that we added a bumper so that the feeder could always reach the balls.
+
+We then began thinking of other improvements we could make. One of the first things we did was taking the odometry from the starter bot and putting it in the RI3D and adding autoaim.
+
+We wanted a few things
+- More automation in the code
+  - Automatically switching diverter 
+  - Automatically turning intake on and off
+  - Automatically parking
+  - AN AUTO
+    - remembering where we are after the auto
+- color/distance sensors so we know where the balls are and what they are
+- Generally improve accuracy
+- Lights on the back of the Robot
+
+We also wanted PedroPathing to make our auto programming easier. We installed PedroPathing and began tuning the robot, we had a few issues understanding how tunning worked but we researched it and figured it out.
+
+We planned on going to a scrimmage on March 1st so we had a deadline to get as many improvements done as possible.
+
+one of the first things we did was use the color/ distance sensors to automatically switch the diverter. Besides Auto Aim this is the most impactful automation for the drivers.
+
+We also began working on an auto program. We used a command system to program our autos as this makes it easier and quicker to make changes. We only have a single auto program, but we have it so that you can select different versions like a near or far in the init_loop().
+
+# Scrimmage
+While we are based in Florida, we wanted to have practice in actual matches. Our driver and our coach went to the North Carolina scrimmage. The scrimmage was great for us! Ou driver go a ton of experience and we were able to know what we had to do to improve our robot. During the scrimmage we ended up in second during the Qualification matches. Team 26520, the NC advengers chose us for the playoffs and we won!
