@@ -18,10 +18,10 @@ Encouraged:
 We are a first-year team and as such we didn't know what we were doing. Because of this our first robot was a GoBilda starter bot.
 
 # Starter Bot
-We built the starter bot and began making improvements. One of the first things we noticed is that we could only shoot from right next to the goal which is not good. If you can only shoot from one spot you are very vulnerable to defense. To be able to shoot from further away we added a "flap" to the robot's shooter. The flap was a piece of flat plastic connected to a servo and increased the range in which we could shoot from. 
+We built the starter bot and began making improvements. One of the first things we noticed is that we could only shoot from right next to the goal which is not good. If you can only shoot from one spot you are very vulnerable to defense. To be able to shoot from further away we added a "flap" to the robot's shooter. The flap was a piece of flat plastic connected to a servo and increased the range in which we could shoot from by adjusting the angle of the shot. 
 
 We wanted our robot to be easier to drive and score with accurately. Also, from where the drivers stand it's difficult to judge the angle to the goal. 
-One of the best ways to do this is to aim automatically. When the robot aims itself, we help remove driver error from the equation. We also started on having the robot automatically angle the flap and flywheel speed, but we stopped when we got a new robot
+One of the best ways to do this is to aim automatically. When the robot aims itself, we help remove driver error from the equation. To do this we added the Pinpoint Odometry sensor. We also started on having the robot automatically angle the flap and flywheel speed, but we stopped when we got a new robot.
 
 Another problem was that no matter where we put our power switch, we had the balls sometimes switching it. To solve this, we covered our power switch with a short U channel.
 
@@ -31,3 +31,9 @@ The starter bot was a great help in getting us experience with building a robot 
 
 Because of this we decided to build the Gobilda Robot in 3 Days, or RI3D.
 # Robot in ~~3 Days~~ 6 Weeks
+The Robot in 3 Days is what our current robot is based on. We wanted a few things from our next robot
+- Intake
+- Mechanum Drive
+- Far and Near Shooting
+
+We decided that the RI3D met these conditions well and was not too hard to build
