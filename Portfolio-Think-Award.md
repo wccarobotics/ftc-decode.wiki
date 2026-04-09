@@ -66,16 +66,16 @@ We wanted a few things
 - Generally improve accuracy
 - Lights on the back of the Robot
 
-We also wanted PedroPathing to make our auto programming easier. We installed PedroPathing and began tuning the robot, we had a few issues understanding how tunning worked but we researched it and figured it out.
+We also wanted PedroPathing to make our auto programming easier. We installed PedroPathing and began tuning the robot, we had a few issues understanding how tuning worked but we researched it and figured it out.
 
 We planned on going to a scrimmage on March 1st so we had a deadline to get as many improvements done as possible.
 
-one of the first things we did was use the color/ distance sensors to automatically switch the diverter. Besides Auto Aim this is the most impactful automation for the drivers.
+One of the first things we did was use the color/ distance sensors to automatically switch the diverter. Besides Auto Aim this is the most impactful automation for the drivers.
 
 We also began working on an auto program. We used a command system to program our autos as this makes it easier and quicker to make changes. We only have a single auto program, but we have it so that you can select different versions like a near or far in the init_loop().
 
 # Scrimmage
-While we are based in Florida, we wanted to have practice in actual matches. Our driver and our coach went to the North Carolina scrimmage. The scrimmage was great for us! Ou driver go a ton of experience and we were able to know what we had to do to improve our robot. During the scrimmage we ended up in second during the Qualification matches. Team 26520, the NC Avengers chose us for the playoffs and we won!
+While we are based in Florida, we wanted to have practice in actual matches. Our driver and our coach went to the North Carolina scrimmage. The scrimmage was great for us! Our driver go a ton of experience and we were able to know what we had to do to improve our robot. During the scrimmage we ended up in second during the Qualification matches. Team 26520, the NC Avengers chose us for the playoffs and we won!
 
 We learned some things from the scrimmage
 - Our flywheels need to be off at the end of the match
@@ -97,3 +97,34 @@ We learned some things from the scrimmage
 - If we had a whole season to redo, we would likely choose a different robot design the RI3D was great for our first year but has some limitations like the diverter.
 
 ![Our RI3D-based robot with key components labeled](images/robot-front-annotated.jpg)
+
+
+<!-- portfolio-end -->
+
+Feedback:
+
+- Suggested Title: Think Award, aka the Story of our Season
+- Odometry is two GoBilda Odometry Pods and the PinPoint computer (look up exact names).  Also explain what it does (keeps track of robot movement so you can always know where it is on the field).
+- "Stopped when we got a new robot" -> When we started building a new robot
+- "Balls sometimes switching it" -> Artifacts could hit the power switch and turn the robot off
+- Power switch cover: Show picture (possibly on Jeff/RI3D if we don't have a picture for the starter bot)
+- Why did you want an intake and tank drive?  And near/far shooting and being based on an existing design?
+- Why do we think the diverter is not beneficial? (Maybe put separately under lessons learned or things we would improve)
+- What's the bumper so that the feeder can reach the balls?  I don't remember this.
+- Why did you want lights on the back of the robot?
+- Explain what Pedro Pathing is and the benefits
+- For the command system, we should go into more detail, but that is for the control award (and maybe it's already there)
+- There may be more you want to add about what we learned from the scrimmage based on the notes in the engineering log.  Also give more details:
+  - Why does the intake need to be sturdy? (Because it got bent and the gears driving it disconnected)
+  - Why was our intake on to much? (We would intake when we were already full, getting fouls either for having too many artifacts or for launching an artifact when we weren't in a launch zone)
+  - Why is a single button for shooting all good?
+- Loctite doesn't go on the gear wheels, it goes on the screws that hold them in
+- Feeders don't detect that a ball left, the color sensors do the detection
+
+You might mention the camera which we thought would be great for localization but we couldn't get working well in the time we had.
+
+For the Encouraged item, it would be good to add a note that says something like: For information on how we develop skills, see the Connect award section.  For how we recruit new people into FIRST, see the Reach award section.
+
+Would be good to add mathematical analysis:
+- Shot accuracy (Standard Deviation)
+- Expected value of trying for pattern in Auto
