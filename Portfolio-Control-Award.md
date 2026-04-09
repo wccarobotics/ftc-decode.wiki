@@ -20,13 +20,15 @@ Encouraged:
 # Shooter
 
 # Color / Distance Sensors
+We had a problem with sometimes the feeders wouldn't get a ball shot or would shoot two balls. We added 4 Rev Color Sensor V3's to our robot. two on the back and two on the front. Then in the code we had it so that when it detected the ball was shot it would stop the feeders. They also tell us the color of the balls for the indicator lights, however we had an issue where if the sensor was too close to a ball it couldn't detect color. to fix this we 3D printed a mount to hold the ball further away.
 
 # Indicator Lights
 The robot is not transparent. It is helpful for the driver to know where and how many balls there are on the robot. We have three lights on the back of the robot that show what balls are where increasing the driver's situational awareness using the outputs from the color sensors.
 
 # Driver assistance
-We automated many driver tasks during teleop. Automating these task lets the driver focus on shooting and driving instead of minor tasks and reduces cycle time. It also reduces stress on the driver and reduces human error and fouls.
-- We automatically switch the diverter; this is the most impactful automation to the driver and cycle times. This is done using the distance sensors
+We automated many driver tasks during teleop. Automating these task lets the driver focus on shooting and driving instead of minor tasks and reduces cycle time. It also reduces stress on the driver and reduces human error and fouls. The computer is also faster and quicker
+- Auto Aim is essential it seems. Using the data from the odometry we can use the atan2 function to find which direction to point the robot in the right direction. We tested out many small changes to where it aims during the season.
+- We automatically switch the diverter using the distance sensors.
 - To conserve battery and save time we automatically spin up the flywheels when in the launch zones and turn it off when we leave.
 - We were having many fouls by intaking more balls than we should. We made it so that when we detected three balls the intake would automatically turn off. It then turns on when the robot can carry more balls.
 - Instead of having to pay attention to what launcher the driver shoots from we have a shoot all button that detects where the balls and diverter are and then shoots them and switches the diverter when needed.
