@@ -9,3 +9,5 @@ This judged award is given to the team that connects with their local science, t
 - Provide examples of how it actively engages with the engineering community. 
 
 # Connect
+
+Lesly: I learn programming and building with coach, My goal is to improve my programming and building skills. By practicing regularly, working with my coach, and following instructions, I am steadily improving and becoming a better team member.
