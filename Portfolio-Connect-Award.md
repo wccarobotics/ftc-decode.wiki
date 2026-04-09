@@ -22,11 +22,21 @@ My goal is to improve these skills.  I practice regularly, work with my coach, a
 ## Lucas
 
 Skills focused on:
-Pro
+- Programming 
+- Building 
+- Driving 
+- Design 3D
 
-**Lucas:** He is developing skills in programming, building, driving, and 3D design. He practices regularly and contributes to improving the robot’s performance.
+ He practices regularly and contributes to improving the robot’s performance.
 
-**Matthew:** He is developing his video editing skills to support the team by creating content that showcases our work. He is improving through practice and feedback
+##Matthew
+
+Skills focused on:
+
+- Video editing 
+
+
+ He is developing his video editing skills to support the team by creating content that showcases our work. He is improving through practice and feedback
 
 **Josephine:**
 
