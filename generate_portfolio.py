@@ -73,91 +73,7 @@ def extract_portfolio_content(text: str) -> str:
 
 # ── CSS for print layout ──────────────────────────────────────────────────────
 
-PRINT_CSS = """
-@page {
-    size: letter;
-    margin: 0.75in;
-}
-
-body {
-    font-family: "Segoe UI", Calibri, Arial, sans-serif;
-    font-size: 11pt;
-    line-height: 1.4;
-    color: #1a1a1a;
-}
-
-h1 {
-    font-size: 22pt;
-    color: #1a3a6b;
-    border-bottom: 2px solid #1a3a6b;
-    padding-bottom: 4px;
-    margin-top: 0.3in;
-    margin-bottom: 0.15in;
-}
-
-h2 {
-    font-size: 14pt;
-    color: #1a1a1a;
-    margin-top: 0.25in;
-    margin-bottom: 0.1in;
-}
-
-h3 {
-    font-size: 12pt;
-    color: #444;
-    font-style: italic;
-    margin-top: 0.15in;
-    margin-bottom: 0.08in;
-}
-
-ul, ol {
-    margin-top: 0.05in;
-    margin-bottom: 0.1in;
-    padding-left: 0.3in;
-}
-
-li {
-    margin-bottom: 2pt;
-}
-
-p {
-    margin-top: 0.05in;
-    margin-bottom: 0.08in;
-}
-
-table {
-    border-collapse: collapse;
-    width: 100%;
-    margin: 0.1in 0;
-    font-size: 10pt;
-}
-
-th, td {
-    border: 1px solid #ccc;
-    padding: 4px 8px;
-    text-align: left;
-}
-
-th {
-    background-color: #1a3a6b;
-    color: white;
-}
-
-tr:nth-child(even) {
-    background-color: #f5f5f5;
-}
-
-img {
-    max-width: 100%;
-    height: auto;
-}
-
-.page-break {
-    page-break-before: always;
-}
-
-/* Team number header/footer could go here */
-"""
+CSS_FILE = WIKI_DIR / "portfolio.css"
 
 # ── Build HTML ────────────────────────────────────────────────────────────────
 
@@ -187,12 +103,14 @@ def build_html(pages: list[tuple[str, bool]]) -> str:
 
     body = "\n".join(sections)
 
+    css = CSS_FILE.read_text(encoding="utf-8")
+
     return f"""<!DOCTYPE html>
 <html>
 <head>
 <meta charset="utf-8">
 <style>
-{PRINT_CSS}
+{css}
 </style>
 </head>
 <body>
