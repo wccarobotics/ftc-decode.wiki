@@ -28,5 +28,6 @@ Another problem was that no matter where we put our power switch, we had the bal
 The starter bot was a great help in getting us experience with building a robot and beginning to understand what we wanted to do, However it had some limitations that we didn't like.
 - It didn't have an intake
 - It had a tank drive and not a mechanum drive
+
 Because of this we decided to build the Gobilda Robot in 3 Days, or RI3D.
-# Robot in ~~3 Days~~ 6 weeks
+# Robot in ~~3 Days~~ 6 Weeks
