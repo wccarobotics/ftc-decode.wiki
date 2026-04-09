@@ -8,6 +8,7 @@ This judged award is given to the team that connects with their local science, t
 - Provide examples of developing in person or virtual connections with individuals in the engineering, science, or technology community. 
 - Provide examples of how it actively engages with the engineering community. 
 
+<!-- portfolio-start -->
 # Connect
 
 ## Lesly

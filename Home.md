@@ -14,6 +14,7 @@
   - [[Financial Summary]] - Expense/income tracking for Sustain Award
 - **Portfolio Pages**
   - [[Portfolio Cover]]
+  - [[Portfolio Connect Award]]
   - [[Portfolio Think Award]]
   - [[Portfolio Control Award]]
   - [[Portfolio Reach Award]]

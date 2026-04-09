@@ -32,6 +32,7 @@ PORTFOLIO_PAGES = [
     ("Portfolio-Cover.md", False),
     ("Portfolio-Think-Award.md", True),
     ("Portfolio-Control-Award.md", True),
+    ("Portfolio-Connect-Award.md", True),
     ("Portfolio-Reach-Award.md", True),
     # ("Portfolio-Sustain-Award.md", True),  # uncomment when content is ready
 ]
