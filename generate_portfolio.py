@@ -29,8 +29,8 @@ WIKI_DIR = Path(__file__).parent
 # Pages to include in the portfolio, in order.
 # Each entry is (filename, page_break_before).
 PORTFOLIO_PAGES = [
-    # ("Portfolio-Cover.md", False),       # TODO: cover page
-    ("Portfolio-Think-Award.md", False),
+    ("Portfolio-Cover.md", False),
+    ("Portfolio-Think-Award.md", True),
     ("Portfolio-Control-Award.md", True),
     ("Portfolio-Reach-Award.md", True),
     # ("Portfolio-Sustain-Award.md", True),  # uncomment when content is ready
@@ -124,7 +124,9 @@ def render_pdf(html: str, output: str):
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page()
-        page.set_content(html, wait_until="networkidle")
+        # Navigate to a file URL so relative image paths resolve correctly
+        html_path = WIKI_DIR / "portfolio.html"
+        page.goto(html_path.as_uri(), wait_until="networkidle")
         page.pdf(path=output, format="Letter", print_background=True)
         browser.close()
 
