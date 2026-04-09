@@ -10,7 +10,14 @@ This judged award is given to the team that connects with their local science, t
 
 # Connect
 
-**Lesly:** I am learn programming and building with coach, My goal is to improve my programming and building skills. By practicing regularly, working with my coach, and following instructions, I am steadily improving and becoming a better team member.
+## Lesly
+
+Skills focused on:
+
+- Programming
+- BUilding
+
+My goal is to improve these skills.  I practice regularly, work with my coach, and follow instructions. I am steadily improving and becoming a better team member.
 
 **Lucas:** He is developing skills in programming, building, driving, and 3D design. He practices regularly and contributes to improving the robot’s performance.
 
