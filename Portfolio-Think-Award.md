@@ -47,4 +47,6 @@ When we finished, we noticed a few issues with the design.
 - Sometimes artifacts ended up in a position where the feeders couldn't get them
 - Sometimes the diverter got stuck
 - The intake assembly was wobbly 
+
 To fix both the wobbly intake and Diverter getting stuck we added supports to the intake structure
+Another improvement was that we added a bumper so that the feeder could always reach the balls
