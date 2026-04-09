@@ -48,7 +48,6 @@ When we finished, we noticed a few issues with the design.
 - We had built a few things wrong and needed to fix them
 - Sometimes artifacts ended up in a position where the feeders couldn't get them
 - Sometimes the diverter got stuck
-- The intake assembly was wobbly 
 
 To fix both the wobbly intake and Diverter getting stuck we added supports to the intake structure
 
@@ -76,6 +75,19 @@ one of the first things we did was use the color/ distance sensors to automatica
 We also began working on an auto program. We used a command system to program our autos as this makes it easier and quicker to make changes. We only have a single auto program, but we have it so that you can select different versions like a near or far in the init_loop().
 
 # Scrimmage
-While we are based in Florida, we wanted to have practice in actual matches. Our driver and our coach went to the North Carolina scrimmage. The scrimmage was great for us! Ou driver go a ton of experience and we were able to know what we had to do to improve our robot. During the scrimmage we ended up in second during the Qualification matches. Team 26520, the NC advengers chose us for the playoffs and we won!
+While we are based in Florida, we wanted to have practice in actual matches. Our driver and our coach went to the North Carolina scrimmage. The scrimmage was great for us! Ou driver go a ton of experience and we were able to know what we had to do to improve our robot. During the scrimmage we ended up in second during the Qualification matches. Team 26520, the NC Avengers chose us for the playoffs and we won!
+
+We learned some things from the scrimmage
+- Our flywheels need to be off at the end of the match
+- our intake needed to be more sturdy
+- our intake was on to much
+- we should know when to stop feeders based on distance sensors
+- we should have a single button to shoot all.
+
+# After Scrimmage
+- We rebuilt the intake frame to have it be sturdier by making the frame taller and adding a cross beam and we added Loctite to the gear wheels. This helped the intake be more stable and not fall apart.
+- To solve the flywheels being on and the intake being on we added some logic to our code to turn them off when not needed.
+- We made it so that when the feeders detected that a ball left then they would stop. When we tell the robot to shoot it will shoot.
+- We added some logic to the code so that when Y is pressed all balls are launched.
 
 ![Our RI3D-based robot with key components labeled](images/robot-front-annotated.jpg)
