@@ -2,6 +2,16 @@
 
 This page plans the team's 5-minute judging presentation for FTC tournaments. We are targeting the **Control Award**, **Think Award**, and hoping to cover enough **Team Attributes** to be competitive for the **Inspire Award**.
 
+## Presentation Outline
+
+- Team intro and overview of season story (refer to Think Award) - Caleb
+- Outreach - Matthew
+- Sustain - Josephine
+- Connect - Everyone
+- Think - Lucas & Lesly
+- Control - Lucas
+
+
 ## Presentation Format (from Competition Manual A203-A205)
 
 - **Total interview time**: At least 10 minutes
