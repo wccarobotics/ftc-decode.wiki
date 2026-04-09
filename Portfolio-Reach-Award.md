@@ -18,17 +18,18 @@ We designed our outreach around four main goals:
 ## Community Presentations
 - We promoted FIRST through church outreach, reaching a broad local audience:
 - We created and distributed custom bulletin inserts with our team and FIRST information
-- Delivered live announcements at multiple locations
+- We Delivered live announcements at multiple locations
 - These efforts helped us reach our entire congregation expanding awareness beyond typical STEM audiences.
 
 ## Digital Outreach
 We created and shared videos promoting our team and FIRST, which:
 - Increased engagement through views and subscribers
-- Made robotics more accessible and exciting to a wider audience
+- We made videos on our starter bot, how the tournament works, and showing how the game is to be played
+- We Made robotics more accessible and exciting to a wider audience
 - And it provided a useful tool for outreach and recruitment
 
 ## Online Presence
-Our team supports outreach through the WCCA Robotics website, which:
+Our team supports outreach through the WCCA Robotics website,(http://wccarobotics.github.io/) which:
 - Serves as a central hub for information about our teams
 - Helps interested students and families learn how to get involved
 - Reinforces and extends the impact of our in-person outreach
