@@ -90,4 +90,10 @@ We learned some things from the scrimmage
 - We made it so that when the feeders detected that a ball left then they would stop. When we tell the robot to shoot it will shoot.
 - We added some logic to the code so that when Y is pressed all balls are launched.
 
+# Lessons learned/ if we had more time
+- We learned that automation in teleop is important
+- We learned that critical screws should be locktited.
+- Odometry is great, but it is susceptible to small changes in starting position.
+- If we had a whole season to redo, we would likely choose a different robot design the RI3D was great for our first year but has some limitations like the diverter.
+
 ![Our RI3D-based robot with key components labeled](images/robot-front-annotated.jpg)
