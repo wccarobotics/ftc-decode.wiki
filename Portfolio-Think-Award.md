@@ -38,5 +38,13 @@ The Robot in 3 Days is what our current robot is based on. We wanted a few thing
 - Intake
 - Mechanum Drive
 - Far and Near Shooting
+- Be an existing design
 
-We decided that the RI3D met these conditions well and was not too hard to build
+We decided that the RI3D met these conditions well and would be good for us. Based on the CAD model we built the RI3D. It was NOT build in three days for us.
+
+When we finished, we noticed a few issues with the design.
+- We had built a few things wrong and needed to fix them
+- Sometimes artifacts ended up in a position where the feeders couldn't get them
+- Sometimes the diverter got stuck
+- The intake assembly was wobbly 
+To fix both the wobbly intake and Diverter getting stuck we added supports to the intake structure
