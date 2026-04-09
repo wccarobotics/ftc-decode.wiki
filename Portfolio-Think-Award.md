@@ -19,8 +19,12 @@ We are a first-year team and as such we didn't know what we were doing. Because 
 
 # Starter Bot
 We built the starter bot and began making improvements. One of the first things we noticed is that we could only shoot from right next to the goal which is not good. If you can only shoot from one spot you are very vulnerable to defense. To be able to shoot from further away we added a "flap" to the robot's shooter. The flap was a piece of flat plastic connected to a servo and increased the range in which we could shoot from. 
-We wanted our robot to be easier to drive and score with accurately. Also, from where the drivers stand it's difficult to judge the angle to the goal. One of the best ways to do this is to aim automatically. When the robot aims itself, we help remove driver error from the equation. We also started on having the robot automatically angle the flap and flywheel speed, but we stopped when we got a new robot
+
+We wanted our robot to be easier to drive and score with accurately. Also, from where the drivers stand it's difficult to judge the angle to the goal. 
+One of the best ways to do this is to aim automatically. When the robot aims itself, we help remove driver error from the equation. We also started on having the robot automatically angle the flap and flywheel speed, but we stopped when we got a new robot
+
 Another problem was that no matter where we put our power switch, we had the balls sometimes switching it. To solve this, we covered our power switch with a short U channel.
+
 The starter bot was a great help in getting us experience with building a robot and beginning to understand what we wanted to do, However it had some limitations that we didn't like.
 - It didn't have an intake
 - It had a tank drive and not a mechanum drive
