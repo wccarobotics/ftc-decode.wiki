@@ -36,7 +36,7 @@ PORTFOLIO_PAGES = [
     # ("Portfolio-Sustain-Award.md", True),  # uncomment when content is ready
 ]
 
-OUTPUT_FILE = "portfolio.pdf"
+OUTPUT_FILE = "portfolio-32314.pdf"
 
 # ── Extract portfolio content from a markdown file ─────────────────────────────
 
@@ -87,7 +87,7 @@ body {
 }
 
 h1 {
-    font-size: 18pt;
+    font-size: 22pt;
     color: #1a3a6b;
     border-bottom: 2px solid #1a3a6b;
     padding-bottom: 4px;
@@ -97,14 +97,15 @@ h1 {
 
 h2 {
     font-size: 14pt;
-    color: #2a5a9b;
-    margin-top: 0.2in;
+    color: #1a1a1a;
+    margin-top: 0.25in;
     margin-bottom: 0.1in;
 }
 
 h3 {
     font-size: 12pt;
-    color: #3a6aab;
+    color: #444;
+    font-style: italic;
     margin-top: 0.15in;
     margin-bottom: 0.08in;
 }

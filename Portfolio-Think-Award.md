@@ -15,10 +15,12 @@ Encouraged:
 - [ ] Portfolio organized clearly and intuitively
 
 <!-- portfolio-start -->
-# Intro
+# Think Award
+
+## Intro
 We are a first-year team and as such we didn't know what we were doing. Because of this our first robot was a GoBilda starter bot.
 
-# Starter Bot
+## Starter Bot
 We built the starter bot and began making improvements. One of the first things we noticed is that we could only shoot from right next to the goal which is not good. If you can only shoot from one spot you are very vulnerable to defense. To be able to shoot from further away we added a "flap" to the robot's shooter. The flap was a piece of flat plastic connected to a servo and increased the range in which we could shoot from by adjusting the angle of the shot. 
 
 We wanted our robot to be easier to drive and score with accurately. Also, from where the drivers stand it's difficult to judge the angle to the goal. 
@@ -31,7 +33,7 @@ The starter bot was a great help in getting us experience with building a robot 
 - It had a tank drive and not a mechanum drive
 
 Because of this we decided to build the Gobilda Robot in 3 Days, or RI3D.
-# Robot in ~~3 Days~~ 6 Weeks
+## Robot in ~~3 Days~~ 6 Weeks
 The Robot in 3 Days is what our current robot is based on. We wanted a few things from our next robot
 - Intake
 - Mechanum Drive
