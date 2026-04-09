@@ -30,14 +30,14 @@ Skills focused on:
 
  He practices regularly and contributes to improving the robot’s performance.
 
-##Matthew
+## Matthew
 
 Skills focused on:
 
 - Video editing 
+- creating content 
 
-
- He is developing his video editing skills to support the team by creating content that showcases our work. He is improving through practice and feedback
+  He is improving through practice and feedback
 
 **Josephine:**
 
