@@ -188,8 +188,103 @@ _(After discussion about what to include)_
 
 ---
 
+## Session: April 2026
+
+### Repository Setup
+
+**"/init"**
+
+> Analyzed the wiki repository structure and created `.github/copilot-instructions.md` with context about the repo, AI interaction log requirements, FTC manual references, wiki conventions, and portfolio generation instructions. Merged content from the existing AGENT.md file.
+
+**"Do we need both copilot-instructions and AGENT.md?"**
+
+> Confirmed they serve the same purpose. Deleted AGENT.md and consolidated all instructions into `.github/copilot-instructions.md`.
+
+### Portfolio PDF Generation
+
+**"We have the beginnings of a few sections so far: Portfolio Think Award, Portfolio Reach Award, Portfolio Control Award. Those pages may include things that shouldn't go in the portfolio (for example the award requirements from the manual for reference). How should we handle that?"**
+
+> Implemented `<!-- portfolio-start -->` and `<!-- portfolio-end -->` HTML comment markers in wiki pages to separate portfolio content from reference notes. The generator extracts only marked sections.
+
+**"What would it look like if we do it with Pandoc?"**
+
+> Compared Pandoc vs Python+Playwright approaches. Chose Python+Playwright since Playwright was already installed. Created `generate_portfolio.py` using Python's `markdown` library for HTML conversion and Playwright for PDF rendering.
+
+**"The strikethrough in the think award didn't render correctly in the PDF. Would Pandoc fix that? Or how should we handle that?"**
+
+> Installed `pymdown-extensions` package and added the `pymdownx.tilde` extension to enable `~~strikethrough~~` rendering in the Markdown-to-HTML conversion.
+
+**"Let's put the team number in the portfolio file name. Let's also fix the header levels. H1 should be for the different awards. Subsections should use H2 or higher."**
+
+> Renamed output to `ftc-decode-portfolio-32314.pdf`. Demoted subsections from H1 to H2 across portfolio pages and added H1 award titles.
+
+**"I can't really tell the difference between the different header levels in the PDF. Is that a styling thing or what?"**
+
+> Updated CSS styling: H1 → 22pt blue with underline, H2 → 14pt black, H3 → 12pt gray italic. This made the header hierarchy visually distinct.
+
+**"Would it make sense for the CSS to be in a separate file instead of in the python script?"**
+
+> Extracted the inline CSS to a separate `portfolio.css` file. Updated `generate_portfolio.py` to read from it.
+
+### Cover Page
+
+**"Let's create a cover page. It should have our team number, name, logo, and a picture of the robot. You should be able to get them from our website repo here: D:\git\robotics\wccarobotics.github.io"**
+
+> Found team logo and robot photo in the website repo. Copied them to `images/`. Created `Portfolio-Cover.md` with HTML layout for the cover page. Fixed image loading by switching from `page.set_content()` to `page.goto()` with file URI.
+
+**"There's an empty page after the cover page"**
+
+> Fixed blank page caused by `height: 100vh` overflowing to a second page. Changed to `min-height: 9in`.
+
+**"I'm still seeing a blank page"**
+
+> Further adjusted cover page CSS to eliminate the blank page overflow.
+
+**"Should we have page numbers?"**
+
+> Added page numbers using Playwright's `display_header_footer` with a footer template showing page numbers.
+
+### Robot Photos
+
+**"Process the images in C:\Users\Daniel\OneDrive\OneDrive camera roll\2026\04, starting with 20260409_124043307_iOS.heic and including all the newer images. For each one, convert it to JPEG, resize it down to a good size for the portfolio, and save it in D:\git\robotics\ftc-decode.wiki\images\robot"**
+
+> Installed `pillow-heif`. Converted 29 HEIC images to JPEG at max 1200px dimension, quality 85, with EXIF auto-rotation. Saved to `images/robot/`.
+
+**"Let's use this picture for our portfolio cover page: 20260409_124135422_iOS.jpg. Crop it and put the result in images/"**
+
+> Cropped the selected photo to focus on the robot and saved as `images/robot-cover.jpg`. Updated `Portfolio-Cover.md` to reference it.
+
+**"Let's rename the portfolio file to ftc-decode-portfolio-32314"**
+
+> Updated `OUTPUT_FILE` in `generate_portfolio.py` and `.gitignore` to use the new filename.
+
+**"Let's update the wiki home to have a section with links to all the pages that make up the portfolio."**
+
+> Added a "Portfolio Pages" section to `Home.md` with links to all portfolio-related wiki pages.
+
+### Robot Mechanism Annotations
+
+**"Let's try to add pictures of our robot mechanisms to the portfolio. Use the pictures in D:\git\robotics\ftc-decode.wiki\images\robot. Try to identify which ones would be good for demonstrating the various robot mechanisms."**
+
+> Reviewed all 29 robot photos to identify mechanisms. Selected 6 best photos covering all key hardware systems. Created `annotate_photos.py` script that crops, resizes, and adds labeled annotations (gold labels, lines, target circles) using Pillow. Generated 6 annotated images:
+>
+> 1. `robot-front-annotated.jpg` — Front overview (Limelight, Hubs, Intake, Mecanum wheels)
+> 2. `dual-flywheels-annotated.jpg` — Inside dual flywheel launcher
+> 3. `intake-annotated.jpg` — Intake rollers, chain drive, diverter, ball path
+> 4. `lights-odometry-annotated.jpg` — Indicator lights, Pinpoint odometry, battery
+> 5. `electronics-limelight-annotated.jpg` — Top-down electronics overview
+> 6. `color-sensor-annotated.jpg` — Color sensor LED, intake motor/wheels
+>
+> Added image references to Portfolio-Think-Award.md and Portfolio-Control-Award.md. Fixed spacing issues in Control Award text. Final PDF: 10 pages (1 cover + 9 content), 1.8 MB — well within limits.
+
+**"You don't seem to be following the AI interaction log instructions. Can you fix that and try to add what you missed?"**
+
+> Added all missing entries from this session to the AI Interaction Log (this entry and all above in this section).
+
+---
+
 ## AI Tools & Credits
 
 - **Tool**: GitHub Copilot CLI (powered by Claude Opus 4.6)
-- **Usage**: Website development, video editing automation (FFmpeg scripting), image generation (Pillow, Playwright), research, documentation
-- **Credit line for portfolio**: "Team wiki pages and website content created with assistance from GitHub Copilot (Claude). Video scorecards generated using Playwright browser screenshots. Video assembly automated with FFmpeg scripts written by Copilot."
+- **Usage**: Website development, video editing automation (FFmpeg scripting), image generation & annotation (Pillow, Playwright), portfolio PDF generation, research, documentation
+- **Credit line for portfolio**: "Team wiki pages and website content created with assistance from GitHub Copilot (Claude). Portfolio PDF generated with a Copilot-written Python script using Playwright. Robot mechanism photos annotated with Pillow scripts. Video scorecards generated using Playwright browser screenshots. Video assembly automated with FFmpeg scripts written by Copilot."
