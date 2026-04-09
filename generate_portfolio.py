@@ -127,7 +127,19 @@ def render_pdf(html: str, output: str):
         # Navigate to a file URL so relative image paths resolve correctly
         html_path = WIKI_DIR / "portfolio.html"
         page.goto(html_path.as_uri(), wait_until="networkidle")
-        page.pdf(path=output, format="Letter", print_background=True)
+        page.pdf(
+            path=output,
+            format="Letter",
+            print_background=True,
+            display_header_footer=True,
+            header_template='<span></span>',
+            footer_template='''
+                <div style="width: 100%; text-align: center; font-size: 9px; color: #888;">
+                    <span class="pageNumber"></span>
+                </div>
+            ''',
+            margin={"top": "0.75in", "bottom": "0.75in", "left": "0.75in", "right": "0.75in"},
+        )
         browser.close()
 
 # ── Main ──────────────────────────────────────────────────────────────────────
