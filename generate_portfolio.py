@@ -36,7 +36,7 @@ PORTFOLIO_PAGES = [
     # ("Portfolio-Sustain-Award.md", True),  # uncomment when content is ready
 ]
 
-OUTPUT_FILE = "portfolio-32314.pdf"
+OUTPUT_FILE = "ftc-decode-portfolio-32314.pdf"
 
 # ── Extract portfolio content from a markdown file ─────────────────────────────
 
