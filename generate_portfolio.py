@@ -161,7 +161,7 @@ img {
 # ── Build HTML ────────────────────────────────────────────────────────────────
 
 def build_html(pages: list[tuple[str, bool]]) -> str:
-    md = markdown.Markdown(extensions=["tables", "toc"])
+    md = markdown.Markdown(extensions=["tables", "toc", "pymdownx.tilde"])
     sections = []
 
     for filename, page_break in pages:
