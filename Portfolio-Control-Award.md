@@ -48,7 +48,7 @@ We have many control systems on our robot with many of them are interlinked and 
 
 **Solution:** The RI3D solves this by having two flywheels to be able to sort the artifacts.
 
-**How it Works:** The previously mentioned diverter can choose which shooter the artifact goes in. Then when we want to shoot the feeder servos for each side power some boot wheels to feed the artifact into the flywheel.
+**How it Works:** The previously mentioned diverter can choose which shooter the artifact goes in. Then when we want to shoot the feeder servos for each side power some boot wheels to feed the artifact into the flywheel. There is a state machine that keeps track of what state of shooting we're in.
 
 ![Launcher state machine diagram](images/launcher-diagram.jpg)
 
@@ -101,11 +101,9 @@ We automated many driver tasks during teleop. Automating these task lets the dri
 <!-- portfolio-end -->
 
 # Feedback
-- Shooter: How it works: Add info about state machine.
 - Auto aim - points the robot at the goal.  Explain why it's essential (I think you may have this in the think award but it's OK to repeat here)
 - Diverter: Why do we need to switch it?  Because if you intake 2 artifacts on one side with the other side empty, then the diverter can't switch to the other side and you can't intake a third artifact.  So you need to intake one artifact, switch the diverter, and intake two more.  Having the diverter automatically switch sides after it intakes the first artifact makes intake faster and easier.
 - Spinning up and down launcher automatically takes advantage of odometry to know where we are on the field.
 - Explain the fouls: Running the intake when the robot already has 3 artifacts is likely to get a foul for controlling more than 3 artifacts, or the artifact that you intake will push another one back into the launcher which may launch outside the launch zone, which is also a foul.
 - Explain what is needed for reliable shooting: either the intake needs to be running and another ball helps push an artifact into the launch feeders, or the diverter needs to be on the same side as the ball to help push it into the feeders.  So a driver would have to pay attention to which side they were shooting from and which side the diverter was on, and press a lot of buttons to shoot all artifacts.  Now they can just press one and the robot will launch all the artifacts that it carries.
-- Add section about Auto Command system
 - Consider adding section about I2C read rotation (and also talk about our loop times)
