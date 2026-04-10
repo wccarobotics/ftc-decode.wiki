@@ -14,10 +14,12 @@ Multiple start/end pairs per page are supported.
 Usage:
   pip install markdown playwright
   python -m playwright install chromium
-  python generate_portfolio.py
+  python generate_portfolio.py              # draft (no version, gitignored)
+  python generate_portfolio.py --version 1.0  # versioned PDF for printing
 """
 
 import re
+import argparse
 from markdown_it import MarkdownIt
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -128,24 +130,29 @@ AI was used for portfolio layout, photo annotation, diagram generation, and writ
 
 # ── Render PDF ────────────────────────────────────────────────────────────────
 
-def render_pdf(html: str, output: str):
+def render_pdf(html: str, output: str, version: str = None):
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page()
         # Navigate to a file URL so relative image paths resolve correctly
         html_path = WIKI_DIR / "portfolio.html"
         page.goto(html_path.as_uri(), wait_until="networkidle")
+
+        version_html = f'<span style="float: right; font-style: italic;">Version {version}</span>' if version else ''
+        footer = f'''
+            <div style="width: 100%; font-size: 9px; color: #888; padding: 0 0.75in;">
+                {version_html}
+                <span style="display: block; text-align: center;"><span class="pageNumber"></span></span>
+            </div>
+        '''
+
         page.pdf(
             path=output,
             format="Letter",
             print_background=True,
             display_header_footer=True,
             header_template='<span></span>',
-            footer_template='''
-                <div style="width: 100%; text-align: center; font-size: 9px; color: #888;">
-                    <span class="pageNumber"></span>
-                </div>
-            ''',
+            footer_template=footer,
             margin={"top": "0.75in", "bottom": "0.75in", "left": "0.75in", "right": "0.75in"},
         )
         browser.close()
@@ -153,6 +160,16 @@ def render_pdf(html: str, output: str):
 # ── Main ──────────────────────────────────────────────────────────────────────
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Generate portfolio PDF")
+    parser.add_argument("--version", "-v", help="Version label (e.g. 1.0). Included in filename and on cover.")
+    args = parser.parse_args()
+
+    version = args.version
+    if version:
+        output_file = f"ftc-decode-portfolio-32314-v{version}.pdf"
+    else:
+        output_file = OUTPUT_FILE
+
     print("Building portfolio PDF...")
     html = build_html(PORTFOLIO_PAGES)
 
@@ -161,5 +178,5 @@ if __name__ == "__main__":
     html_path.write_text(html, encoding="utf-8")
     print(f"  HTML saved to {html_path}")
 
-    render_pdf(html, str(WIKI_DIR / OUTPUT_FILE))
-    print(f"  PDF saved to {OUTPUT_FILE}")
+    render_pdf(html, str(WIKI_DIR / output_file), version=version)
+    print(f"  PDF saved to {output_file}")
