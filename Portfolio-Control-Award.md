@@ -22,15 +22,35 @@ We have many control systems on our robot with many of them are interlinked and 
 
 ## Mechanum drive / PedroPathing / Odometry
 
+**Challenge:** A tank drive is not as maneuverable as a mechanum drive. In a tank drive it's a lot harder to correct small errors and you are more susceptible to defense.
+
+**Solution:** We used a mechanum drive with PedroPathing. Pedropathing is a library that lets you drive your robot better using PID controllers
+
+**How it Works:** PedroPathing takes the output from the Odometry sensor on the robot and uses fancy algorithms to figure out how to drive somewhere specific on the field which is extremely helpful in Auto.
+
+
 ![Underside view showing drivetrain motors, odometry pods, and diverter](images/underside-annotated.jpg)
 
 ## Intake
 
 ![Intake mechanism showing rollers, chain drive, and diverter](images/intake-annotated.jpg)
 
-## Shooter
+**Challenge:** The Starter Bot couldn't intake artifacts. This led to slow cycle times
+
+**Solution:** The RI3D has an intake which helps us have faster cycle times. It also allows us to score better while playing defense.
+
+**How it Works:** Our intake is a two-stage system. The first stage is what initially grabs the artifacts and gets them inside the robot. Then the second stage with boot wheels takes the artifacts to the feeder larger boot wheels. Both stages are powered by a single motor. There is also a beam on a servo called the diverter that sends the balls to a side of the robot.
+
+## Dual Shooter
 
 ![Inside view of dual flywheel launcher system](images/dual-flywheels-annotated.jpg)
+
+**Challenge:** The starter bot does not have the option to sort the artifacts by color.
+
+**Solution:** The RI3D solves this by having two flywheels to be able to sort the artifacts.
+
+**How it Works:** The previously mentioned diverter can choose which shooter the artifact goes in. Then when we want to shoot the feeder servos for each side power some boot wheels to feed the artifact into the flywheel.
+
 
 ## Color / Distance Sensors
 
@@ -40,23 +60,23 @@ We have many control systems on our robot with many of them are interlinked and 
 
 **Solution:** We installed 4 Rev Color Sensor V3s on our robot, two in the back and two by the intake so we can detect every possible state. We also realized that if the color sensors are too close to an artifact, they can't tell the color. We 3D printed some mounts to space the color sensors properly.
 
-**How it Works:** The color sensors can also detect distance so we can know if a ball is there. This is then used in the code to detect when a ball has been successfully fed. This also gives data to many other systems like the lights and many driver assistance functions.
+**How it Works:** The color sensors can also detect distance so we can know if an artifact is there. This is then used in the code to detect when an artifact has been successfully fed. This also gives data to many other systems like the lights and many driver assistance functions.
 
 ## Indicator Lights
 
 ![Back of robot showing indicator lights, Pinpoint odometry, and mecanum wheels](images/lights-odometry-annotated.jpg)
 
-**Challenge:** The robot is not transparent. It is helpful for the driver to know where and how many balls there are on the robot so they know if they should shoot or intake more balls.
+**Challenge:** The robot is not transparent. It is helpful for the driver to know where and how many artifacts there are on the robot so they know if they should shoot or intake more artifacts.
 
-**Solution:** We have three lights on the back of the robot that show what balls are where increasing the driver's situational awareness using the outputs from the color sensors.
+**Solution:** We have three lights on the back of the robot that show what artifacts are where increasing the driver's situational awareness using the outputs from the color sensors.
 
-**How it Works:** The lights work like this: When there is no ball it will display the alliance color. When the color sensors detect a ball then it will show the color of the ball.
+**How it Works:** The lights work like this: When there is no artifact it will display the alliance color. When the color sensors detect an artifact then it will show the color of the artifact.
 
 ## Driver assistance
 We automated many driver tasks during teleop. Automating these task lets the driver focus on shooting and driving instead of minor tasks and reduces cycle time. It also reduces stress on the driver and reduces human error and fouls. The computer is also faster and quicker
 - Auto Aim is essential it seems. Using the data from the odometry we can use the atan2 function to find which direction to point the robot in the right direction. We tested out many small changes to where it aims during the season.
 - We automatically switch the diverter using the distance sensors.
 - To conserve battery and save time we automatically spin up the flywheels when in the launch zones and turn it off when we leave.
-- We were having many fouls by intaking more balls than we should. We made it so that when we detected three balls the intake would automatically turn off. It then turns on when the robot can carry more balls.
-- Instead of having to pay attention to what launcher the driver shoots from we have a shoot all button that detects where the balls and diverter are and then shoots them and switches the diverter when needed.
+- We were having many fouls by intaking more artifacts than we should. We made it so that when we detected three artifacts the intake would automatically turn off. It then turns on when the robot can carry more artifacts.
+- Instead of having to pay attention to what launcher the driver shoots from we have a shoot all button that detects where the artifacts and diverter are and then shoots them and switches the diverter when needed.
  
