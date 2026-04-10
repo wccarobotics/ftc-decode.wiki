@@ -26,8 +26,9 @@ We designed our outreach around four main goals:
 ![WCCA Robotics YouTube Shorts](images/wcca-robotics-youtube-shorts.jpg)
 
 We created and shared videos promoting our team and FIRST, which:
-- Increased engagement through views and subscribers
-- We made videos on our starter bot, how the tournament works, and showing how the game is to be played
+- Achieved 5,000 views with increased engagement
+- We demonstrated our starter bot, showing each part about it and how it maneuvered and worked
+- We demonstrated gameplay on the field and explained how the tournament operates
 - We Made robotics more accessible and exciting to a wider audience
 - And it provided a useful tool for outreach and recruitment
 
