@@ -56,7 +56,7 @@ We have many control systems on our robot with many of them are interlinked and 
 
 ![Close-up of Rev Color Sensor V3 LED illuminating the intake area](images/color-sensor-annotated.jpg)
 
-**Challenge:** Sometimes the feeders didn't feed the artifact enough and they didn't shoot. Other times they shot two artifacts at once.
+**Challenge:** We want to know where the artifacts are as its useful for many things. This helps solve lots of other challenges, for example it can help make the launcher more reliable by detecting when an artifact has been fed into the launcher.
 
 **Solution:** We installed 4 Rev Color Sensor V3s on our robot, two in the back and two by the intake so we can detect every possible state. We also realized that if the color sensors are too close to an artifact, they can't tell the color. We 3D printed some mounts to space the color sensors properly.
 
@@ -72,13 +72,21 @@ We have many control systems on our robot with many of them are interlinked and 
 
 **How it Works:** The lights work like this: When there is no artifact it will display the alliance color. When the color sensors detect an artifact then it will show the color of the artifact.
 
-# Limelight
+## Limelight
 
 **Challenge:** Having odometry on the robot is great but it drifts and is susceptible to small changes in the starting angle. 
 
 **Solution:** Using a camera to track April Tags is more accurate as the April Tags don't move
 
 **How it Works:** The limelight processes its video feed and outputs data about the robot's position in the code.
+
+## Auto Command System
+
+**Challenge:** It is hard to write autos quickly and easily.
+
+**Solution:** We use a command system which makes programming autos easier
+
+**How it Works:** We have different command types that are based on a base command. Each command type has something to do each loop. There is also a condition for it to be done. We have commands for shooting all the balls, running any function we want, among others. We also have a CommandCommand base class that is a command that runs commands. We use CommandCommand to avoid repeating a lot of code in the command system.
 
 ## Driver assistance
 We automated many driver tasks during teleop. Automating these task lets the driver focus on shooting and driving instead of minor tasks and reduces cycle time. It also reduces stress on the driver and reduces human error and fouls. The computer is also faster and quicker
@@ -94,12 +102,10 @@ We automated many driver tasks during teleop. Automating these task lets the dri
 
 # Feedback
 - Shooter: How it works: Add info about state machine.
-- Color sensors: I'd say the challenge is that we want to know where artifacts are in the robot.  This helps solve lots of other challenges, for example it can help make the launcher more reliable by detecting when an artifact has been fed into the launcher.
 - Auto aim - points the robot at the goal.  Explain why it's essential (I think you may have this in the think award but it's OK to repeat here)
 - Diverter: Why do we need to switch it?  Because if you intake 2 artifacts on one side with the other side empty, then the diverter can't switch to the other side and you can't intake a third artifact.  So you need to intake one artifact, switch the diverter, and intake two more.  Having the diverter automatically switch sides after it intakes the first artifact makes intake faster and easier.
 - Spinning up and down launcher automatically takes advantage of odometry to know where we are on the field.
 - Explain the fouls: Running the intake when the robot already has 3 artifacts is likely to get a foul for controlling more than 3 artifacts, or the artifact that you intake will push another one back into the launcher which may launch outside the launch zone, which is also a foul.
 - Explain what is needed for reliable shooting: either the intake needs to be running and another ball helps push an artifact into the launch feeders, or the diverter needs to be on the same side as the ball to help push it into the feeders.  So a driver would have to pay attention to which side they were shooting from and which side the diverter was on, and press a lot of buttons to shoot all artifacts.  Now they can just press one and the robot will launch all the artifacts that it carries.
 - Add section about Auto Command system
-- Add section for Limelight Camera.
 - Consider adding section about I2C read rotation (and also talk about our loop times)
