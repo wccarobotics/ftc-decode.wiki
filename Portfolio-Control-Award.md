@@ -90,9 +90,9 @@ We have many control systems on our robot with many of them are interlinked and 
 
 ## Driver assistance
 We automated many driver tasks during teleop. Automating these task lets the driver focus on shooting and driving instead of minor tasks and reduces cycle time. It also reduces stress on the driver and reduces human error and fouls. The computer is also faster and quicker
-- Auto Aim is essential it seems. Using the data from the odometry we can use the atan2 function to find which direction to point the robot in the right direction. We tested out many small changes to where it aims during the season.
-- We automatically switch the diverter using the distance sensors.
-- To conserve battery and save time we automatically spin up the flywheels when in the launch zones and turn it off when we leave.
+- Auto Aim is essential as it's hard to align the robot manually to the goal. Using the data from the odometry we can use the atan2 function to find which direction to point the robot in the right direction. We tested out many small changes to where it aims during the season.
+- We automatically switch the diverter using the distance sensors because when intaking balls you need to intake one and the switch the diverter if you want to carry three balls.
+- To conserve battery and save time we automatically spin up the flywheels when in the launch zones and turn it off when we leave using data from odometry.
 - We were having many fouls by intaking more artifacts than we should. We made it so that when we detected three artifacts the intake would automatically turn off. It then turns on when the robot can carry more artifacts.
 - Instead of having to pay attention to what launcher the driver shoots from we have a shoot all button that detects where the artifacts and diverter are and then shoots them and switches the diverter when needed.
 
@@ -101,9 +101,6 @@ We automated many driver tasks during teleop. Automating these task lets the dri
 <!-- portfolio-end -->
 
 # Feedback
-- Auto aim - points the robot at the goal.  Explain why it's essential (I think you may have this in the think award but it's OK to repeat here)
-- Diverter: Why do we need to switch it?  Because if you intake 2 artifacts on one side with the other side empty, then the diverter can't switch to the other side and you can't intake a third artifact.  So you need to intake one artifact, switch the diverter, and intake two more.  Having the diverter automatically switch sides after it intakes the first artifact makes intake faster and easier.
-- Spinning up and down launcher automatically takes advantage of odometry to know where we are on the field.
 - Explain the fouls: Running the intake when the robot already has 3 artifacts is likely to get a foul for controlling more than 3 artifacts, or the artifact that you intake will push another one back into the launcher which may launch outside the launch zone, which is also a foul.
 - Explain what is needed for reliable shooting: either the intake needs to be running and another ball helps push an artifact into the launch feeders, or the diverter needs to be on the same side as the ball to help push it into the feeders.  So a driver would have to pay attention to which side they were shooting from and which side the diverter was on, and press a lot of buttons to shoot all artifacts.  Now they can just press one and the robot will launch all the artifacts that it carries.
 - Consider adding section about I2C read rotation (and also talk about our loop times)
