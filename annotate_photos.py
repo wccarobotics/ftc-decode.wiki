@@ -182,9 +182,132 @@ IMG7 = {
 
 ALL_IMAGES = [IMG1, IMG2, IMG3, IMG4, IMG5, IMG6, IMG7]
 
+
+# ── Diagrams ──────────────────────────────────────────────────────────────────
+
+def generate_shootall_diagram():
+    """Generate the ShootAll state machine flowchart."""
+    import math
+
+    W, H = 900, 750
+    img = Image.new("RGB", (W, H), "white")
+    draw = ImageDraw.Draw(img)
+
+    font_box = get_font(13)
+    font_sm = get_font(12)
+    font_title = get_font(18)
+    font_heading = get_font(14)
+    BLUE = (0, 82, 155)
+    GREEN = (46, 139, 87)
+    RED = (200, 50, 50)
+    GRAY = (100, 100, 100)
+    DARK = (40, 40, 40)
+    ORANGE = (220, 140, 0)
+    PURPLE = (120, 60, 180)
+
+    def draw_box(x, y, w, h, text, fill="white", outline=BLUE):
+        draw.rounded_rectangle([x, y, x+w, y+h], radius=8, fill=fill, outline=outline, width=2)
+        lines = text.split("\n")
+        total_h = len(lines) * 16
+        start_y = y + (h - total_h) // 2
+        for i, line in enumerate(lines):
+            bbox = draw.textbbox((0, 0), line, font=font_box)
+            tw = bbox[2] - bbox[0]
+            draw.text((x + (w - tw) // 2, start_y + i * 16), line, fill=DARK, font=font_box)
+
+    def draw_diamond(cx, cy, w, h, text, outline=GREEN):
+        pts = [(cx, cy-h//2), (cx+w//2, cy), (cx, cy+h//2), (cx-w//2, cy)]
+        draw.polygon(pts, fill="white", outline=outline, width=2)
+        lines = text.split("\n")
+        total_h = len(lines) * 15
+        start_y = cy - total_h // 2
+        for i, line in enumerate(lines):
+            bbox = draw.textbbox((0, 0), line, font=font_sm)
+            tw = bbox[2] - bbox[0]
+            draw.text((cx - tw//2, start_y + i*15), line, fill=DARK, font=font_sm)
+
+    def arr(x1, y1, x2, y2, label="", color=GRAY):
+        draw.line([(x1, y1), (x2, y2)], fill=color, width=2)
+        angle = math.atan2(y2-y1, x2-x1)
+        s = 8
+        draw.polygon([(x2, y2),
+            (x2-s*math.cos(angle-.4), y2-s*math.sin(angle-.4)),
+            (x2-s*math.cos(angle+.4), y2-s*math.sin(angle+.4))], fill=color)
+        if label:
+            mx, my = (x1+x2)//2, (y1+y2)//2
+            bbox = draw.textbbox((0, 0), label, font=font_sm)
+            draw.text((mx - (bbox[2]-bbox[0])//2, my-12), label, fill=color, font=font_sm)
+
+    # ── Title ──
+    draw.text((W//2-140, 10), "ShootAll State Machine", fill=BLUE, font=font_title)
+    draw.text((W//2-120, 32), "(JeffScoring.updateAll)", fill=GRAY, font=font_sm)
+
+    # Start
+    draw_box(370, 55, 160, 32, "shootAll() called", fill=(230, 245, 255))
+    arr(450, 87, 450, 115)
+
+    # Decision nodes and action boxes
+    decisions = [
+        (150, "Front ball\ndetected?", "Shoot opposite side\nfrom diverter"),
+        (240, "Both sides\nhave balls?", "Shoot based on\ndiverter position"),
+        (330, "Right ball\ndetected?", "diverterRight()\nshootRight()"),
+        (420, "Left ball\ndetected?", "diverterLeft()\nshootLeft()"),
+    ]
+    for cy, q, a in decisions:
+        draw_diamond(450, cy, 220, 55, q)
+        arr(450, cy+28, 450, cy+50)
+        draw.text((455, cy+30), "No", fill=GRAY, font=font_sm)
+        arr(560, cy, 680, cy, color=GREEN)
+        draw.text((600, cy-16), "Yes", fill=GREEN, font=font_sm)
+        draw_box(680, cy-18, 200, 36, a, fill=(230, 255, 230), outline=GREEN)
+
+    # Done box
+    draw_box(375, 490, 150, 32, "allShoot = false", fill=(255, 240, 230), outline=RED)
+
+    # Loop arrows
+    for cy, _, _ in decisions:
+        arr(880, cy, 880, 100, color=(200, 200, 200))
+    arr(880, 100, 530, 87, color=(200, 200, 200))
+
+    # Info boxes
+    draw_box(15, 540, 270, 95, "", fill=(245, 245, 255))
+    draw.text((25, 545), "Sensors Used:", fill=BLUE, font=font_heading)
+    for i, t in enumerate(["Rev Color Sensor V3 (\u00d74)",
+                           "Distance threshold for ball detection",
+                           "Diverter position (servo state)",
+                           "Robot pose for flywheel speed"]):
+        draw.text((25, 563 + i*16), "\u2022 " + t, fill=DARK, font=font_sm)
+
+    draw_box(320, 540, 270, 95, "", fill=(245, 255, 245), outline=GREEN)
+    draw.text((330, 545), "Concurrent Actions:", fill=GREEN, font=font_heading)
+    for i, t in enumerate(["Intake runs while launching",
+                           "Intake stops if 3 balls held",
+                           "Flywheel speed auto-adjusts",
+                           "  by distance to goal"]):
+        draw.text((330, 563 + i*16), "\u2022 " + t if not t.startswith(" ") else t,
+                  fill=DARK, font=font_sm)
+
+    # Color sensor legend
+    draw_box(620, 540, 265, 95, "", fill=(255, 250, 240), outline=ORANGE)
+    draw.text((630, 545), "Color Sensors detect:", fill=ORANGE, font=font_heading)
+    for i, t in enumerate(["Ball presence (distance < threshold)",
+                           "Ball color (for indicator lights)",
+                           "Front: which side diverter faces",
+                           "Sides: left/right launcher loaded"]):
+        draw.text((630, 563 + i*16), "\u2022 " + t, fill=DARK, font=font_sm)
+
+    out = os.path.join(OUTPUT_DIR, "shootall-diagram.jpg")
+    img.save(out, "JPEG", quality=95)
+    print(f"  shootall-diagram.jpg ({W}x{H})")
+
+
 if __name__ == "__main__":
     print("Annotating robot mechanism photos...")
     for img_def in ALL_IMAGES:
         annotate(img_def["source"], img_def["output"], img_def["crop"],
                  img_def["annotations"])
     print(f"Done! Created {len(ALL_IMAGES)} annotated images in {OUTPUT_DIR}/")
+
+    print("Generating diagrams...")
+    generate_shootall_diagram()
+    print("Done!")

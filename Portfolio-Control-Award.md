@@ -79,4 +79,7 @@ We automated many driver tasks during teleop. Automating these task lets the dri
 - To conserve battery and save time we automatically spin up the flywheels when in the launch zones and turn it off when we leave.
 - We were having many fouls by intaking more artifacts than we should. We made it so that when we detected three artifacts the intake would automatically turn off. It then turns on when the robot can carry more artifacts.
 - Instead of having to pay attention to what launcher the driver shoots from we have a shoot all button that detects where the artifacts and diverter are and then shoots them and switches the diverter when needed.
- 
+
+![Ball positions in the robot](images/ball-positions.png)
+
+![ShootAll state machine flowchart](images/shootall-diagram.jpg)
