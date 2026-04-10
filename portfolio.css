@@ -78,7 +78,8 @@ img {
     object-fit: contain;
 }
 
-img[src*="shootall-diagram"] {
+img[src*="shootall-diagram"],
+img[src*="robot-front-annotated"] {
     max-height: none;
     width: 100%;
 }

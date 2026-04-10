@@ -338,6 +338,10 @@ _(After discussion about what to include)_
 
 > Added a CSS rule in `portfolio.css` targeting `img[src*="shootall-diagram"]` to remove the max-height cap and set full width. Regenerated the PDF.
 
+**"Let's make robot-front-annotated wide too"**
+
+> Added `robot-front-annotated` to the full-width CSS rule alongside `shootall-diagram` in `portfolio.css`. Regenerated the PDF.
+
 ---
 
 ## AI Tools & Credits

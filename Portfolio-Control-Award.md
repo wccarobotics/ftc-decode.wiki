@@ -109,3 +109,17 @@ We automated many driver tasks during teleop. Automating these task lets the dri
 <!-- portfolio-end -->
 
 # Feedback
+
+- Pedro Pathing / odometry
+  - Pedro pathing is a pathing library that lets you tell the robot where you want it to go and it will drive there quickly and accurately
+  - How it works should cover:
+    - Odometry - Uses data from two perpendicular odometry wheels as well as an IMU to accurately track robot position changes
+    - Field relative drive - How does that work?
+- Shooter
+  - Give short description of the state machine - waits for flywheel to spin up, then feeds the ball into the flywheel.  Waits in that state until what? (Timer or ball not seen?)
+- Limelight - Rename this to Limelight Camera
+  - We're not using the position the camera gives us as we couldn't make it work.  What we do use is the position it detects an april tag at, so we can know how far left or right we need to turn to aim at the goal.
+- Auto command system: I would add a description of what our auto routines do, and also the sample code for one of them to demonstrate that it's pretty simple to write them.  This can be in new paragraphs after the "How it works" section.
+- I2C read rotation - Tell about the impact of the slow loop times - Pedro pathing wasn't working well because it would way overshoot the target
+  - We don't queue a read for a sensor when we ask for a value, we just have a list of all the sensors and read one value per loop.
+- Driver assistance - put a short name **in bold** in front of the description for each driver assistance function.  IE Auto Aim, Auto Intake, Auto diverter, Shoot All Button.  That way they can see at a glance what it is instead of having to read everything.
