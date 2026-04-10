@@ -24,7 +24,7 @@ We are a first-year team and as such we didn't know what we were doing. Some of 
 We built the starter bot and began making improvements. One of the first things we noticed is that we could only shoot from right next to the goal which is not good. If you can only shoot from one spot you are very vulnerable to defense. To be able to shoot from further away we added a "flap" to the robot's shooter. The flap was a piece of flat plastic connected to a servo and increased the range in which we could shoot from by adjusting the angle of the shot. 
 
 We wanted our robot to be easier to drive and score with accurately. Also, from where the drivers stand it's difficult to judge the angle to the goal. 
-One of the best ways to do this is to aim automatically. When the robot aims itself, we help remove driver error from the equation. To do this we added the Pinpoint Odometry sensor. We also started on having the robot automatically angle the flap and flywheel speed, but we stopped when we began building a new robot.
+One of the best ways to do this is to aim automatically. When the robot aims itself, we help remove driver error from the equation. To do this we added the Gobilda Pinpoint Odometry computer which tracks the robot's position using the data from two unpowered Gobilda 4 bar odometry pods. We also started on having the robot automatically angle the flap and flywheel speed, but we stopped when we began building a new robot.
 
 Another problem was that no matter where we put our power switch, we had artifacts could hit the power switch and turn the robot off. To solve this, we covered our power switch with a short U channel.
 
@@ -102,6 +102,10 @@ We learned some things from the scrimmage
 - The diverter is not the greatest as it increases our cycle times because we have to wait for it to flip when intaking and shooting.
 - If we had a whole season to redo, we would likely choose a different robot design the RI3D was great for our first year but has some limitations like the diverter.
 
+# Goal Tracking:
+To track goals, we had checkboxes on our engineering log.
+We also used GitHub issues a little.
+
 # See Also
 - For information on how we develop skills see the Connect Award
 - For more detail on robot systems see the Control Award
@@ -109,10 +113,7 @@ We learned some things from the scrimmage
 
 <!-- portfolio-end -->
 
-Feedback:
-
-- Odometry is two GoBilda Odometry Pods and the PinPoint computer (look up exact names).  Also explain what it does (keeps track of robot movement so you can always know where it is on the field).
-- Goal tracking: Lists with checkboxes in engineering log (which is a wiki page on GitHub).  Also we used GitHub issues a bit.
+# Feedback:
 
 Would be good to add mathematical analysis:
 - Shot accuracy (Standard Deviation)
