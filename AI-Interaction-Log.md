@@ -322,6 +322,22 @@ _(After discussion about what to include)_
 
 > Ran `generate_portfolio.py` to regenerate `ftc-decode-portfolio-32314.pdf` with the latest wiki content.
 
+**"generate the PDF"**
+
+> Ran `generate_portfolio.py` to regenerate `ftc-decode-portfolio-32314.pdf`.
+
+**"Can you make the pictures a bit smaller so that two of them can fit on page 6?"**
+
+> Reduced image `max-height` from 4in to 3in in `portfolio.css` and regenerated the PDF so two images can fit on a single page.
+
+**"Regenerate PDF"**
+
+> Ran `generate_portfolio.py` to regenerate `ftc-decode-portfolio-32314.pdf`.
+
+**"The shootAll diagram seems small. Can you make it so that it spans the full page width?"**
+
+> Added a CSS rule in `portfolio.css` targeting `img[src*="shootall-diagram"]` to remove the max-height cap and set full width. Regenerated the PDF.
+
 ---
 
 ## AI Tools & Credits
