@@ -108,7 +108,7 @@ def build_html(pages: list[tuple[str, bool]]) -> str:
     # AI usage endnote (FTC rule A201)
     body += """
 <div class="ai-endnote">
-Portfolio created by Team 32314 with assistance from GitHub Copilot (Claude).
+Portfolio created by Team 32314 with assistance from GitHub Copilot (Claude) and Google Gemini.
 AI was used for portfolio layout, photo annotation, diagram generation, and writing assistance.
 </div>
 """

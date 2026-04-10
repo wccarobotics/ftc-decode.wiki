@@ -342,10 +342,14 @@ _(After discussion about what to include)_
 
 > Added `robot-front-annotated` to the full-width CSS rule alongside `shootall-diagram` in `portfolio.css`. Regenerated the PDF.
 
+**"Update AI note to also include Google Gemini as an AI that was used."**
+
+> Added Google Gemini to the AI Tools & Credits section in `AI-Interaction-Log.md` and updated the portfolio endnote in `generate_portfolio.py` to credit both GitHub Copilot (Claude) and Google Gemini.
+
 ---
 
 ## AI Tools & Credits
 
-- **Tool**: GitHub Copilot CLI (powered by Claude Opus 4.6)
+- **Tools**: GitHub Copilot CLI (powered by Claude Opus 4.6), Google Gemini
 - **Usage**: Website development, video editing automation (FFmpeg scripting), image generation & annotation (Pillow, Playwright), portfolio PDF generation, research, documentation
-- **Credit line for portfolio**: "Team wiki pages and website content created with assistance from GitHub Copilot (Claude). Portfolio PDF generated with a Copilot-written Python script using Playwright. Robot mechanism photos annotated with Pillow scripts. Video scorecards generated using Playwright browser screenshots. Video assembly automated with FFmpeg scripts written by Copilot."
+- **Credit line for portfolio**: "Team wiki pages and website content created with assistance from GitHub Copilot (Claude) and Google Gemini. Portfolio PDF generated with a Copilot-written Python script using Playwright. Robot mechanism photos annotated with Pillow scripts. Video scorecards generated using Playwright browser screenshots. Video assembly automated with FFmpeg scripts written by Copilot."
