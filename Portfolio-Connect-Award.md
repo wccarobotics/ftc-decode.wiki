@@ -40,7 +40,7 @@ Skills focused on:
 
   He is improving through practice and feedback
 
-##Josephine:
+## Josephine:
 
 Skills focused on:
 
@@ -51,7 +51,7 @@ Skills focused on:
 
 My goal is to improve these skills. I come to meetings regularly and work closely with my coach and my teammates.
 
-##Caleb:
+## Caleb:
 
 Skills focused on:
 
