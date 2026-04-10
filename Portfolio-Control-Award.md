@@ -72,13 +72,13 @@ We have many control systems on our robot with many of them are interlinked and 
 
 **How it Works:** The lights work like this: When there is no artifact it will display the alliance color. When the color sensors detect an artifact then it will show the color of the artifact.
 
-## Limelight
+## Limelight Camera
 
 **Challenge:** Having odometry on the robot is great but it drifts and is susceptible to small changes in the starting angle. 
 
 **Solution:** Using a camera to track April Tags is more accurate as the April Tags don't move
 
-**How it Works:** The limelight processes its video feed and outputs data about the robot's position in the code.
+**How it Works:** The limelight processes its video feed and outputs data about the April Tag's relative angle in the code.
 
 ## Auto Command System
 
@@ -90,19 +90,19 @@ We have many control systems on our robot with many of them are interlinked and 
 
 ## I2C Read Rotation
 
-**Challenge:** Our robot had really slow loop times. We used bulk Reads to help but they don't read I2C for some reason
+**Challenge:** Our robot had really slow loop times which negatively affected PedroPathing by making it overshoot and they made our robot not drive so well. We used bulk Reads to help but they don't read I2C for some reason.
 
 **Solution:** We have a queue for I2C reads so we only do one per loop.
 
-**How it Works:** Every time a read is requested it returns the last know value and adds another read of that sensor to the queue. On the first time a value is requested it won't be put on the queue and will be read immediately so we don't return null values. 
+**How it Works:** Every time a read is requested it returns the last know value. It cycles through the list of sensors it has for reading a value. On the first time a value is requested it won't be put on the queue and will be read immediately so we don't return null values. 
 
 ## Driver assistance
 We automated many driver tasks during teleop. Automating these task lets the driver focus on shooting and driving instead of minor tasks and reduces cycle time. It also reduces stress on the driver and reduces human error and fouls. The computer is also faster and quicker
-- Auto Aim is essential as it's hard to align the robot manually to the goal. Using the data from the odometry we can use the atan2 function to find which direction to point the robot in the right direction. We tested out many small changes to where it aims during the season.
-- We automatically switch the diverter using the distance sensors because when intaking balls you need to intake one and the switch the diverter if you want to carry three balls.
-- To conserve battery and save time we automatically spin up the flywheels when in the launch zones and turn it off when we leave using data from odometry.
-- We were having many fouls by intaking more artifacts than we should as the rules state you can only carry three artifacts but sometimes our robot took in four. Intaking extra artifacts also could lead to artifacts launching outside the launch zone resulting in more fouls. We made it so that when we detected three artifacts the intake would automatically turn off. It then turns on when the robot can carry more artifacts.
-- To shoot reliably our robot needs an artifact behind the artifact being shot or the diverter behind the artifact. Instead of having to pay attention where the balls and diverter are we have a shoot all button that detects where the artifacts and diverter are and then shoots them and switches the diverter when needed using the data from the color/distance sensors which saves a lot of thinking and button presses.
+- **Auto Aim** Auto Aim is essential as it's hard to align the robot manually to the goal. Using the data from the odometry we can use the atan2 function to find which direction to point the robot in the right direction. We tested out many small changes to where it aims during the season.
+- **Auto Diverter** We automatically switch the diverter using the distance sensors because when intaking balls you need to intake one and the switch the diverter if you want to carry three balls.
+- **Location Based Flywheels**T o conserve battery and save time we automatically spin up the flywheels when in the launch zones and turn it off when we leave using data from odometry.
+- **Automated Intake** We were having many fouls by intaking more artifacts than we should as the rules state you can only carry three artifacts but sometimes our robot took in four. Intaking extra artifacts also could lead to artifacts launching outside the launch zone resulting in more fouls. We made it so that when we detected three artifacts the intake would automatically turn off. It then turns on when the robot can carry more artifacts.
+- **Shoot All** To shoot reliably our robot needs an artifact behind the artifact being shot or the diverter behind the artifact. Instead of having to pay attention where the balls and diverter are we have a shoot all button that detects where the artifacts and diverter are and then shoots them and switches the diverter when needed using the data from the color/distance sensors which saves a lot of thinking and button presses.
 
 ![ShootAll state machine flowchart](images/shootall-diagram.jpg)
 
@@ -117,9 +117,4 @@ We automated many driver tasks during teleop. Automating these task lets the dri
     - Field relative drive - How does that work?
 - Shooter
   - Give short description of the state machine - waits for flywheel to spin up, then feeds the ball into the flywheel.  Waits in that state until what? (Timer or ball not seen?)
-- Limelight - Rename this to Limelight Camera
-  - We're not using the position the camera gives us as we couldn't make it work.  What we do use is the position it detects an april tag at, so we can know how far left or right we need to turn to aim at the goal.
 - Auto command system: I would add a description of what our auto routines do, and also the sample code for one of them to demonstrate that it's pretty simple to write them.  This can be in new paragraphs after the "How it works" section.
-- I2C read rotation - Tell about the impact of the slow loop times - Pedro pathing wasn't working well because it would way overshoot the target
-  - We don't queue a read for a sensor when we ask for a value, we just have a list of all the sensors and read one value per loop.
-- Driver assistance - put a short name **in bold** in front of the description for each driver assistance function.  IE Auto Aim, Auto Intake, Auto diverter, Shoot All Button.  That way they can see at a glance what it is instead of having to read everything.
