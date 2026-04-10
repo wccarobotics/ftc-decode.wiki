@@ -82,6 +82,15 @@ img {
     page-break-before: always;
 }
 
+.ai-endnote {
+    margin-top: 0.3in;
+    padding-top: 0.1in;
+    border-top: 1px solid #ccc;
+    font-size: 9pt;
+    color: #666;
+    font-style: italic;
+}
+
 /* Cover page */
 .cover-page {
     display: flex;

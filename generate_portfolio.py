@@ -103,6 +103,14 @@ def build_html(pages: list[tuple[str, bool]]) -> str:
 
     body = "\n".join(sections)
 
+    # AI usage endnote (FTC rule A201)
+    body += """
+<div class="ai-endnote">
+Portfolio created by Team 32314 with assistance from GitHub Copilot (Claude).
+AI was used for portfolio layout, photo annotation, diagram generation, and writing assistance.
+</div>
+"""
+
     css = CSS_FILE.read_text(encoding="utf-8")
 
     return f"""<!DOCTYPE html>
