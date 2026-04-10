@@ -24,7 +24,7 @@ We have many control systems on our robot with many of them are interlinked and 
 
 ![Underside view showing drivetrain motors, odometry pods, and diverter](images/underside-annotated.jpg)
 
-**Challenge:** A tank drive is not as maneuverable as a mechanum drive. In a tank drive it's a lot harder to correct small errors and you are more susceptible to defense.
+**Challenge:** A tank drive is not as maneuverable as a mechanum drive. In a tank drive it's a lot harder to correct small errors and you are more susceptible to defense. A tank drive also is harder to position for parking or hitting the gate. Additionally knowing where your robot is is helpful for many system. Additionally mechanum drive allows us to use field relative control for driving which is easier on the driver
 
 **Solution:** We used a mechanum drive with PedroPathing. Pedropathing is a library that lets you drive your robot better using PID controllers
 
@@ -85,11 +85,6 @@ We automated many driver tasks during teleop. Automating these task lets the dri
 <!-- portfolio-end -->
 
 # Feedback
-
-- Mechanum drive / PedroPathing / Odometry: I'd probably list several challenges:
-  - We want a maneuverable robot.  Being able to strafe helps avoid defense, play defense, and makes it much easier to get into a given position (for example to park or to open the gate).
-  - We want to always know where the robot is on the field (and where it's pointing).  This helps with many different systems
-  - We want to make it easy to drive the robot.  Mechanum drive allows us to have field-relative robot control which is a lot easier for drivers (as they can tell the robot to go in a given direction without having to take into account which way the robot is facing).
 - Shooter: How it works: Add info about state machine.
 - Color sensors: I'd say the challenge is that we want to know where artifacts are in the robot.  This helps solve lots of other challenges, for example it can help make the launcher more reliable by detecting when an artifact has been fed into the launcher.
 - Auto aim - points the robot at the goal.  Explain why it's essential (I think you may have this in the think award but it's OK to repeat here)
