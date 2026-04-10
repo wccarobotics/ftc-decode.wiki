@@ -28,7 +28,7 @@ We have many control systems on our robot with many of them are interlinked and 
 
 **Solution:** We used a mechanum drive with PedroPathing. Pedropathing is a library that lets you drive your robot better using PID controllers
 
-**How it Works:** PedroPathing takes the output from the Odometry sensor on the robot and uses fancy algorithms to figure out how to drive somewhere specific on the field which is extremely helpful in Auto.
+**How it Works:** Pedro pathing is a pathing library that lets you tell the robot where you want it to go and it will drive there quickly and accurately. The odometry uses data from an IMU and two unpowered wheels to figure out where the robot is. Field relative drive uses polar coordinates and the IMU to transform the control inputs to the right direction.
 
 ## Intake
 
@@ -48,7 +48,7 @@ We have many control systems on our robot with many of them are interlinked and 
 
 **Solution:** The RI3D solves this by having two flywheels to be able to sort the artifacts.
 
-**How it Works:** The previously mentioned diverter can choose which shooter the artifact goes in. Then when we want to shoot the feeder servos for each side power some boot wheels to feed the artifact into the flywheel. There is a state machine that keeps track of what state of shooting we're in.
+**How it Works:** The previously mentioned diverter can choose which shooter the artifact goes in. Then when we want to shoot the feeder servos for each side power some boot wheels to feed the artifact into the flywheel. There is a state machine that keeps track of what state of shooting we're in. First it spins up the flywheel. Then it starts the feeders once the flywheel is up to speed. Once the color sensors detect the bal has been gone or the 3 second timer runs out it stops the feeders
 
 ![Launcher state machine diagram](images/launcher-diagram.jpg)
 
@@ -110,11 +110,4 @@ We automated many driver tasks during teleop. Automating these task lets the dri
 
 # Feedback
 
-- Pedro Pathing / odometry
-  - Pedro pathing is a pathing library that lets you tell the robot where you want it to go and it will drive there quickly and accurately
-  - How it works should cover:
-    - Odometry - Uses data from two perpendicular odometry wheels as well as an IMU to accurately track robot position changes
-    - Field relative drive - How does that work?
-- Shooter
-  - Give short description of the state machine - waits for flywheel to spin up, then feeds the ball into the flywheel.  Waits in that state until what? (Timer or ball not seen?)
 - Auto command system: I would add a description of what our auto routines do, and also the sample code for one of them to demonstrate that it's pretty simple to write them.  This can be in new paragraphs after the "How it works" section.
