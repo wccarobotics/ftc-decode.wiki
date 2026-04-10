@@ -22,14 +22,13 @@ We have many control systems on our robot with many of them are interlinked and 
 
 ## Mechanum drive / PedroPathing / Odometry
 
+![Underside view showing drivetrain motors, odometry pods, and diverter](images/underside-annotated.jpg)
+
 **Challenge:** A tank drive is not as maneuverable as a mechanum drive. In a tank drive it's a lot harder to correct small errors and you are more susceptible to defense.
 
 **Solution:** We used a mechanum drive with PedroPathing. Pedropathing is a library that lets you drive your robot better using PID controllers
 
 **How it Works:** PedroPathing takes the output from the Odometry sensor on the robot and uses fancy algorithms to figure out how to drive somewhere specific on the field which is extremely helpful in Auto.
-
-
-![Underside view showing drivetrain motors, odometry pods, and diverter](images/underside-annotated.jpg)
 
 ## Intake
 

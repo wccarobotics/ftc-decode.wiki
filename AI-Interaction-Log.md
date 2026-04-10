@@ -314,6 +314,14 @@ _(After discussion about what to include)_
 
 > Ran `generate_portfolio.py` to regenerate `ftc-decode-portfolio-32314.pdf` with the latest wiki content.
 
+**"Regenerate the PDF"**
+
+> Installed `linkify-it-py` (required after the switch to `markdown-it-py`) and regenerated `ftc-decode-portfolio-32314.pdf` with updated content including the new Connect award page.
+
+**"Regenerate portfolio"**
+
+> Ran `generate_portfolio.py` to regenerate `ftc-decode-portfolio-32314.pdf` with the latest wiki content.
+
 ---
 
 ## AI Tools & Credits

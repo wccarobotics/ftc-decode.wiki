@@ -34,6 +34,9 @@ The starter bot was a great help in getting us experience with building a robot 
 
 Because of this we decided to build the Gobilda Robot in 3 Days, or RI3D.
 ## Robot in ~~3 Days~~ 6 Weeks
+
+![Our RI3D-based robot with key components labeled](images/robot-front-annotated.jpg)
+
 The Robot in 3 Days is what our current robot is based on. We wanted a few things from our next robot
 - Intake
 - Mechanum Drive
@@ -95,8 +98,6 @@ We learned some things from the scrimmage
 - We learned that critical screws should be locktited.
 - Odometry is great, but it is susceptible to small changes in starting position.
 - If we had a whole season to redo, we would likely choose a different robot design the RI3D was great for our first year but has some limitations like the diverter.
-
-![Our RI3D-based robot with key components labeled](images/robot-front-annotated.jpg)
 
 
 <!-- portfolio-end -->
