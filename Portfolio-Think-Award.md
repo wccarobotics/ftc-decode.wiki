@@ -100,6 +100,10 @@ We learned some things from the scrimmage
 - The diverter is not the greatest as it increases our cycle times because we have to wait for it to flip when intaking and shooting.
 - If we had a whole season to redo, we would likely choose a different robot design the RI3D was great for our first year but has some limitations like the diverter.
 
+# See Also
+- For information on how we develop skills see the Connect Award
+- For more detail on robot systems see the Control Award
+- For how we recruit people into FIRST look at look at Reach Award
 
 <!-- portfolio-end -->
 
@@ -112,7 +116,6 @@ Feedback:
 - What's the bumper so that the feeder can reach the balls?  I don't remember this.
 - Why did you want lights on the back of the robot?
 - Explain what Pedro Pathing is and the benefits
-- For the command system, we should go into more detail, but that is for the control award (and maybe it's already there)
 - There may be more you want to add about what we learned from the scrimmage based on the notes in the engineering log.  Also give more details:
   - Why does the intake need to be sturdy? (Because it got bent and the gears driving it disconnected)
   - Why was our intake on to much? (We would intake when we were already full, getting fouls either for having too many artifacts or for launching an artifact when we weren't in a launch zone)
@@ -123,8 +126,6 @@ Feedback:
   - Diverter getting stuck → plates added
   - Launcher not reliable: zip ties for ramp and guides for artifacts
 - Goal tracking: Lists with checkboxes in engineering log (which is a wiki page on GitHub).  Also we used GitHub issues a bit.
-
-For the Encouraged item, it would be good to add a note that says something like: For information on how we develop skills, see the Connect award section.  For how we recruit new people into FIRST, see the Reach award section.
 
 Would be good to add mathematical analysis:
 - Shot accuracy (Standard Deviation)
