@@ -36,7 +36,7 @@ PORTFOLIO_PAGES = [
     ("Portfolio-Control-Award.md", False),
     ("Portfolio-Connect-Award.md", False),
     ("Portfolio-Reach-Award.md", False),
-    # ("Portfolio-Sustain-Award.md", False),  # uncomment when content is ready
+    ("Portfolio-Sustain-Award.md", False),
 ]
 
 OUTPUT_FILE = "ftc-decode-portfolio-32314.pdf"

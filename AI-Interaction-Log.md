@@ -350,6 +350,10 @@ _(After discussion about what to include)_
 
 > Removed forced page breaks between Control, Connect, and Reach award sections in `generate_portfolio.py` so content flows continuously. Only the cover page and Think Award retain page breaks.
 
+**"Add the Sustain award content to the portfolio"**
+
+> Uncommented `Portfolio-Sustain-Award.md` in `PORTFOLIO_PAGES` in `generate_portfolio.py` and regenerated the PDF. Portfolio now includes all 6 sections.
+
 ---
 
 ## AI Tools & Credits
