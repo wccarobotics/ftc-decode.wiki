@@ -18,7 +18,7 @@ Skills focused on:
 - Programming
 - Building
 
-My goal is to improve these skills.  I practice regularly, work with my coach, and follow instructions. I am steadily improving and becoming a better team member.
+Her goal is to improve these skills. She practices regularly, works with our coach, and follows instructions. She am steadily improving and becoming a better team member.
 
 ## Lucas
 
@@ -29,7 +29,7 @@ Skills focused on:
 - Driving 
 - Design 3D
 
- He practices regularly and contributes to improving the robot’s performance.
+ He practices regularly and contributes to improving the robot’s performance. He's also our main programmer and takes 3D design elective in school.
 
 ## Matthew
 
@@ -49,7 +49,7 @@ Skills focused on:
 - Programming
 - Outreach
 
-My goal is to improve these skills. I come to meetings regularly and work closely with my coach and my teammates.
+Her goal is to improve these skills. She comes to meetings regularly and works closely with our coach and my teammates.
 
 ## Caleb:
 
@@ -59,7 +59,7 @@ Skills focused on:
 - Driving
 - Being the human player in the robot game
 
-I regularly attend meeting and practice with my team.
+He regularly attends meeting and practices with our team.
 
 <!-- portfolio-end -->
 
