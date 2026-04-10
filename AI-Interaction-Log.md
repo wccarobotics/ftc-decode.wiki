@@ -306,6 +306,14 @@ _(After discussion about what to include)_
 
 > Switched from Python `markdown` library to `markdown-it-py` with `"gfm-like"` preset. Lists without blank lines, strikethrough, and tables all work natively now without needing `pymdown-extensions` or extra blank lines.
 
+**"Generate the portfolio"**
+
+> Installed missing Python dependencies (`markdown`, `playwright`, `pymdown-extensions`) and Playwright Chromium browser. Ran `generate_portfolio.py` successfully, producing `ftc-decode-portfolio-32314.pdf` with Cover, Think, Control, and Reach award pages.
+
+**"Generate portfolio"**
+
+> Ran `generate_portfolio.py` to regenerate `ftc-decode-portfolio-32314.pdf` with the latest wiki content.
+
 ---
 
 ## AI Tools & Credits
