@@ -29,7 +29,7 @@ Skills focused on:
 - Driving 
 - Design 3D
 
- He practices regularly and contributes to improving the robot’s performance. He's also our main programmer and takes 3D design elective in school.
+ He practices regularly and contributes to improving the robot’s performance. He's also our main programmer and takes 3D design elective in school. He designed the sign mounts and also 3D printed and launched model rockets for fun
 
 ## Matthew
 
