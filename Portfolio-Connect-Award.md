@@ -42,3 +42,7 @@ Skills focused on:
 **Josephine:**
 
 **Caleb:**
+
+# Feedback:
+
+For Lucas 3D design, he is taking a 3D Modeling and Printing elective this semester.  He's built and launched several 3D printed model rockets, as well as other projects for his class.  He also designed a color sensor holder for the robot to adjust the position of the color sensors so that they wouldn't be so close to the artifacts in order to better detect the colors.
