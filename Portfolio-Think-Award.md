@@ -52,7 +52,7 @@ When we finished, we noticed a few issues with the design.
 - Sometimes artifacts ended up in a position where the feeders couldn't get them
 - Sometimes the diverter got stuck
 
-To fix both the wobbly intake and Diverter getting stuck we added supports to the intake structure
+To fix both the wobbly intake and Diverter getting stuck we added supports to the intake structure and plates to stop the diverter.
 
 Another improvement was that we added a few guides so that the feeder could always reach the balls.
 
@@ -69,7 +69,7 @@ We wanted a few things
 - Generally improve accuracy
 - Lights on the back of the Robot so the driver could know where the artifacts are and how many we have
 
-We also wanted PedroPathing to make our auto programming easier. We installed PedroPathing and began tuning the robot, we had a few issues understanding how tuning worked but we researched it and figured it out.
+We also wanted PedroPathing to make our auto programming easier. PedroPathing is a robot control library that uses PID controllers to drive the robot better and allow you to drive to a specific point on the mat which makes autos a lot easier. We installed PedroPathing and began tuning the robot, we had a few issues understanding how tuning worked but we researched it and figured it out.
 
 We planned on going to a scrimmage on March 1st so we had a deadline to get as many improvements done as possible.
 
@@ -85,7 +85,9 @@ We learned some things from the scrimmage
 - our intake needed to be sturdier, during the scrimmage the gears powering the intake disconnected multiple times.
 - our intake was on too much. We took in to many artifacts and we got fouls for carrying more than three artifacts and sometimes shooting outside the launch zone.
 - we should know when to stop feeders based on distance sensors
-- we should have a single button to shoot all.
+- we should have a single button to shoot all as we had to press a bunch of buttons to shoot three balls
+- we should have a button to auto park the robot as parking is hard
+- we should add a far auto because many times our alliance partners couldn't do their auto because of ours.
 
 # After Scrimmage
 - We rebuilt the intake frame to have it be sturdier by making the frame taller and adding a cross beam and we added Loctite to the gear screws. This helped the intake be more stable and not fall apart.
@@ -110,13 +112,6 @@ We learned some things from the scrimmage
 Feedback:
 
 - Odometry is two GoBilda Odometry Pods and the PinPoint computer (look up exact names).  Also explain what it does (keeps track of robot movement so you can always know where it is on the field).
-- Power switch cover: Show picture (possibly on Jeff/RI3D if we don't have a picture for the starter bot)
-- Explain what Pedro Pathing is and the benefits
-- There may be more you want to add about what we learned from the scrimmage based on the notes in the engineering log
-  - Why is a single button for shooting all good?
-- Lessons learned or examples of engineering process (AI suggestions based on engineering log):
-  - Diverter getting stuck → plates added
-  - Launcher not reliable: zip ties for ramp and guides for artifacts
 - Goal tracking: Lists with checkboxes in engineering log (which is a wiki page on GitHub).  Also we used GitHub issues a bit.
 
 Would be good to add mathematical analysis:
