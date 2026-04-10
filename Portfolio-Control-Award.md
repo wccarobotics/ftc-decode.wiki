@@ -16,6 +16,8 @@ Encouraged:
 <!-- portfolio-start -->
 # Control Award
 
+We have many control systems on our robot with many of them are interlinked and can be split in many different ways.
+
 ![Top-down view showing launcher and Limelight 3A camera](images/launcher-topdown-annotated.jpg)
 
 ## Mechanum drive / PedroPathing / Odometry
@@ -40,7 +42,11 @@ We had a problem with sometimes the feeders wouldn't get a ball shot or would sh
 
 ![Back of robot showing indicator lights, Pinpoint odometry, and mecanum wheels](images/lights-odometry-annotated.jpg)
 
-The robot is not transparent. It is helpful for the driver to know where and how many balls there are on the robot. We have three lights on the back of the robot that show what balls are where increasing the driver's situational awareness using the outputs from the color sensors.
+**Challenge:** The robot is not transparent. It is helpful for the driver to know where and how many balls there are on the robot. 
+
+**Solution:** We have three lights on the back of the robot that show what balls are where increasing the driver's situational awareness using the outputs from the color sensors.
+
+**How it Works:** The lights work like this: When there is no ball it will display the alliance color. When the color sensors detect a ball then it will show the color of the ball.
 
 ## Driver assistance
 We automated many driver tasks during teleop. Automating these task lets the driver focus on shooting and driving instead of minor tasks and reduces cycle time. It also reduces stress on the driver and reduces human error and fouls. The computer is also faster and quicker
