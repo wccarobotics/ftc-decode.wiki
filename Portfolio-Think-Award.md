@@ -15,7 +15,7 @@ Encouraged:
 - [ ] Portfolio organized clearly and intuitively
 
 <!-- portfolio-start -->
-# Think Award
+# Think Award/Story of Our Team and Season
 
 ## Intro
 We are a first-year team and as such we didn't know what we were doing Some of our team members were on the FLL team Marcus Bartholomew the Third Junior, so we named our team Marcus Bartholomew the Third Senior. Because we are a first-year team our first robot was a GoBilda starter bot.
@@ -38,10 +38,10 @@ Because of this we decided to build the Gobilda Robot in 3 Days, or RI3D.
 ![Our RI3D-based robot with key components labeled](images/robot-front-annotated.jpg)
 
 The Robot in 3 Days is what our current robot is based on. We wanted a few things from our next robot
-- Intake
-- Mechanum Drive
-- Far and Near Shooting
-- Be an existing design
+- Intake so that we could have faster cycle times
+- Mechanum Drive for maneuverability 
+- Far and Near Shooting so it's hard to play defense on us
+- Be an existing design because we're a new team and don't have experience to do our own thing.
 
 We decided that the RI3D met these conditions well and would be good for us. Based on the CAD model we built the RI3D. It was NOT build in three days for us.
 
@@ -54,7 +54,7 @@ When we finished, we noticed a few issues with the design.
 
 To fix both the wobbly intake and Diverter getting stuck we added supports to the intake structure
 
-Another improvement was that we added a bumper so that the feeder could always reach the balls.
+Another improvement was that we added a few guides so that the feeder could always reach the balls.
 
 We then began thinking of other improvements we could make. One of the first things we did was taking the odometry from the starter bot and putting it in the RI3D and adding autoaim.
 
@@ -82,15 +82,15 @@ While we are based in Florida, we wanted to have practice in actual matches. Our
 
 We learned some things from the scrimmage
 - Our flywheels need to be off at the end of the match
-- our intake needed to be more sturdy
-- our intake was on to much
+- our intake needed to be sturdier, during the scrimmage the gears powering the intake disconnected multiple times.
+- our intake was on too much. We took in to many artifacts and we got fouls for carrying more than three artifacts and sometimes shooting outside the launch zone.
 - we should know when to stop feeders based on distance sensors
 - we should have a single button to shoot all.
 
 # After Scrimmage
-- We rebuilt the intake frame to have it be sturdier by making the frame taller and adding a cross beam and we added Loctite to the gear wheels. This helped the intake be more stable and not fall apart.
+- We rebuilt the intake frame to have it be sturdier by making the frame taller and adding a cross beam and we added Loctite to the gear screws. This helped the intake be more stable and not fall apart.
 - To solve the flywheels being on and the intake being on we added some logic to our code to turn them off when not needed.
-- We made it so that when the feeders detected that a ball left then they would stop. When we tell the robot to shoot it will shoot.
+- We made it so that when the color sensors detected that a ball left then the feeders would stop. When we tell the robot to shoot it will shoot.
 - We added some logic to the code so that when Y is pressed all balls are launched.
 
 # Lessons learned/ if we had more time
@@ -109,19 +109,11 @@ We learned some things from the scrimmage
 
 Feedback:
 
-- Suggested Title: Think Award, aka the Story of our Season
 - Odometry is two GoBilda Odometry Pods and the PinPoint computer (look up exact names).  Also explain what it does (keeps track of robot movement so you can always know where it is on the field).
 - Power switch cover: Show picture (possibly on Jeff/RI3D if we don't have a picture for the starter bot)
-- Why did you want an intake and tank drive?  And near/far shooting and being based on an existing design?
-- What's the bumper so that the feeder can reach the balls?  I don't remember this.
-- Why did you want lights on the back of the robot?
 - Explain what Pedro Pathing is and the benefits
-- There may be more you want to add about what we learned from the scrimmage based on the notes in the engineering log.  Also give more details:
-  - Why does the intake need to be sturdy? (Because it got bent and the gears driving it disconnected)
-  - Why was our intake on to much? (We would intake when we were already full, getting fouls either for having too many artifacts or for launching an artifact when we weren't in a launch zone)
+- There may be more you want to add about what we learned from the scrimmage based on the notes in the engineering log
   - Why is a single button for shooting all good?
-- Loctite doesn't go on the gear wheels, it goes on the screws that hold them in
-- Feeders don't detect that a ball left, the color sensors do the detection
 - Lessons learned or examples of engineering process (AI suggestions based on engineering log):
   - Diverter getting stuck → plates added
   - Launcher not reliable: zip ties for ramp and guides for artifacts
