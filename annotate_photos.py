@@ -186,10 +186,10 @@ ALL_IMAGES = [IMG1, IMG2, IMG3, IMG4, IMG5, IMG6, IMG7]
 # ── Diagrams ──────────────────────────────────────────────────────────────────
 
 def generate_shootall_diagram():
-    """Generate the ShootAll state machine flowchart."""
+    """Generate the ShootAll state machine flowchart with ball positions."""
     import math
 
-    W, H = 900, 750
+    W, H = 900, 650
     img = Image.new("RGB", (W, H), "white")
     draw = ImageDraw.Draw(img)
 
@@ -203,7 +203,6 @@ def generate_shootall_diagram():
     GRAY = (100, 100, 100)
     DARK = (40, 40, 40)
     ORANGE = (220, 140, 0)
-    PURPLE = (120, 60, 180)
 
     def draw_box(x, y, w, h, text, fill="white", outline=BLUE):
         draw.rounded_rectangle([x, y, x+w, y+h], radius=8, fill=fill, outline=outline, width=2)
@@ -238,67 +237,210 @@ def generate_shootall_diagram():
             bbox = draw.textbbox((0, 0), label, font=font_sm)
             draw.text((mx - (bbox[2]-bbox[0])//2, my-12), label, fill=color, font=font_sm)
 
+    # ── Ball position diagram (top-left) — paste from PowerPoint render ──
+    ball_img_path = os.path.join(OUTPUT_DIR, "ball-positions.png")
+    if os.path.exists(ball_img_path):
+        ball_img = Image.open(ball_img_path)
+        # Scale to fill the top-left area beside the flowchart
+        bh = 310
+        bw = int(ball_img.size[0] * bh / ball_img.size[1])
+        ball_img = ball_img.resize((bw, bh), Image.LANCZOS)
+        img.paste(ball_img, (10, 5))
+
     # ── Title ──
-    draw.text((W//2-140, 10), "ShootAll State Machine", fill=BLUE, font=font_title)
-    draw.text((W//2-120, 32), "(JeffScoring.updateAll)", fill=GRAY, font=font_sm)
+    draw.text((W//2-80, 10), "ShootAll State Machine", fill=BLUE, font=font_title)
+    draw.text((W//2-60, 32), "(JeffScoring.updateAll)", fill=GRAY, font=font_sm)
 
     # Start
-    draw_box(370, 55, 160, 32, "shootAll() called", fill=(230, 245, 255))
-    arr(450, 87, 450, 115)
+    draw_box(420, 55, 160, 32, "shootAll() called", fill=(230, 245, 255))
+    arr(500, 87, 500, 112)
 
     # Decision nodes and action boxes
     decisions = [
-        (150, "Front ball\ndetected?", "Shoot opposite side\nfrom diverter"),
-        (240, "Both sides\nhave balls?", "Shoot based on\ndiverter position"),
-        (330, "Right ball\ndetected?", "diverterRight()\nshootRight()"),
-        (420, "Left ball\ndetected?", "diverterLeft()\nshootLeft()"),
+        (145, "Front ball\ndetected?", "Shoot opposite side\nfrom diverter"),
+        (230, "Both sides\nhave balls?", "Shoot based on\ndiverter position"),
+        (315, "Right ball\ndetected?", "diverterRight()\nshootRight()"),
+        (400, "Left ball\ndetected?", "diverterLeft()\nshootLeft()"),
     ]
     for cy, q, a in decisions:
-        draw_diamond(450, cy, 220, 55, q)
-        arr(450, cy+28, 450, cy+50)
-        draw.text((455, cy+30), "No", fill=GRAY, font=font_sm)
-        arr(560, cy, 680, cy, color=GREEN)
-        draw.text((600, cy-16), "Yes", fill=GREEN, font=font_sm)
-        draw_box(680, cy-18, 200, 36, a, fill=(230, 255, 230), outline=GREEN)
+        draw_diamond(500, cy, 220, 52, q)
+        arr(500, cy+26, 500, cy+45)
+        draw.text((505, cy+28), "No", fill=GRAY, font=font_sm)
+        arr(610, cy, 700, cy, color=GREEN)
+        draw.text((640, cy-16), "Yes", fill=GREEN, font=font_sm)
+        draw_box(700, cy-18, 185, 36, a, fill=(230, 255, 230), outline=GREEN)
 
     # Done box
-    draw_box(375, 490, 150, 32, "allShoot = false", fill=(255, 240, 230), outline=RED)
+    draw_box(425, 465, 150, 32, "allShoot = false", fill=(255, 240, 230), outline=RED)
 
     # Loop arrows
     for cy, _, _ in decisions:
-        arr(880, cy, 880, 100, color=(200, 200, 200))
-    arr(880, 100, 530, 87, color=(200, 200, 200))
+        arr(885, cy, 885, 98, color=(200, 200, 200))
+    arr(885, 98, 580, 87, color=(200, 200, 200))
 
-    # Info boxes
-    draw_box(15, 540, 270, 95, "", fill=(245, 245, 255))
-    draw.text((25, 545), "Sensors Used:", fill=BLUE, font=font_heading)
+    # Info boxes at bottom
+    draw_box(15, 510, 280, 80, "", fill=(245, 245, 255))
+    draw.text((25, 514), "Sensors Used:", fill=BLUE, font=font_heading)
     for i, t in enumerate(["Rev Color Sensor V3 (\u00d74)",
                            "Distance threshold for ball detection",
                            "Diverter position (servo state)",
                            "Robot pose for flywheel speed"]):
-        draw.text((25, 563 + i*16), "\u2022 " + t, fill=DARK, font=font_sm)
+        draw.text((25, 530 + i*14), "\u2022 " + t, fill=DARK, font=font_sm)
 
-    draw_box(320, 540, 270, 95, "", fill=(245, 255, 245), outline=GREEN)
-    draw.text((330, 545), "Concurrent Actions:", fill=GREEN, font=font_heading)
+    draw_box(310, 510, 280, 80, "", fill=(245, 255, 245), outline=GREEN)
+    draw.text((320, 514), "Concurrent Actions:", fill=GREEN, font=font_heading)
     for i, t in enumerate(["Intake runs while launching",
                            "Intake stops if 3 balls held",
                            "Flywheel speed auto-adjusts",
                            "  by distance to goal"]):
-        draw.text((330, 563 + i*16), "\u2022 " + t if not t.startswith(" ") else t,
+        draw.text((320, 530 + i*14), "\u2022 " + t if not t.startswith(" ") else t,
                   fill=DARK, font=font_sm)
 
-    # Color sensor legend
-    draw_box(620, 540, 265, 95, "", fill=(255, 250, 240), outline=ORANGE)
-    draw.text((630, 545), "Color Sensors detect:", fill=ORANGE, font=font_heading)
+    draw_box(605, 510, 280, 80, "", fill=(255, 250, 240), outline=ORANGE)
+    draw.text((615, 514), "Color Sensors detect:", fill=ORANGE, font=font_heading)
     for i, t in enumerate(["Ball presence (distance < threshold)",
                            "Ball color (for indicator lights)",
                            "Front: which side diverter faces",
                            "Sides: left/right launcher loaded"]):
-        draw.text((630, 563 + i*16), "\u2022 " + t, fill=DARK, font=font_sm)
+        draw.text((615, 530 + i*14), "\u2022 " + t, fill=DARK, font=font_sm)
 
     out = os.path.join(OUTPUT_DIR, "shootall-diagram.jpg")
     img.save(out, "JPEG", quality=95)
     print(f"  shootall-diagram.jpg ({W}x{H})")
+
+
+def generate_launcher_diagram():
+    """Generate the Launcher state machine diagram."""
+    import math
+
+    W, H = 900, 420
+    img = Image.new("RGB", (W, H), "white")
+    draw = ImageDraw.Draw(img)
+
+    font_box = get_font(14)
+    font_sm = get_font(12)
+    font_xs = get_font(11)
+    font_title = get_font(18)
+    font_heading = get_font(14)
+    BLUE = (0, 82, 155)
+    GREEN = (46, 139, 87)
+    RED = (200, 50, 50)
+    GRAY = (100, 100, 100)
+    DARK = (40, 40, 40)
+    ORANGE = (220, 140, 0)
+    PURPLE = (100, 60, 160)
+
+    def arr(x1, y1, x2, y2, color=GRAY):
+        draw.line([(x1, y1), (x2, y2)], fill=color, width=2)
+        angle = math.atan2(y2-y1, x2-x1)
+        s = 10
+        draw.polygon([(x2, y2),
+            (x2-s*math.cos(angle-.4), y2-s*math.sin(angle-.4)),
+            (x2-s*math.cos(angle+.4), y2-s*math.sin(angle+.4))], fill=color)
+
+    def state_box(cx, cy, w, h, name, desc, fill, outline):
+        x, y = cx-w//2, cy-h//2
+        draw.rounded_rectangle([x, y, x+w, y+h], radius=10, fill=fill, outline=outline, width=3)
+        bbox = draw.textbbox((0, 0), name, font=font_box)
+        tw = bbox[2] - bbox[0]
+        draw.text((cx - tw//2, cy - 16), name, fill=DARK, font=font_box)
+        bbox = draw.textbbox((0, 0), desc, font=font_xs)
+        tw = bbox[2] - bbox[0]
+        draw.text((cx - tw//2, cy + 4), desc, fill=GRAY, font=font_xs)
+
+    # Title
+    draw.text((W//2-150, 8), "Launcher State Machine", fill=BLUE, font=font_title)
+    draw.text((W//2-50, 30), "(JeffLauncher)", fill=GRAY, font=font_sm)
+
+    # States - horizontal layout with more gap for labels
+    sy = 120
+    states = [
+        (90, sy, "IDLE", "Waiting", (235, 245, 255), BLUE),
+        (310, sy, "SPIN_UP", "Flywheel starting", (255, 245, 220), ORANGE),
+        (560, sy, "LAUNCH", "Start feeder", (230, 255, 230), GREEN),
+        (790, sy, "LAUNCHING", "Feeding ball", (240, 225, 255), PURPLE),
+    ]
+    for cx, cy, name, desc, fill, outline in states:
+        state_box(cx, cy, 150, 55, name, desc, fill, outline)
+
+    # Arrows between states with labels centered above
+    # IDLE -> SPIN_UP
+    arr(165, sy, 235, sy, color=ORANGE)
+    draw.text((175, sy-22), "shoot()", fill=ORANGE, font=font_sm)
+
+    # SPIN_UP -> LAUNCH
+    arr(385, sy, 485, sy, color=GREEN)
+    draw.text((400, sy-28), "flywheel at", fill=GREEN, font=font_xs)
+    draw.text((400, sy-14), "min speed", fill=GREEN, font=font_xs)
+
+    # LAUNCH -> LAUNCHING
+    arr(635, sy, 715, sy, color=PURPLE)
+    draw.text((643, sy-28), "feeder on,", fill=PURPLE, font=font_xs)
+    draw.text((643, sy-14), "immediate", fill=PURPLE, font=font_xs)
+
+    # LAUNCHING -> IDLE (curved arrow back)
+    py = sy + 55
+    draw.line([(790, sy+28), (790, py)], fill=RED, width=2)
+    draw.line([(790, py), (90, py)], fill=RED, width=2)
+    arr(90, py, 90, sy+28, color=RED)
+    draw.text((300, py+4), "ball gone (sensor) OR timeout (3s) \u2192 feeder off", fill=RED, font=font_sm)
+
+    # Details boxes below
+    by = 230
+
+    # Flywheel box
+    draw_x = 15
+    draw.rounded_rectangle([draw_x, by, draw_x+270, by+170], radius=8,
+                           fill=(255, 245, 220), outline=ORANGE, width=1)
+    draw.text((draw_x+10, by+5), "Flywheel Control", fill=ORANGE, font=font_heading)
+    details = [
+        "Motor spins up on SPIN_UP",
+        "Speed set by distance to goal:",
+        "  \u2022 Close range: lower power",
+        "  \u2022 Far range: higher power",
+        "Checks hasReachedMinSpeed()",
+        "  before allowing launch",
+        "Stays spinning between shots",
+    ]
+    for i, t in enumerate(details):
+        draw.text((draw_x+10, by+24 + i*18), t, fill=DARK, font=font_xs)
+
+    # Feeder box
+    draw_x = 310
+    draw.rounded_rectangle([draw_x, by, draw_x+280, by+170], radius=8,
+                           fill=(240, 225, 255), outline=PURPLE, width=1)
+    draw.text((draw_x+10, by+5), "Feeder Control", fill=PURPLE, font=font_heading)
+    details = [
+        "CRServo pushes ball into flywheel",
+        "Starts at LAUNCH state",
+        "Runs until ball leaves sensor",
+        "  (confirmed after short delay)",
+        "Safety timeout at 3\u00d7 feed time",
+        "Then feeder stops, state \u2192 IDLE",
+    ]
+    for i, t in enumerate(details):
+        draw.text((draw_x+10, by+24 + i*18), t, fill=DARK, font=font_xs)
+
+    # Ball detection box
+    draw_x = 615
+    draw.rounded_rectangle([draw_x, by, draw_x+270, by+170], radius=8,
+                           fill=(230, 255, 230), outline=GREEN, width=1)
+    draw.text((draw_x+10, by+5), "Ball Detection", fill=GREEN, font=font_heading)
+    details = [
+        "Color sensor measures distance",
+        "Ball present: distance < threshold",
+        "  \u2022 Left sensor range: 6 cm",
+        "  \u2022 Right sensor range: 7.5 cm",
+        "Ball gone = not seen for",
+        "  FEED_DELAY seconds",
+        "Prevents false \"ball shot\" triggers",
+    ]
+    for i, t in enumerate(details):
+        draw.text((draw_x+10, by+24 + i*18), t, fill=DARK, font=font_xs)
+
+    out = os.path.join(OUTPUT_DIR, "launcher-diagram.jpg")
+    img.save(out, "JPEG", quality=95)
+    print(f"  launcher-diagram.jpg ({W}x{H})")
 
 
 if __name__ == "__main__":
@@ -310,4 +452,5 @@ if __name__ == "__main__":
 
     print("Generating diagrams...")
     generate_shootall_diagram()
+    generate_launcher_diagram()
     print("Done!")

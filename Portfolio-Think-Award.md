@@ -120,6 +120,10 @@ Feedback:
   - Why is a single button for shooting all good?
 - Loctite doesn't go on the gear wheels, it goes on the screws that hold them in
 - Feeders don't detect that a ball left, the color sensors do the detection
+- Lessons learned or examples of engineering process (AI suggestions based on engineering log):
+  - Diverter getting stuck → plates added
+  - Launcher not reliable: zip ties for ramp and guides for artifacts
+- Goal tracking: Lists with checkboxes in engineering log (which is a wiki page on GitHub).  Also we used GitHub issues a bit.
 
 You might mention the camera which we thought would be great for localization but we couldn't get working well in the time we had.
 
