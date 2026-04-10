@@ -33,10 +33,10 @@ WIKI_DIR = Path(__file__).parent
 PORTFOLIO_PAGES = [
     ("Portfolio-Cover.md", False),
     ("Portfolio-Think-Award.md", True),
-    ("Portfolio-Control-Award.md", True),
-    ("Portfolio-Connect-Award.md", True),
-    ("Portfolio-Reach-Award.md", True),
-    # ("Portfolio-Sustain-Award.md", True),  # uncomment when content is ready
+    ("Portfolio-Control-Award.md", False),
+    ("Portfolio-Connect-Award.md", False),
+    ("Portfolio-Reach-Award.md", False),
+    # ("Portfolio-Sustain-Award.md", False),  # uncomment when content is ready
 ]
 
 OUTPUT_FILE = "ftc-decode-portfolio-32314.pdf"

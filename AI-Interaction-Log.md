@@ -346,6 +346,10 @@ _(After discussion about what to include)_
 
 > Added Google Gemini to the AI Tools & Credits section in `AI-Interaction-Log.md` and updated the portfolio endnote in `generate_portfolio.py` to credit both GitHub Copilot (Claude) and Google Gemini.
 
+**"I don't think each top-level section necessarily needs to start on a new page. That can potentially waste a lot of space."**
+
+> Removed forced page breaks between Control, Connect, and Reach award sections in `generate_portfolio.py` so content flows continuously. Only the cover page and Think Award retain page breaks.
+
 ---
 
 ## AI Tools & Credits

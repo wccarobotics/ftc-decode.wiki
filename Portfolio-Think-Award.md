@@ -15,7 +15,7 @@ Encouraged:
 - [ ] Portfolio organized clearly and intuitively
 
 <!-- portfolio-start -->
-# Think Award/Story of Our Team and Season
+# Think Award / Story of Our Team and Season
 
 ## Intro
 We are a first-year team and as such we didn't know what we were doing. Some of our team members were on the FLL team Marcus Bartholomew the Third Junior, so we named our team Marcus Bartholomew the Third Senior. Because we are a first-year team our first robot was a GoBilda starter bot.
@@ -24,9 +24,9 @@ We are a first-year team and as such we didn't know what we were doing. Some of 
 We built the starter bot and began making improvements. One of the first things we noticed is that we could only shoot from right next to the goal which is not good. If you can only shoot from one spot you are very vulnerable to defense. To be able to shoot from further away we added a "flap" to the robot's shooter. The flap was a piece of flat plastic connected to a servo and increased the range in which we could shoot from by adjusting the angle of the shot. 
 
 We wanted our robot to be easier to drive and score with accurately. Also, from where the drivers stand it's difficult to judge the angle to the goal. 
-One of the best ways to do this is to aim automatically. When the robot aims itself, we help remove driver error from the equation. To do this we added the Gobilda Pinpoint Odometry computer which tracks the robot's position using the data from two unpowered Gobilda 4 bar odometry pods. We also started on having the robot automatically angle the flap and flywheel speed, but we stopped when we began building a new robot.
+One of the best ways to do this is to aim automatically. When the robot aims itself, we help remove driver error from the equation. To do this we added the Gobilda Pinpoint Odometry computer which tracks the robot's position using the data from two unpowered Gobilda 4 bar odometry pods. We also started working on having the robot automatically angle the flap and flywheel speed, but we stopped when we began building a new robot.
 
-Another problem was that no matter where we put our power switch, we had artifacts could hit the power switch and turn the robot off. To solve this, we covered our power switch with a short U channel.
+Another problem was that no matter where we put our power switch, artifacts could hit the power switch and turn the robot off. To solve this, we covered our power switch with a short U channel.
 
 The starter bot was a great help in getting us experience with building a robot and beginning to understand what we wanted to do, However it had some limitations that we didn't like.
 - It didn't have an intake
@@ -114,6 +114,9 @@ We also used GitHub issues a little.
 <!-- portfolio-end -->
 
 # Feedback:
+
+- Learned from scrimmage: We lost the first playoff match because our auto-aim didn't seem to be working well.  We learned that the odometry can drift and it would be good to have camera-based auto-aim for better reliability.
+- After scrimmage: Cross beam on intake also gave us a perfect place to mount our googly eyes, which are very important!
 
 Would be good to add mathematical analysis:
 - Shot accuracy (Standard Deviation)
