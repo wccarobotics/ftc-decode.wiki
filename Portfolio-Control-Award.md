@@ -36,13 +36,17 @@ We have many control systems on our robot with many of them are interlinked and 
 
 ![Close-up of Rev Color Sensor V3 LED illuminating the intake area](images/color-sensor-annotated.jpg)
 
-We had a problem with sometimes the feeders wouldn't get a ball shot or would shoot two balls. We added 4 Rev Color Sensor V3's to our robot. two on the back and two on the front. Then in the code we had it so that when it detected the ball was shot it would stop the feeders. They also tell us the color of the balls for the indicator lights, however we had an issue where if the sensor was too close to a ball it couldn't detect color. to fix this we 3D printed a mount to hold the ball further away.
+**Challenge:** Sometimes the feeders didn't feed the artifact enough and they didn't shoot. Other times they shot two artifacts at once.
+
+**Solution:** We installed 4 Rev Color Sensor V3s on our robot, two in the back and two by the intake so we can detect every possible state. We also realized that if the color sensors are too close to an artifact, they can't tell the color. We 3D printed some mounts to space the color sensors properly.
+
+**How it Works:** The color sensors can also detect distance so we can know if a ball is there. This is then used in the code to detect when a ball has been successfully fed. This also gives data to many other systems like the lights and many driver assistance functions.
 
 ## Indicator Lights
 
 ![Back of robot showing indicator lights, Pinpoint odometry, and mecanum wheels](images/lights-odometry-annotated.jpg)
 
-**Challenge:** The robot is not transparent. It is helpful for the driver to know where and how many balls there are on the robot. 
+**Challenge:** The robot is not transparent. It is helpful for the driver to know where and how many balls there are on the robot so they know if they should shoot or intake more balls.
 
 **Solution:** We have three lights on the back of the robot that show what balls are where increasing the driver's situational awareness using the outputs from the color sensors.
 
