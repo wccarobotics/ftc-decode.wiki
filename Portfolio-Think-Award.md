@@ -88,9 +88,10 @@ We learned some things from the scrimmage
 - we should have a single button to shoot all as we had to press a bunch of buttons to shoot three balls
 - we should have a button to auto park the robot as parking is hard
 - we should add a far auto because many times our alliance partners couldn't do their auto because of ours.
+- Odometry is very susceptible to small angle changes in starting position. During the first Playoff our auto aim was completely off because of this and we did not score much.
 
 # After Scrimmage
-- We rebuilt the intake frame to have it be sturdier by making the frame taller and adding a cross beam and we added Loctite to the gear screws. This helped the intake be more stable and not fall apart.
+- We rebuilt the intake frame to have it be sturdier by making the frame taller and adding a cross beam and we added Loctite to the gear screws. This helped the intake be more stable and not fall apart. The crossbeam is also perfect for the googly eyes which are extremely important!
 - To solve the flywheels being on and the intake being on we added some logic to our code to turn them off when not needed.
 - We made it so that when the color sensors detected that a ball left then the feeders would stop. When we tell the robot to shoot it will shoot.
 - We added some logic to the code so that when Y is pressed all balls are launched.
@@ -114,9 +115,6 @@ We also used GitHub issues a little.
 <!-- portfolio-end -->
 
 # Feedback:
-
-- Learned from scrimmage: We lost the first playoff match because our auto-aim didn't seem to be working well.  We learned that the odometry can drift and it would be good to have camera-based auto-aim for better reliability.
-- After scrimmage: Cross beam on intake also gave us a perfect place to mount our googly eyes, which are very important!
 
 Would be good to add mathematical analysis:
 - Shot accuracy (Standard Deviation)
