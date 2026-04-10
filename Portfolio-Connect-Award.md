@@ -16,13 +16,14 @@ This judged award is given to the team that connects with their local science, t
 Skills focused on:
 
 - Programming
-- BUilding
+- Building
 
 My goal is to improve these skills.  I practice regularly, work with my coach, and follow instructions. I am steadily improving and becoming a better team member.
 
 ## Lucas
 
 Skills focused on:
+
 - Programming 
 - Building 
 - Driving 
@@ -39,9 +40,24 @@ Skills focused on:
 
   He is improving through practice and feedback
 
-**Josephine:**
+##Josephine:
 
-**Caleb:**
+Skills focused on:
+
+- Driving
+- Building
+- Programming
+- Outreach
+
+My goal is to improve these skills. I come to meetings regularly and work closely with my coach and my teammates.
+
+##Caleb:
+
+Skills focused on:
+
+- Public speaking
+- Driving
+- Being the human player in the robot game
 
 <!-- portfolio-end -->
 
