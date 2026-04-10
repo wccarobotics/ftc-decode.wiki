@@ -88,6 +88,10 @@ We have many control systems on our robot with many of them are interlinked and 
 
 **How it Works:** We have different command types that are based on a base command. Each command type has something to do each loop. There is also a condition for it to be done. We have commands for shooting all the balls, running any function we want, among others. We also have a CommandCommand base class that is a command that runs commands. We use CommandCommand to avoid repeating a lot of code in the command system.
 
+![Near Auto Routine code](images/near-auto-code.png)
+
+![YummyArtifacts Command code](images/yummy-artifacts-command-code.png)
+
 ## I2C Read Rotation
 
 **Challenge:** Our robot had really slow loop times which negatively affected PedroPathing by making it overshoot and they made our robot not drive so well. We used bulk Reads to help but they don't read I2C for some reason.
