@@ -104,6 +104,7 @@ We learned some things from the scrimmage
 Feedback:
 
 - Suggested Title: Think Award, aka the Story of our Season
+- Intro: Consider mentioning that most team members were 9th graders who had competed in FLL together the previous year.  Also maybe add a short explanation for the team name.
 - Odometry is two GoBilda Odometry Pods and the PinPoint computer (look up exact names).  Also explain what it does (keeps track of robot movement so you can always know where it is on the field).
 - "Stopped when we got a new robot" -> When we started building a new robot
 - "Balls sometimes switching it" -> Artifacts could hit the power switch and turn the robot off
