@@ -59,6 +59,8 @@ Skills focused on:
 - Driving
 - Being the human player in the robot game
 
+I regularly attend meeting and practice with my team.
+
 <!-- portfolio-end -->
 
 # Feedback:
