@@ -33,6 +33,9 @@ The starter bot was a great help in getting us experience with building a robot 
 - It had a tank drive and not a mechanum drive
 
 Because of this we decided to build the Gobilda Robot in 3 Days, or RI3D.
+
+<div class="page-break"></div>
+
 ## Robot in ~~3 Days~~ 6 Weeks
 
 ![Our RI3D-based robot with key components labeled](images/robot-front-annotated.jpg)
@@ -77,7 +80,7 @@ One of the first things we did was use the color/ distance sensors to automatica
 
 We also began working on an auto program. We used a command system to program our autos as this makes it easier and quicker to make changes. We only have a single auto program, but we have it so that you can select different versions like a near or far in the init_loop().
 
-# Scrimmage
+## Scrimmage
 While we are based in Florida, we wanted to have practice in actual matches. Our driver and our coach went to the North Carolina scrimmage. The scrimmage was great for us! Our driver go a ton of experience and we were able to know what we had to do to improve our robot. During the scrimmage we ended up in second during the Qualification matches. Team 26520, the NC Avengers chose us for the playoffs and we won!
 
 We learned some things from the scrimmage
@@ -90,24 +93,24 @@ We learned some things from the scrimmage
 - we should add a far auto because many times our alliance partners couldn't do their auto because of ours.
 - Odometry is very susceptible to small angle changes in starting position. During the first Playoff our auto aim was completely off because of this and we did not score much.
 
-# After Scrimmage
+## After Scrimmage
 - We rebuilt the intake frame to have it be sturdier by making the frame taller and adding a cross beam and we added Loctite to the gear screws. This helped the intake be more stable and not fall apart. The crossbeam is also perfect for the googly eyes which are extremely important!
 - To solve the flywheels being on and the intake being on we added some logic to our code to turn them off when not needed.
 - We made it so that when the color sensors detected that a ball left then the feeders would stop. When we tell the robot to shoot it will shoot.
 - We added some logic to the code so that when Y is pressed all balls are launched.
 
-# Lessons learned/ if we had more time
+## Lessons learned/ if we had more time
 - We learned that automation in teleop is important
 - We learned that critical screws should be locktited.
 - Odometry is great, but it is susceptible to small changes in starting position.
 - The diverter is not the greatest as it increases our cycle times because we have to wait for it to flip when intaking and shooting.
 - If we had a whole season to redo, we would likely choose a different robot design the RI3D was great for our first year but has some limitations like the diverter.
 
-# Goal Tracking:
+## Goal Tracking:
 To track goals, we had checkboxes on our engineering log.
 We also used GitHub issues a little.
 
-# See Also
+## See Also
 - For information on how we develop skills see the Connect Award
 - For more detail on robot systems see the Control Award
 - For how we recruit people into FIRST look at look at Reach Award

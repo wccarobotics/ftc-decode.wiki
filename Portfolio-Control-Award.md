@@ -40,6 +40,8 @@ We have many control systems on our robot with many of them are interlinked and 
 
 **How it Works:** Our intake is a two-stage system. The first stage is what initially grabs the artifacts and gets them inside the robot. Then the second stage with boot wheels takes the artifacts to the feeder larger boot wheels. Both stages are powered by a single motor. There is also a beam on a servo called the diverter that sends the balls to either the left or right launcher.
 
+<div class="page-break"></div>
+
 ## Dual Shooter
 
 ![Inside view of dual flywheel launcher system](images/dual-flywheels-annotated.jpg)
@@ -51,6 +53,8 @@ We have many control systems on our robot with many of them are interlinked and 
 **How it Works:** The previously mentioned diverter can choose which shooter the artifact goes in. Then when we want to shoot the feeder servos for each side power some boot wheels to feed the artifact into the flywheel. There is a state machine that keeps track of what state of shooting we're in. First it spins up the flywheel. Then it starts the feeders once the flywheel is up to speed. Once the color sensors detect the bal has been gone or the 3 second timer runs out it stops the feeders
 
 ![Launcher state machine diagram](images/launcher-diagram.jpg)
+
+<div class="page-break"></div>
 
 ## Color / Distance Sensors
 
@@ -105,12 +109,14 @@ This is a CommandCommand for intaking artifacts. It avoids repetition in the cod
 **How it Works:** Every time a read is requested it returns the last know value. It cycles through the list of sensors it has for reading a value. On the first time a value is requested it won't be put on the queue and will be read immediately so we don't return null values. 
 
 ## Driver assistance
+
 We automated many driver tasks during teleop. Automating these task lets the driver focus on shooting and driving instead of minor tasks and reduces cycle time. It also reduces stress on the driver and reduces human error and fouls. The computer is also faster and quicker
+
 - **Auto Aim** Auto Aim is essential as it's hard to align the robot manually to the goal. Using the data from the odometry we can use the atan2 function to find which direction to point the robot in the right direction. We tested out many small changes to where it aims during the season.
 - **Auto Diverter** We automatically switch the diverter using the distance sensors because when intaking balls you need to intake one and the switch the diverter if you want to carry three balls.
-- **Location Based Flywheels**T o conserve battery and save time we automatically spin up the flywheels when in the launch zones and turn it off when we leave using data from odometry.
+- **Location Based Flywheels** To conserve battery and save time we automatically spin up the flywheels when in the launch zones and turn it off when we leave using data from odometry.
 - **Automated Intake** We were having many fouls by intaking more artifacts than we should as the rules state you can only carry three artifacts but sometimes our robot took in four. Intaking extra artifacts also could lead to artifacts launching outside the launch zone resulting in more fouls. We made it so that when we detected three artifacts the intake would automatically turn off. It then turns on when the robot can carry more artifacts.
-- **Shoot All** To shoot reliably our robot needs an artifact behind the artifact being shot or the diverter behind the artifact. Instead of having to pay attention where the balls and diverter are we have a shoot all button that detects where the artifacts and diverter are and then shoots them and switches the diverter when needed using the data from the color/distance sensors which saves a lot of thinking and button presses.
+- **Shoot All** To shoot reliably our robot needs an artifact behind the artifact being shot or the diverter behind the artifact. Instead of having to pay attention where the balls and diverter are we have a *shoot all* button that detects where the artifacts and diverter are and then shoots them and switches the diverter when needed using the data from the color/distance sensors which saves a lot of thinking and button presses.
 
 ![ShootAll state machine flowchart](images/shootall-diagram.jpg)
 

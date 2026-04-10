@@ -9,7 +9,7 @@ This judged award is given to the team that connects with their local science, t
 - Provide examples of how it actively engages with the engineering community. 
 
 <!-- portfolio-start -->
-# Connect
+# Connect Award
 
 ## Lesly
 

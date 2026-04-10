@@ -354,6 +354,22 @@ _(After discussion about what to include)_
 
 > Uncommented `Portfolio-Sustain-Award.md` in `PORTFOLIO_PAGES` in `generate_portfolio.py` and regenerated the PDF. Portfolio now includes all 6 sections.
 
+**"Generate portfolio version 1.0"**
+
+> Ran `generate_portfolio.py --version 1.0` to produce `ftc-decode-portfolio-32314-v1.0.pdf`.
+
+**"Regenerate version 1.0"**
+
+> Regenerated `ftc-decode-portfolio-32314-v1.0.pdf` with latest content.
+
+**"Let's put a page break before the Dual Shooter and the Color / Distance sensor headings"**
+
+> Added `<div class="page-break"></div>` before the Dual Shooter and Color / Distance Sensors headings in `Portfolio-Control-Award.md`. Regenerated the v1.0 PDF.
+
+**"Let's also add a page break before the robot in 3 days header"**
+
+> Added `<div class="page-break"></div>` before the "Robot in ~~3 Days~~ 6 Weeks" heading in `Portfolio-Think-Award.md`. Regenerated the v1.0 PDF.
+
 ---
 
 ## AI Tools & Credits
