@@ -88,11 +88,13 @@ We have many control systems on our robot with many of them are interlinked and 
 
 **How it Works:** We have different command types that are based on a base command. Each command type has something to do each loop. There is also a condition for it to be done. We have commands for shooting all the balls, running any function we want, among others. We also have a CommandCommand base class that is a command that runs commands. We use CommandCommand to avoid repeating a lot of code in the command system.
 
+This is all we need to write a near auto code:
+
 ![Near Auto Routine code](images/near-auto-code.png)
-This is all we need to write a near auto code
+
+This is a CommandCommand for intaking artifacts. It avoids repetition in the code.
 
 ![YummyArtifacts Command code](images/yummy-artifacts-command-code.png)
-This is a CommandCommand for intaking artifacts. It avoids repetition in the code.
 
 ## I2C Read Rotation
 
@@ -115,5 +117,3 @@ We automated many driver tasks during teleop. Automating these task lets the dri
 <!-- portfolio-end -->
 
 # Feedback
-
-- Auto command system: I would add a description of what our auto routines do, and also the sample code for one of them to demonstrate that it's pretty simple to write them.  This can be in new paragraphs after the "How it works" section.

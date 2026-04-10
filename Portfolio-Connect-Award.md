@@ -29,7 +29,7 @@ Skills focused on:
 - Driving 
 - Design 3D
 
- He practices regularly and contributes to improving the robot’s performance. He's also our main programmer and takes 3D design elective in school. He designed the sign mounts and also 3D printed and launched model rockets for fun
+ He practices regularly and contributes to improving the robot’s performance. He's also our main programmer and takes 3D design elective in school. He designed the color sensor mounts and also 3D printed and launched model rockets for fun
 
 ## Matthew
 
@@ -64,5 +64,3 @@ He regularly attends meeting and practices with our team.
 <!-- portfolio-end -->
 
 # Feedback:
-
-For Lucas 3D design, he is taking a 3D Modeling and Printing elective this semester.  He's built and launched several 3D printed model rockets, as well as other projects for his class.  He also designed a color sensor holder for the robot to adjust the position of the color sensors so that they wouldn't be so close to the artifacts in order to better detect the colors.
