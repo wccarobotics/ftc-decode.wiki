@@ -18,15 +18,15 @@ Encouraged:
 # Think Award
 
 ## Intro
-We are a first-year team and as such we didn't know what we were doing. Because of this our first robot was a GoBilda starter bot.
+We are a first-year team and as such we didn't know what we were doing Some of our team members were on the FLL team Marcus Bartholomew the Third Junior, so we named our team Marcus Bartholomew the Third Senior. Because we are a first-year team our first robot was a GoBilda starter bot.
 
 ## Starter Bot
 We built the starter bot and began making improvements. One of the first things we noticed is that we could only shoot from right next to the goal which is not good. If you can only shoot from one spot you are very vulnerable to defense. To be able to shoot from further away we added a "flap" to the robot's shooter. The flap was a piece of flat plastic connected to a servo and increased the range in which we could shoot from by adjusting the angle of the shot. 
 
 We wanted our robot to be easier to drive and score with accurately. Also, from where the drivers stand it's difficult to judge the angle to the goal. 
-One of the best ways to do this is to aim automatically. When the robot aims itself, we help remove driver error from the equation. To do this we added the Pinpoint Odometry sensor. We also started on having the robot automatically angle the flap and flywheel speed, but we stopped when we got a new robot.
+One of the best ways to do this is to aim automatically. When the robot aims itself, we help remove driver error from the equation. To do this we added the Pinpoint Odometry sensor. We also started on having the robot automatically angle the flap and flywheel speed, but we stopped when we began building a new robot.
 
-Another problem was that no matter where we put our power switch, we had the balls sometimes switching it. To solve this, we covered our power switch with a short U channel.
+Another problem was that no matter where we put our power switch, we had artifacts could hit the power switch and turn the robot off. To solve this, we covered our power switch with a short U channel.
 
 The starter bot was a great help in getting us experience with building a robot and beginning to understand what we wanted to do, However it had some limitations that we didn't like.
 - It didn't have an intake
@@ -67,7 +67,7 @@ We wanted a few things
     - remembering where we are after the auto
 - color/distance sensors so we know where the balls are and what they are
 - Generally improve accuracy
-- Lights on the back of the Robot
+- Lights on the back of the Robot so the driver could know where the artifacts are and how many we have
 
 We also wanted PedroPathing to make our auto programming easier. We installed PedroPathing and began tuning the robot, we had a few issues understanding how tuning worked but we researched it and figured it out.
 
@@ -97,6 +97,7 @@ We learned some things from the scrimmage
 - We learned that automation in teleop is important
 - We learned that critical screws should be locktited.
 - Odometry is great, but it is susceptible to small changes in starting position.
+- The diverter is not the greatest as it increases our cycle times because we have to wait for it to flip when intaking and shooting.
 - If we had a whole season to redo, we would likely choose a different robot design the RI3D was great for our first year but has some limitations like the diverter.
 
 
@@ -105,13 +106,9 @@ We learned some things from the scrimmage
 Feedback:
 
 - Suggested Title: Think Award, aka the Story of our Season
-- Intro: Consider mentioning that most team members were 9th graders who had competed in FLL together the previous year.  Also maybe add a short explanation for the team name.
 - Odometry is two GoBilda Odometry Pods and the PinPoint computer (look up exact names).  Also explain what it does (keeps track of robot movement so you can always know where it is on the field).
-- "Stopped when we got a new robot" -> When we started building a new robot
-- "Balls sometimes switching it" -> Artifacts could hit the power switch and turn the robot off
 - Power switch cover: Show picture (possibly on Jeff/RI3D if we don't have a picture for the starter bot)
 - Why did you want an intake and tank drive?  And near/far shooting and being based on an existing design?
-- Why do we think the diverter is not beneficial? (Maybe put separately under lessons learned or things we would improve)
 - What's the bumper so that the feeder can reach the balls?  I don't remember this.
 - Why did you want lights on the back of the robot?
 - Explain what Pedro Pathing is and the benefits
@@ -126,8 +123,6 @@ Feedback:
   - Diverter getting stuck → plates added
   - Launcher not reliable: zip ties for ramp and guides for artifacts
 - Goal tracking: Lists with checkboxes in engineering log (which is a wiki page on GitHub).  Also we used GitHub issues a bit.
-
-You might mention the camera which we thought would be great for localization but we couldn't get working well in the time we had.
 
 For the Encouraged item, it would be good to add a note that says something like: For information on how we develop skills, see the Connect award section.  For how we recruit new people into FIRST, see the Reach award section.
 
