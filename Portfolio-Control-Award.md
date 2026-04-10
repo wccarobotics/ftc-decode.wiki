@@ -20,6 +20,8 @@ Encouraged:
 
 ## Mechanum drive / PedroPathing / Odometry
 
+![Underside view showing drivetrain motors, odometry pods, and diverter](images/underside-annotated.jpg)
+
 ## Intake
 
 ![Intake mechanism showing rollers, chain drive, and diverter](images/intake-annotated.jpg)

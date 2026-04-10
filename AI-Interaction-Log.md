@@ -281,6 +281,31 @@ _(After discussion about what to include)_
 
 > Added all missing entries from this session to the AI Interaction Log (this entry and all above in this section).
 
+### Annotation Refinements
+
+**"Let's go through each picture, starting with robot-front-annotated..."** _(multiple rounds of feedback)_
+
+> Iteratively refined all 6 annotated robot photos based on the user marking target positions with red squares on the images. Key changes across all photos:
+>
+> - **robot-front-annotated**: Removed hub labels. Added Flywheels, Launch Ramps (2 targets each), Googly Eyes (2 targets). Fixed Mecanum Wheels and Intake Rollers targets. Renamed "Intake Roller" to "Intake Rollers."
+> - **launcher-topdown-annotated** (renamed from electronics-limelight): Removed Limelight and hub labels. Added Launch Ramps, Flywheels, and Feeder Servos labels with 2 targets each. Repositioned Flywheels label to avoid line crossings.
+> - **intake-annotated**: Removed Ball label. Renamed "Diverter" to "Intake Bootkicker." Moved all targets to user-marked positions.
+> - **dual-flywheels-annotated**: Replaced all labels. Added Flywheel Motors, Flywheels, Intake Bootkickers, Feeder Bootkicker, and Diverter. Removed Center Divider.
+> - **lights-odometry-annotated**: Added 3 targets for Indicator Lights (one per light). Renamed "Pinpoint Odometry" to "Power Switch." Removed Mecanum Wheels.
+> - **color-sensor-annotated**: Replaced all labels with Intake Motor, Intake Wheels, Front Color Sensor, and Diverter based on user's red drawings.
+>
+> Also improved `draw_label()`: fixed inconsistent box margins by using actual text bbox, and made multi-target lines originate from a shared start point.
+
+### Portfolio Updates
+
+**"Add the Connect award page to the table of contents and to the script which generates the portfolio."**
+
+> Added Portfolio-Connect-Award.md to `PORTFOLIO_PAGES` in `generate_portfolio.py` and to the Portfolio Pages section in `Home.md`. Added `<!-- portfolio-start -->` marker to exclude award criteria reference section.
+
+**"Could we use GitHub-flavored Markdown?"**
+
+> Switched from Python `markdown` library to `markdown-it-py` with `"gfm-like"` preset. Lists without blank lines, strikethrough, and tables all work natively now without needing `pymdown-extensions` or extra blank lines.
+
 ---
 
 ## AI Tools & Credits
