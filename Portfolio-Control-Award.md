@@ -88,19 +88,24 @@ We have many control systems on our robot with many of them are interlinked and 
 
 **How it Works:** We have different command types that are based on a base command. Each command type has something to do each loop. There is also a condition for it to be done. We have commands for shooting all the balls, running any function we want, among others. We also have a CommandCommand base class that is a command that runs commands. We use CommandCommand to avoid repeating a lot of code in the command system.
 
+## I2C Read Rotation
+
+**Challenge:** Our robot had really slow loop times. We used bulk Reads to help but they don't read I2C for some reason
+
+**Solution:** We have a queue for I2C reads so we only do one per loop.
+
+**How it Works:** Every time a read is requested it returns the last know value and adds another read of that sensor to the queue. On the first time a value is requested it won't be put on the queue and will be read immediately so we don't return null values. 
+
 ## Driver assistance
 We automated many driver tasks during teleop. Automating these task lets the driver focus on shooting and driving instead of minor tasks and reduces cycle time. It also reduces stress on the driver and reduces human error and fouls. The computer is also faster and quicker
 - Auto Aim is essential as it's hard to align the robot manually to the goal. Using the data from the odometry we can use the atan2 function to find which direction to point the robot in the right direction. We tested out many small changes to where it aims during the season.
 - We automatically switch the diverter using the distance sensors because when intaking balls you need to intake one and the switch the diverter if you want to carry three balls.
 - To conserve battery and save time we automatically spin up the flywheels when in the launch zones and turn it off when we leave using data from odometry.
-- We were having many fouls by intaking more artifacts than we should. We made it so that when we detected three artifacts the intake would automatically turn off. It then turns on when the robot can carry more artifacts.
-- Instead of having to pay attention to what launcher the driver shoots from we have a shoot all button that detects where the artifacts and diverter are and then shoots them and switches the diverter when needed.
+- We were having many fouls by intaking more artifacts than we should as the rules state you can only carry three artifacts but sometimes our robot took in four. Intaking extra artifacts also could lead to artifacts launching outside the launch zone resulting in more fouls. We made it so that when we detected three artifacts the intake would automatically turn off. It then turns on when the robot can carry more artifacts.
+- To shoot reliably our robot needs an artifact behind the artifact being shot or the diverter behind the artifact. Instead of having to pay attention where the balls and diverter are we have a shoot all button that detects where the artifacts and diverter are and then shoots them and switches the diverter when needed using the data from the color/distance sensors which saves a lot of thinking and button presses.
 
 ![ShootAll state machine flowchart](images/shootall-diagram.jpg)
 
 <!-- portfolio-end -->
 
 # Feedback
-- Explain the fouls: Running the intake when the robot already has 3 artifacts is likely to get a foul for controlling more than 3 artifacts, or the artifact that you intake will push another one back into the launcher which may launch outside the launch zone, which is also a foul.
-- Explain what is needed for reliable shooting: either the intake needs to be running and another ball helps push an artifact into the launch feeders, or the diverter needs to be on the same side as the ball to help push it into the feeders.  So a driver would have to pay attention to which side they were shooting from and which side the diverter was on, and press a lot of buttons to shoot all artifacts.  Now they can just press one and the robot will launch all the artifacts that it carries.
-- Consider adding section about I2C read rotation (and also talk about our loop times)
