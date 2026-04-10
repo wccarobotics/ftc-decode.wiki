@@ -72,6 +72,14 @@ We have many control systems on our robot with many of them are interlinked and 
 
 **How it Works:** The lights work like this: When there is no artifact it will display the alliance color. When the color sensors detect an artifact then it will show the color of the artifact.
 
+# Limelight
+
+**Challenge:** Having odometry on the robot is great but it drifts and is susceptible to small changes in the starting angle. 
+
+**Solution:** Using a camera to track April Tags is more accurate as the April Tags don't move
+
+**How it Works:** The limelight processes its video feed and outputs data about the robot's position in the code.
+
 ## Driver assistance
 We automated many driver tasks during teleop. Automating these task lets the driver focus on shooting and driving instead of minor tasks and reduces cycle time. It also reduces stress on the driver and reduces human error and fouls. The computer is also faster and quicker
 - Auto Aim is essential it seems. Using the data from the odometry we can use the atan2 function to find which direction to point the robot in the right direction. We tested out many small changes to where it aims during the season.
