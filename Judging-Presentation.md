@@ -5,11 +5,33 @@ This page plans the team's 5-minute judging presentation for FTC tournaments. We
 ## Presentation Outline
 
 - Team intro and overview of season story (refer to Think Award) - Caleb
-- Outreach - Matthew
-- Sustain - Josephine
 - Connect - Everyone
 - Think - Lucas & Lesly
 - Control - Lucas
+- Outreach - Matthew
+- Sustain - Josephine
+
+## Intro
+
+- Team name (SENIOR)
+- Many of our members were 9th graders who had participated in First Lego League
+- First year as an FTC Team
+
+## Connect
+
+## Think
+
+- First year team - started with starter bot
+- Improved with flap and odometry / auto aim
+- Wanted an intake and mecanum drive
+- Went with GoBilda RI3D
+- Improvements
+  - When we found something that didn't work well with the Robot in 3 days, we would work on improving it
+  - For example, the diverter could go past these beams and then get stuck, so we added plates to prevent that
+  - We also found that the artifacts (balls) could get off track in the launcher, so we added additional structure to keep them in place
+
+
+
 
 
 ## Presentation Format (from Competition Manual A203-A205)
