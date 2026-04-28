@@ -10,6 +10,7 @@
   - [[Outreach]]
 - **Judging Preparation**
   - [[Judging Presentation]] - Presentation script and Q&A preparation
+  - [[FTC Demo Script]] - Live demo/promo script for outreach events
   - [[Portfolio Planning]] - Portfolio structure, content inventory, and award criteria
   - [[Financial Summary]] - Expense/income tracking for Sustain Award
 - **Portfolio Pages**

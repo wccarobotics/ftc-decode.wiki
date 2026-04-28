@@ -370,6 +370,10 @@ _(After discussion about what to include)_
 
 > Added `<div class="page-break"></div>` before the "Robot in ~~3 Days~~ 6 Weeks" heading in `Portfolio-Think-Award.md`. Regenerated the v1.0 PDF.
 
+**"Let's create a script for an FTC demo / promo at the Adventist Robotics FTC championship..."**
+
+> Created `FTC-Demo-Script.md` — a structured 8–12 minute live demo/promo script for the Adventist Robotics FTC Championship. Includes speaker assignments for Lucas, Josephine, and Caleb (with Coach narrating), a live robot demo opening, sections on the team's story, what makes FTC great, the step up from FLL, season highlights, and a call to action. Also includes an optional 2-robot mini match section, contingency plans, and presenter tips. Added to `Home.md` table of contents.
+
 ---
 
 ## AI Tools & Credits
