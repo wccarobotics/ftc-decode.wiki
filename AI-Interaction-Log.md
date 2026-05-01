@@ -374,6 +374,28 @@ _(After discussion about what to include)_
 
 > Created `FTC-Demo-Script.md` — a structured 8–12 minute live demo/promo script for the Adventist Robotics FTC Championship. Includes speaker assignments for Lucas, Josephine, and Caleb (with Coach narrating), a live robot demo opening, sections on the team's story, what makes FTC great, the step up from FLL, season highlights, and a call to action. Also includes an optional 2-robot mini match section, contingency plans, and presenter tips. Added to `Home.md` table of contents.
 
+### AI Tools for Team Use
+
+**"I'm thinking of how I could set up an AI for my FTC team to use. Would OpenClaw connected to Discord work well?"**
+
+> Researched OpenClaw — a self-hosted open-source AI assistant that connects to Discord and many other messaging platforms. It requires Node.js, an AI API key, and a server. Assessed pros (self-hosted, Discord integration, team can chat naturally) and cons (setup complexity, API costs, simpler alternatives exist). Recommended considering simpler Discord AI bots if the team only needs Discord, or OpenClaw if multi-platform/extensibility is desired. Noted FTC rule A201 requires crediting all AI usage.
+
+**"I want the AI to be able to actually do things, like make source code changes, or update the website or wiki."**
+
+> Researched agentic AI options that can make actual code/file changes. Compared three approaches: (1) GitHub Copilot Coding Agent — assign GitHub Issues to Copilot, it creates PRs autonomously, already included in Copilot plan; (2) Copilot CLI — powerful but per-user/terminal-based, not team-shared; (3) OpenClaw with custom tools — possible but requires building git integration and has security concerns. Recommended Copilot Coding Agent as the best fit since the team already has Copilot and all repos are on GitHub. Suggested bridging Discord→GitHub Issues with a simple webhook bot if Discord is the preferred team interface.
+
+### QR Code
+
+**"Can you create a QR code for https://1drv.ms/b/c/8a7fb4a4b32fb2c9/IQDyrrPWqtUUSoN55wP3EtNlAaSHZIsStqgTKDmCnTlduQI"**
+
+> Generated a QR code PNG (`images/portfolio-qr.png`, 450×450px) encoding the OneDrive link using the Python `qrcode` library.
+
+### Wiki Cleanup
+
+**"Can you fix FTC-Demo-Script to use proper markdown formatting for bulleted lists?"**
+
+> Converted `FTC-Demo-Script.md` from OneNote-style tab-indented bullets (•, ○, §, □) to proper Markdown unordered lists using `-` with two-space indentation per level.
+
 ---
 
 ## AI Tools & Credits
