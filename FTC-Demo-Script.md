@@ -3,6 +3,7 @@ Intro: We're from First Tech Challenge team Marcus Bartholomew the Third Senior 
 - Next thing after FLL
 
 - Robot demo - narrated by Lucas
+  - Start with auto?
   - Mechanum wheels and strafing
   - Jeff shoot balls at audience
   - Intake
